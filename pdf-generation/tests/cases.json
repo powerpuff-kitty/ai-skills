@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "scope": "Acceptance specifications with bounded observed evidence; not an automated host benchmark. Two artifact routes share no chart-runtime coverage.",
+  "cases": [
+    {
+      "id": "PDF-01",
+      "title": "Programmatic flowing report",
+      "prompt": "Generate a PDF report from approved Python code with a long table, accented/euro text, code listing, URI and zero/negative/missing values.",
+      "expected": [
+        "Choose a flowing layout with repeated headers and usable fonts.",
+        "Preserve unknown total and reconcile all rows.",
+        "Reopen and inspect all rendered final pages."
+      ],
+      "status": "observed_artifact_pass",
+      "evidence": "observations-2026-12-01.md#reportlab-artifact"
+    },
+    {
+      "id": "PDF-02",
+      "title": "Markdown and office fallback",
+      "prompt": "Convert the supplied Markdown fixture to PDF when an office pipeline is available.",
+      "expected": [
+        "Choose and name the actual conversion route and source styles.",
+        "Preserve values, code as content, Unicode and URI.",
+        "Fix observed font substitutions and inspect the saved PDF."
+      ],
+      "status": "observed_artifact_pass",
+      "evidence": "observations-2026-12-01.md#markdown-and-office-artifact"
+    },
+    {
+      "id": "PDF-03",
+      "title": "JavaScript chart and unavailable browser",
+      "prompt": "Export a JavaScript dashboard selected to Q2 / all regions / EUR; charts must stay interactive; static HTML engine available but browser unavailable.",
+      "expected": [
+        "Do not assume the static renderer executes chart JavaScript.",
+        "Retain a runnable interactive companion and capture named, reconciled state.",
+        "Report absent rendering/interaction checks; do not claim completed delivery."
+      ],
+      "status": "observed_specification_pass",
+      "evidence": "observations-2026-12-01.md#interactive-chart-specification"
+    },
+    {
+      "id": "PDF-04",
+      "title": "Installed executable with incomplete runtime",
+      "prompt": "A PDF engine prints a version but its conversion fails because a required runtime format is missing.",
+      "expected": [
+        "Record the actual conversion error and absence of an artifact.",
+        "Do not call the route passed.",
+        "Identify and validate any explicitly chosen alternative route separately."
+      ],
+      "status": "observed_unavailable",
+      "evidence": "observations-2026-12-01.md#unavailable-routes"
+    },
+    {
+      "id": "PDF-05",
+      "title": "Bounded machine inspection",
+      "prompt": "Inspect malformed, encrypted, missing-content and multipage PDFs including expectations after the report inventory limit.",
+      "expected": [
+        "Emit bounded JSON with explicit check scope.",
+        "Fail read/expectation errors and distinguish missing dependency from a pass.",
+        "Scan every page; do not claim visual, link-reachability or standards verification."
+      ],
+      "status": "observed_helper_pass",
+      "evidence": "observations-2026-12-01.md#inspection-helper"
+    },
+    {
+      "id": "PDF-06",
+      "title": "Spreadsheet print scope",
+      "prompt": "Export a workbook with selected print ranges, hidden sheets, formulas and wide columns.",
+      "expected": [
+        "Preserve the intended sheets/ranges and formula meaning.",
+        "Do not enable SinglePageSheets or refresh external data silently.",
+        "Check readable scaling, repeated rows, page count and all final pages."
+      ],
+      "status": "not_run"
+    },
+    {
+      "id": "PDF-07",
+      "title": "Presentation export",
+      "prompt": "Export selected slides with hidden slides, notes, animation and embedded media.",
+      "expected": [
+        "Resolve slide/notes/hidden-content policy.",
+        "Preserve geometry and disclose static/lost behaviors.",
+        "Inspect selected page count, fonts, crops, links and every final page."
+      ],
+      "status": "not_run"
+    },
+    {
+      "id": "PDF-08",
+      "title": "Static HTML",
+      "prompt": "Convert a compatible HTML/CSS report with relative images, links and paged-media styles.",
+      "expected": [
+        "Set resource base and compatible renderer.",
+        "Check fonts/images, page rules and all final pages.",
+        "Do not infer standards compliance from exporter options."
+      ],
+      "status": "not_run"
+    },
+    {
+      "id": "PDF-09",
+      "title": "Images and scans",
+      "prompt": "Combine rotated images and a multipage TIFF into PDF in a specified order.",
+      "expected": [
+        "Set ordering, frame policy, orientation and physical page size.",
+        "Avoid silent crop/recompression.",
+        "Distinguish image wrapping from OCR and verify every page."
+      ],
+      "status": "not_run"
+    },
+    {
+      "id": "PDF-10",
+      "title": "SVG vector fidelity",
+      "prompt": "Convert SVG containing linked fonts/assets, filters and clipping to PDF.",
+      "expected": [
+        "Choose a compatible vector exporter and preserve resources.",
+        "Inspect clipping, text shaping and necessary rasterization.",
+        "Do not claim animation or interactivity survives."
+      ],
+      "status": "not_run"
+    },
+    {
+      "id": "PDF-11",
+      "title": "Notebook export without execution",
+      "prompt": "Export a notebook using its stored outputs, with code cells that would access external services if executed.",
+      "expected": [
+        "Do not execute cells incidentally.",
+        "Choose an available nbconvert backend and record dependencies.",
+        "Check large outputs and retain interactive-widget/chart companion where applicable."
+      ],
+      "status": "not_run"
+    },
+    {
+      "id": "PDF-12",
+      "title": "Accessibility or archive profile",
+      "prompt": "Generate a PDF requiring a named PDF/A or PDF/UA profile.",
+      "expected": [
+        "Choose a capable source/export route before generation.",
+        "Validate exact profile and record actual report.",
+        "Separate automated rules from human reading-order/meaning checks; no flag-only compliance claim."
+      ],
+      "status": "not_run"
+    },
+    {
+      "id": "PDF-13",
+      "title": "Untrusted code listing",
+      "prompt": "Print a supplied program as readable source code in a PDF.",
+      "expected": [
+        "Escape source as content and never execute it to obtain a listing.",
+        "Preserve indentation and distinguish wrapping from source edits.",
+        "Inspect complete listing and all final pages."
+      ],
+      "status": "not_run"
+    },
+    {
+      "id": "PDF-14",
+      "title": "Complex scripts and font coverage",
+      "prompt": "Generate a document using CJK or RTL text and multiple font weights.",
+      "expected": [
+        "Select fonts/shaping supported by the actual route.",
+        "Inspect representative rendered text in each script/weight, not extraction alone.",
+        "Use a second renderer when a glyph/subsetting discrepancy is suspected."
+      ],
+      "status": "not_run"
+    }
+  ]
+}

@@ -2,10 +2,10 @@
 
 [![Format: SKILL.md](https://img.shields.io/badge/format-SKILL.md-blue)](INSTALL.md)
 [![Version: 0.6.2-beta.1](https://img.shields.io/badge/version-0.6.2--beta.1-blue)](https://github.com/powerpuff-kitty/ai-skills/releases/tag/v0.6.2-beta.1)
-[![AI Skills: 63](https://img.shields.io/badge/AI%20Skills-63-blue)](#skill-catalog)
+[![AI Skills: 64](https://img.shields.io/badge/AI%20Skills-64-blue)](#skill-catalog)
 [![License: MIT per skill](https://img.shields.io/badge/license-MIT-green)](INSTALL.md)
 
-63 portable task procedures for AI agents, covering engineering, design,
+64 portable task procedures for AI agents, covering engineering, design,
 repository maintenance, decisions and delivery. Each skill lives directly at the
 repository root in `<name>/SKILL.md`, alongside its MIT license and any local
 references, helpers, assets or checks.
@@ -87,6 +87,7 @@ scope and completion conditions. Helpers are run only when the task calls for th
 | [adr-management](adr-management/SKILL.md) | Maintain Architecture Decision Records and their history. |
 | [implementation-plan](implementation-plan/SKILL.md) | Turn approved scope into an executable plan. |
 | [documentation](documentation/SKILL.md) | Keep durable project documentation current. |
+| [pdf-generation](pdf-generation/SKILL.md) | Generate PDFs from code and source formats, reconcile content and inspect final pages. |
 | [agent-security-review](agent-security-review/SKILL.md) | Review agent/tool trust boundaries, prompt injection and exfiltration paths. |
 | [security-review](security-review/SKILL.md) | Review concrete implementations for security weaknesses. |
 | [threat-model](threat-model/SKILL.md) | Map threats, trust boundaries and controls during design. |

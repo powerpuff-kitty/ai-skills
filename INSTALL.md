@@ -13,7 +13,7 @@ Give this prompt to an agent with local filesystem and Git access:
 
 ```text
 Install all AI Skills from https://github.com/powerpuff-kitty/ai-skills at source revision
-9cc1b5ae2e0cfbb81c2d84ef4e4e6cc178f7d156 for OpenCode on this machine,
+e857e78ca02800852894762c439d4b345c2a9fde for OpenCode on this machine,
 using the effective global OpenCode skills directory.
 
 Inspect a temporary checkout and record its exact revision before installing.
@@ -74,13 +74,78 @@ portable folder contents where supported.
 ## Updates and validation
 
 For direct installs, review a newer Git revision, compare each selected complete
-folder with its installed copy, and replace only unchanged copies after preserving
-local changes and recording the new revision. Keep unrelated installed skills.
+folder with its installed copy and previous recorded source revision. Replace only
+copies proven unchanged from that previous source, after backing them up and
+recording the new revision. If the previous source is unknown, identical target
+files can remain unchanged; differing files require review rather than assuming
+they are safe to overwrite. Keep unrelated installed skills.
 A smaller selection does not authorize deleting earlier installations. If an
 existing copy belongs to a manager, use its update path or deliberately migrate
 ownership; do not leave its recorded hashes out of sync. Renaming this repository or updating a clone does not
 refresh installed copies. Earlier aggregate plugin releases remain historical;
 current root-folder installs do not use those plugin manifests.
+
+| Existing installation | Update route |
+| --- | --- |
+| Directly copied folders | Compare previous source, installed files and target source; back up and refresh the same location. |
+| `ah`-managed folders | Use a CLI build with the desired embedded snapshot, inspect status/preview, update managed skills and explicitly add new names. |
+| Another manager | Use its source-ref and update mechanism, preserving its lock/state and selected host/scope. |
+| Symlink or Git submodule | Update its actual source checkout/submodule after reviewing local changes, then verify host discovery. |
+
+### Copyable update prompt
+
+Run this on each machine that owns an installation, using an agent with local
+filesystem and Git access. The pin contains the reviewed 64-skill source, including
+`chart-design` and `pdf-generation`. It does not publish a new release or update a
+CLI's embedded snapshot. Replace the full SHA deliberately for a later update.
+
+```text
+Update the AI Skills already imported on this machine from
+https://github.com/powerpuff-kitty/ai-skills to source revision
+e857e78ca02800852894762c439d4b345c2a9fde, and add chart-design and pdf-generation
+in the same intended host/scope.
+
+Inspect the existing installation locations, host, ownership/manager and recorded
+source revision first. Preserve the current project/global scope and inspect
+other discovery paths for duplicate skill names. Do not initialize a Harness
+project or install another manager just to update skills. If several active
+installations are ambiguous, report them before choosing a write target.
+
+For directly copied skills, use a temporary Git checkout of the exact target
+revision and compare installed files with both the previous recorded source and
+the target. Back up the affected folders outside active skill discovery paths.
+Leave identical files alone; update files proven unchanged from their previous
+source and add missing selected resources. Preserve local customizations, unrelated
+skills and additional files. If a baseline is missing or a file differs locally,
+show the concrete conflict and proposed merge; do not overwrite it or assume it
+is merely outdated. Do not delete skills or obsolete/local files as part of this
+update. Copy complete skill payloads, including LICENSE, references, assets,
+scripts and tests, without running helpers just to install instructions.
+
+If an installation is manager-owned, use that manager's supported preview/update
+path and retain its state. Check which source revision it can actually install;
+do not bypass ownership by manually overwriting managed files or editing hashes.
+An ah-managed installation needs a CLI binary containing the target snapshot:
+ah skills update does not fetch GitHub. Missing new skills need an explicit
+selection in a capable installer. Report an unavailable snapshot as a blocker
+for that installation while completing independent safe updates elsewhere.
+
+Verify installed file identities and the host's actual discovery of both new
+skills, using its supported reload/inventory mechanism where available. Record
+the exact source revision for each updated skill and report updated, added,
+unchanged and conflicted skills, locations, backups and checks. This request
+authorizes the scoped updates and additions; ask only about concrete conflicts
+or genuinely ambiguous scope, not routine unchanged-file replacement.
+```
+
+Updating a Git clone only changes that clone. A separate copied installation needs
+its own update; each other machine does too. Prefer one recorded source revision
+per rollout. If an installation uses symlinks or a Git submodule instead of copies,
+update the actual source checkout/submodule and review its local changes; do not
+replace that arrangement with copied folders incidentally. Verify host discovery
+afterward instead of inferring it from a successful Git operation.
+
+### Validation boundaries
 
 `SKILL.md` owns a skill's trigger and procedure. Resolve resource links relative
 to their containing document. Run only relevant skill-local checks when the task
@@ -97,6 +162,8 @@ downstream consumer, not a prerequisite or the source of this collection. Its
 without initializing a Harness project or changing host permissions/configuration.
 Use a CLI build containing this lifecycle command; historical binaries may lack it.
 Inspect `ah skills list` for the actual embedded revision and domain membership.
+Read the preview's proposed changes and `conflicts` before applying. A successful
+dry-run exit code does not by itself mean the preview is free of conflicts.
 
 ```sh
 ah skills list
@@ -122,6 +189,23 @@ apply before content writes. Unchanged managed files can update to the embedded
 revision. Updates default to managed skills, preserve unrelated files and obsolete
 source files, and never prune previously installed domains. A newer CLI/source
 snapshot is needed to obtain newer upstream content; `update` does not fetch GitHub.
+
+An unqualified `ah skills update` covers already managed skills. It does not
+automatically add a newly introduced skill. Once the installed CLI actually lists
+the new names in its embedded snapshot, add them explicitly to the same target:
+
+```sh
+ah skills list
+ah skills install --target /path/to/project/.opencode/skills --skill chart-design --skill pdf-generation --dry-run
+ah skills install --target /path/to/project/.opencode/skills --skill chart-design --skill pdf-generation
+ah skills status --target /path/to/project/.opencode/skills
+```
+
+Use the existing target rather than creating a second project/global copy. A CLI
+upgrade is sufficient only if that build bundles the desired AI Skills revision;
+verify it with `ah skills list`. A merge in this source repository alone does not
+change an already installed binary. Do not hand-copy over `.ah-skills` ownership
+to work around an older snapshot; use a deliberate, state-aware migration if needed.
 
 Every change has a local backup journal, including prior management state.
 Rollback preflights current hashes and refuses to erase subsequent edits. It

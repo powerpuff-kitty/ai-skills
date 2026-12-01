@@ -1,0 +1,4 @@
+interface:
+  display_name: "PDF Generation"
+  short_description: "Generate and verify PDFs from code and source files"
+  default_prompt: "Use $pdf-generation to generate a PDF from the supplied source, choose an available rendering route, and verify content and every rendered page."

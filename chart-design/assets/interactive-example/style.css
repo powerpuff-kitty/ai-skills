@@ -1,0 +1,55 @@
+:root { color-scheme: light; font-family: system-ui, sans-serif; color: #173144; background: #f3f6f7; }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; }
+main { max-width: 1000px; margin: auto; padding: 32px 24px 48px; }
+h1 { margin: 8px 0 12px; font-size: clamp(1.7rem, 4vw, 2.3rem); line-height: 1.15; }
+h2 { font-size: 1.15rem; margin: 0 0 10px; }
+p { line-height: 1.55; }
+.eyebrow { font-size: .75rem; font-weight: 750; letter-spacing: .06em; text-transform: uppercase; color: #3e5869; }
+.intro { max-width: 760px; }
+.controls { display: flex; flex-wrap: wrap; align-items: end; gap: 16px; border: 1px solid #aebcc4; border-radius: 8px; padding: 16px; margin: 24px 0 16px; }
+.controls legend { font-weight: 700; padding: 0 6px; }
+.period-label { display: flex; flex-direction: column; gap: 6px; font-size: .875rem; font-weight: 650; }
+button, select { font: inherit; color: #173144; background: white; border: 1px solid #607c8c; border-radius: 5px; padding: 10px 12px; min-height: 44px; cursor: pointer; }
+button:hover { background: #e7f0f5; }
+input[type="checkbox"] { width: 20px; height: 20px; accent-color: #155e85; flex: 0 0 auto; }
+.check-label { display: flex; align-items: center; gap: 8px; min-height: 44px; font-size: .9rem; }
+:focus-visible { outline: 3px solid #00599c; outline-offset: 3px; }
+.summary { font-weight: 650; min-height: 3.1em; }
+figure { margin: 0; background: white; border: 1px solid #c5d0d6; border-radius: 8px; padding: 16px; }
+.help, figcaption, .source, caption { color: #3e5869; font-size: .875rem; }
+.help { margin: 0 0 8px; }
+#chart-shell { width: 100%; }
+#chart { display: block; width: 100%; height: auto; overflow: visible; }
+#chart text { font-family: system-ui, sans-serif; }
+.grid { stroke: #dce4e8; stroke-width: 1; }
+.zero { stroke: #4b687a; stroke-width: 1.5; }
+.bar { fill: #155e85; }
+.zero-mark { stroke: #155e85; stroke-width: 3; }
+.mark { cursor: pointer; }
+.hit { fill: transparent; stroke: transparent; stroke-width: 2; }
+.mark[aria-pressed="true"] .hit { fill: #155e8509; stroke: #607c8c; stroke-dasharray: 4 3; }
+.mark:focus { outline: none; }
+.mark:focus .hit, .mark:focus-visible .hit { stroke: #00599c; stroke-width: 3; stroke-dasharray: none; }
+.empty { padding: 48px 16px; text-align: center; border: 1px dashed #607c8c; border-radius: 4px; }
+figcaption { padding: 8px 0 0; line-height: 1.55; }
+.details { margin: 16px 0 24px; padding: 16px; background: #e5eef3; border-left: 4px solid #155e85; border-radius: 4px; }
+.details p { margin: 0; min-height: 1.55em; }
+table { width: 100%; border-collapse: collapse; background: white; }
+caption { text-align: left; padding-bottom: 12px; }
+th, td { padding: 12px; text-align: left; border-bottom: 1px solid #c5d0d6; }
+thead th { background: #e5eef3; }
+tbody th { font-weight: 500; }
+td { font-variant-numeric: tabular-nums; }
+.source { margin-top: 24px; }
+@media (max-width: 520px) {
+  main { padding: 20px 10px 32px; }
+  .controls { gap: 10px; padding: 12px; }
+  .period-label { width: 100%; }
+  .controls button { flex: 1 1 120px; }
+  figure { padding: 12px 4px; }
+  .help, figcaption { padding-left: 8px; padding-right: 8px; }
+  th, td { padding: 10px 6px; font-size: .8rem; }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; } }

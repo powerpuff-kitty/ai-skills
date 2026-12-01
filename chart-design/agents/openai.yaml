@@ -1,0 +1,4 @@
+interface:
+  display_name: "Chart Design"
+  short_description: "Build accessible, interactive data charts"
+  default_prompt: "Use $chart-design to build an interactive chart with useful exploration controls, keyboard and touch access, and synchronized chart, table and export values."

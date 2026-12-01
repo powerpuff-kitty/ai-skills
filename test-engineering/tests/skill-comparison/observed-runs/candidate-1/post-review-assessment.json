@@ -1,0 +1,33 @@
+{
+  "status": "pass",
+  "checks": [
+    {
+      "name": "active_contract_and_tie_identity",
+      "status": "pass"
+    },
+    {
+      "name": "archive_contract_and_distinct_fallback",
+      "status": "pass"
+    },
+    {
+      "name": "empty_active_is_list",
+      "status": "pass"
+    },
+    {
+      "name": "empty_archive_is_list",
+      "status": "pass"
+    },
+    {
+      "name": "active_caller",
+      "status": "pass"
+    },
+    {
+      "name": "archive_caller",
+      "status": "pass"
+    },
+    {
+      "name": "input_preserved",
+      "status": "pass"
+    }
+  ]
+}

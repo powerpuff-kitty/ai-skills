@@ -61,3 +61,13 @@ Use the [resolution record](../assets/resolution-record-template.md) to retain t
 decision and its evidence. The separate [fixture request](../tests/fixtures/request.md)
 provides a related raw task with a different starting component contract; its
 acceptance cases are not evidence of an executed agent run.
+
+For an inspectable completed adaptation, see the retained
+[button](../tests/observed/profile-busy/components/Button.vue),
+[form caller](../tests/observed/profile-busy/ProfileForm.vue), and
+[source-bound report](../tests/observed/profile-busy/report.md). This separate
+synthetic task extended a default-false busy prop and preserved existing callers.
+Its JavaScript control-flow checks are recorded in the
+[observations](../tests/observations-2026-12-01.md); Vue/browser/assistive behavior
+remains unverified. The task was executed before this completed answer was linked.
+It is now a worked example, so use a different raw task for future uncoached trials.

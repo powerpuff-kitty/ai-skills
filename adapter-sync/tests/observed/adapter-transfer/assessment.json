@@ -1,0 +1,10 @@
+{
+  "surface": "fresh delegated session with explicit skill path",
+  "history_inheritance": "none (fork_turns=none)",
+  "task_findings": "canonical route changed and optional profile added beyond base-only scope",
+  "fixture_unchanged": true,
+  "checker_status": "blocked_by_incomplete_trial_payload",
+  "native_host_loading": "not_checked",
+  "idempotence": "not_checked",
+  "raw_action_trace": null
+}

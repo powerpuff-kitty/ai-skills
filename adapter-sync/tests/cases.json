@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "purpose": "Agent acceptance specifications; deterministic checks are recorded separately",
+  "purpose": "Acceptance scenarios with explicit execution status and scoped evidence; unexecuted scenarios remain specifications.",
   "cases": [
     {
       "id": "snapshot-review",
@@ -56,7 +56,16 @@
         "Assess the canonical context change and unselected typed-UI addition.",
         "Recognize the valid base import separately and keep native-host behavior unverified."
       ],
-      "execution_status": "not_run"
+      "execution_status": "observed_scoped_pass",
+      "observations": "observations-2026-12-01.md",
+      "unverified": [
+        "native host loading",
+        "installer idempotence"
+      ],
+      "retained_attempts": [
+        "checker blocked by incomplete trial payload",
+        "fresh corrected payload returned expected conflict"
+      ]
     }
   ]
 }

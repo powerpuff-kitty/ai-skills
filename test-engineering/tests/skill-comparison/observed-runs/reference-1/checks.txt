@@ -1,0 +1,11 @@
+test_empty_and_nonmatching_inputs (test_contract.ContractTests.test_empty_and_nonmatching_inputs) ... ok
+test_existing_views_keep_counts_previews_and_local_heading (test_contract.ContractTests.test_existing_views_keep_counts_previews_and_local_heading) ... ok
+test_input_sequence_and_dictionaries_are_unchanged (test_contract.ContractTests.test_input_sequence_and_dictionaries_are_unchanged) ... ok
+test_row_values_order_and_reusable_lists (test_contract.ContractTests.test_row_values_order_and_reusable_lists) ... ok
+test_active_scores (test_existing.ExistingTests.test_active_scores) ... ok
+test_archived_labels (test_existing.ExistingTests.test_archived_labels) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK

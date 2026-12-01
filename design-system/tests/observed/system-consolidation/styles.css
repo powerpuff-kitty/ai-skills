@@ -1,0 +1,78 @@
+:root {
+  /* Accepted primitives. Keep the original units and geometry. */
+  --palette-ink: #202124;
+  --palette-white: #ffffff;
+  --palette-yellow-light: #fff3cd;
+  --palette-gray-dark: #161616;
+  --palette-blue-dark: #164d7a;
+  --palette-amber-dark: #4d2e00;
+  --space-2: 0.5rem;
+  --space-4: 1rem;
+  --radius-pill: 999px;
+  --radius-notice: 0.5rem;
+  --font-body: system-ui, sans-serif;
+  --focus-outline-width: 3px;
+  --focus-outline-offset: 3px;
+
+  /* Separate roles may share a primitive; never alias warnings to navigation. */
+  --surface-text: var(--palette-ink);
+  --surface-bg: var(--palette-white);
+  --nav-text: var(--palette-ink);
+  --nav-selected-bg: var(--palette-yellow-light);
+  --warning-text: var(--palette-ink);
+  --warning-bg: var(--palette-yellow-light);
+
+  color: var(--surface-text);
+  background: var(--surface-bg);
+  font-family: var(--font-body);
+}
+
+/* Native navigation link; aria-current="page" marks the selected destination. */
+.nav-item {
+  display: inline-block;
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-pill);
+  color: var(--nav-text);
+}
+
+.nav-item[aria-current="page"] {
+  background: var(--nav-selected-bg);
+}
+
+.nav-item:focus-visible {
+  outline: var(--focus-outline-width) solid currentColor;
+  outline-offset: var(--focus-outline-offset);
+}
+
+/* Informational content, with no action or focus behavior. */
+.notice--warning {
+  padding: var(--space-4);
+  border-radius: var(--radius-notice);
+  color: var(--warning-text);
+  background: var(--warning-bg);
+}
+
+[data-theme="dark"] {
+  --surface-text: var(--palette-white);
+  --surface-bg: var(--palette-gray-dark);
+  --nav-text: var(--palette-white);
+  --nav-selected-bg: var(--palette-blue-dark);
+  --warning-text: var(--palette-white);
+  --warning-bg: var(--palette-amber-dark);
+
+  color: var(--surface-text);
+  background: var(--surface-bg);
+}
+
+[data-theme="dark"] .nav-item {
+  color: var(--nav-text);
+}
+
+[data-theme="dark"] .nav-item[aria-current="page"] {
+  background: var(--nav-selected-bg);
+}
+
+[data-theme="dark"] .notice--warning {
+  color: var(--warning-text);
+  background: var(--warning-bg);
+}

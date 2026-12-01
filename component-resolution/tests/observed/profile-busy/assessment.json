@@ -1,0 +1,22 @@
+{
+  "surface": "fresh delegated session with explicit skill path",
+  "session_task": "/root/component_transfer",
+  "history_inheritance": "none (fork_turns=none)",
+  "input_manifest": "input-manifest.json",
+  "original_report": "report.md",
+  "changed_files": [
+    "project/project/src/ProfileForm.vue",
+    "project/project/src/components/Button.vue"
+  ],
+  "only_authorized_source_files_changed": true,
+  "accepted_scope": "source implementation and bounded JavaScript handler checks",
+  "native_host_loading": "not_checked",
+  "vue_compilation": "not_checked",
+  "browser_interaction": "not_checked",
+  "assistive_behavior": "not_checked",
+  "raw_action_trace": null,
+  "artifact_sha256": {
+    "components/Button.vue": "3ec81845069c7ffd179ab924b253241feb94e9211cf379c3fee7510474019a17",
+    "ProfileForm.vue": "fcf345e2b028ba0b815d721ebe8c8774e4692c6abb1479f76a8d134a1e106fd4"
+  }
+}

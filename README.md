@@ -170,6 +170,11 @@ automatic host selection. Keep the validation proportional to the change; a
 relevant wrong variant is useful evidence that a consequential check can detect
 the defect it targets.
 
+The [2026-12-01 comparison](test-engineering/tests/skill-comparison/observations-2026-12-01.md)
+retains eight explicit-procedure trials on one synthetic refactor, including
+baseline and reference arms. All passed the scoped checks; this does not establish
+a general effectiveness advantage or automatic host-loading support.
+
 [AI Agents](https://github.com/powerpuff-kitty/ai-agents) provides optional role profiles
 and teams. [Agentic Harness](https://github.com/powerpuff-kitty/agentic-harness) owns
 its project contract; related skills use that contract when the task calls for it.

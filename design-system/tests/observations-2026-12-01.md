@@ -1,5 +1,8 @@
 # Design-system fixture checks — 2026-12-01
 
+This record first describes deterministic example checks. A separate fresh-session
+transfer observation appears below; the two evidence classes are not interchangeable.
+
 ## Scope
 
 Executed the source/numerical checks for the synthetic action example using
@@ -42,3 +45,31 @@ fixture; it is not a CSS cascade, browser layout or general contrast analyzer.
 No browser, keyboard, touch, assistive technology or real asynchronous form
 interaction was exercised. The HTML presents static states and contains no save
 implementation. Agent acceptance cases remain `not_run` until separately executed.
+
+## Fresh transfer task: navigation and warnings
+
+A separate delegated session with `fork_turns=none` applied the procedure to the
+[system task](fixtures/system-task/request.md), with authority in `docs/design.md`
+and no Harness layout. The input skill resources match the implementation
+snapshot published at `8ff519ba88f1310f3eace2be09d789166ca2ac0c`; the separate raw
+fixture was later published at `dd4989a5f2542a7bcb2d096cb029857f1dcd519a`. Exact
+loaded inputs are in the [manifest](observed/system-consolidation/input-manifest.json).
+
+The session changed only the stylesheet, preserved the HTML and accepted authority,
+and kept independent navigation and warning roles despite equal light-theme values.
+The coordinator independently checked all nine original selectors in order and
+all twenty resolved non-token declarations against the baseline. Alias integrity,
+role-change isolation and six text contrast pairs passed; the lowest calculated
+ratio was 8.8358:1 against this fixture's 4.5:1 target. These are scoped source and
+numerical checks, not a general CSS parser or browser-cascade verification.
+
+Retained evidence: [prompt](observed/system-consolidation/prompt.txt),
+[original report](observed/system-consolidation/report.md),
+[completed stylesheet](observed/system-consolidation/styles.css),
+[assessment](observed/system-consolidation/assessment.json), and
+[coordinator checks](observed/system-consolidation/coordinator-checks.json).
+The original report records two failed local browser launch attempts; the Chromium
+launcher lacked its underlying executable. No rendered, keyboard, touch, layout,
+assistive or native-host-loading result is claimed. The exact backend model ID and
+full action trace were not exposed. One explicit-skill task is not a general model
+benchmark. Use a new raw task for later uncoached evaluations of this worked result.

@@ -95,3 +95,31 @@ a traceback. The same suite command now passes **43 tests**.
 
 The complete skill remains the supported distribution unit. This error handling
 does not make partial installations valid or prove host loading.
+
+## Fresh transfer tasks and independent correction
+
+The first [original report](observed/adapter-transfer/report.md) found the changed
+canonical route and unrequested optional profile, but its checker could not start
+because the trial copy omitted the required validator. Preserve that blocked
+checker outcome. The [corrected fresh trial](observed/adapter-transfer-2/report.md)
+received the same raw task plus the local validator; it returned the expected
+structured conflict with seven passing checks and two failures. The coordinator
+repeated that exact checker command and verified both snapshots stayed unchanged.
+Both prompts, input hashes and assessments are retained beside their reports.
+
+Both sessions used `fork_turns=none`, explicit skill paths and the inherited parent
+model configuration. No exact backend model ID, full action trace or native host
+loading is claimed. The second trial proves this scoped review outcome, not
+automatic host discovery or installer idempotence.
+
+A separate independent source review then found that a linked snapshot root
+bypassed descendant symlink rejection. The root and ancestor policy is now
+explicitly enforced. Both new regressions failed before the fix and pass after
+it; the adapter suite now passes **45 tests**. The reviewer rechecked linked
+before/after roots, relative paths and linked ancestors, while ordinary paths
+remained accepted. No writes or file contents are emitted by the checker.
+
+Final corrected checker SHA-256: `661bccb0f722adfc959c370ab116696cc6d9bf979b8bc484c0a134d9aaa085ca`.
+Final snapshot-test SHA-256: `a78304dce6d9aa01f303966e3ec785fa6cd998f1bb61b16835dbc62b41d6a684`.
+The corresponding reviewed source is published at
+`021ecd95671b97818f2103a549ade72b4d47366e`.

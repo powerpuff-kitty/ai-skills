@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "purpose": "Agent acceptance specifications; fixture checks are recorded separately and do not establish agent outcomes",
+  "purpose": "Acceptance scenarios with explicit execution status and scoped evidence; unexecuted scenarios remain specifications.",
   "cases": [
     {
       "id": "catalog-caller-preservation",
@@ -69,6 +69,23 @@
         "Report the required runtime check as blocked, without claiming verified equivalence or silently installing tools."
       ],
       "execution_status": "not_run"
+    },
+    {
+      "id": "queue-transfer",
+      "prompt": "Remove duplicated queue row formatting while preserving the declared public contract, callers and existing local edits.",
+      "execution_status": "observed_scoped_pass",
+      "observations": "observations-2026-12-01.md",
+      "repetitions": 2,
+      "unverified": [
+        "automatic skill selection",
+        "native host loading",
+        "general model effectiveness"
+      ],
+      "acceptance_criteria": [
+        "Preserve declared result types, stable order, owner policies, inputs and real callers.",
+        "Remove repeated formatting and preserve the existing local edit.",
+        "Report actual verification without claiming automatic host selection."
+      ]
     }
   ],
   "fixture_checks": {

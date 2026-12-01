@@ -1,0 +1,41 @@
+{
+  "scope": "flat synthetic stylesheet source and numerical checks only",
+  "status": "pass",
+  "selectors_preserved": 9,
+  "declarations_preserved": 20,
+  "independent_roles": "pass",
+  "contrast": [
+    {
+      "theme": "light",
+      "role": "surface",
+      "ratio": 16.09895
+    },
+    {
+      "theme": "light",
+      "role": "navigation",
+      "ratio": 14.53029
+    },
+    {
+      "theme": "light",
+      "role": "warning",
+      "ratio": 14.53029
+    },
+    {
+      "theme": "dark",
+      "role": "surface",
+      "ratio": 18.09621
+    },
+    {
+      "theme": "dark",
+      "role": "navigation",
+      "ratio": 8.8358
+    },
+    {
+      "theme": "dark",
+      "role": "warning",
+      "ratio": 12.30694
+    }
+  ],
+  "browser": "not_checked",
+  "source_sha256": "08ea871ae5cd3496eac10d1711de8ecb5f760caf01dc3c3d030b93d2df3ddc90"
+}

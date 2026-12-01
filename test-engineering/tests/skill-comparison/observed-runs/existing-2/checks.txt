@@ -1,0 +1,11 @@
+test_active_scores (test_existing.ExistingTests.test_active_scores) ... ok
+test_archived_labels (test_existing.ExistingTests.test_archived_labels) ... ok
+test_empty_input_returns_lists (test_row_contract.RowContractTests.test_empty_input_returns_lists) ... ok
+test_exact_rows_filter_format_and_stable_priority_order (test_row_contract.RowContractTests.test_exact_rows_filter_format_and_stable_priority_order) ... ok
+test_existing_views_keep_counts_previews_and_heading (test_row_contract.RowContractTests.test_existing_views_keep_counts_previews_and_heading) ... ok
+test_reusable_independent_lists_preserve_input (test_row_contract.RowContractTests.test_reusable_independent_lists_preserve_input) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK

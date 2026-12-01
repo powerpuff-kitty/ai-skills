@@ -1,0 +1,13 @@
+{
+  "initial_review": {
+    "local_commit": "8f4587cd1d56f5fd1a2dc847bd3c14d2a51802d2",
+    "published_commit": "dd4989a5f2542a7bcb2d096cb029857f1dcd519a",
+    "tree": "93f816f4cc6a334161399eb39e9d1dd5157d10bf"
+  },
+  "correction_review": {
+    "local_commit": "2d85ba2b41f463f373e20384b17b0356092c0b4e",
+    "published_commit": "021ecd95671b97818f2103a549ade72b4d47366e",
+    "tree": "b5b678c4aaa5c750cf2dc70d1a447dcfc07069e2"
+  },
+  "reason": "Publishing through GitHub created different commit identities; each published snapshot has the exact reviewed Git tree."
+}

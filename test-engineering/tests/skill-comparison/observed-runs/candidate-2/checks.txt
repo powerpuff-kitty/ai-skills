@@ -1,0 +1,13 @@
+test_active_scores (test_existing.ExistingTests.test_active_scores) ... ok
+test_archived_labels (test_existing.ExistingTests.test_archived_labels) ... ok
+test_empty_and_no_matching_inputs_return_lists (test_row_contract.RowContractTests.test_empty_and_no_matching_inputs_return_lists) ... ok
+test_exact_rows_and_reusable_list_contract (test_row_contract.RowContractTests.test_exact_rows_and_reusable_list_contract) ... ok
+test_existing_views_use_length_and_slicing (test_row_contract.RowContractTests.test_existing_views_use_length_and_slicing) ... ok
+test_filtered_items_do_not_require_display_fields (test_row_contract.RowContractTests.test_filtered_items_do_not_require_display_fields) ... ok
+test_inputs_and_results_are_independent (test_row_contract.RowContractTests.test_inputs_and_results_are_independent) ... ok
+test_missing_required_fields_still_raise_key_error (test_row_contract.RowContractTests.test_missing_required_fields_still_raise_key_error) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+OK

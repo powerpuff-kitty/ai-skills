@@ -78,6 +78,34 @@ class CatalogueChecks(unittest.TestCase):
         with self.assertRaises(CHECK.InputError):
             CHECK.check(self.data)
 
+    def test_cli_malformed_translation_method_is_unavailable(self):
+        script = ROOT / "scripts/check_catalogue.py"
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "catalogue.json"
+            for value in ([], {}, True, None, 7, "unsupported"):
+                with self.subTest(value=value):
+                    self.data["messages"][0]["targets"][0]["method"] = value
+                    with self.assertRaises(CHECK.InputError):
+                        CHECK.check(self.data)
+                    path.write_text(json.dumps(self.data), encoding="utf-8")
+                    result = subprocess.run([sys.executable, "-I", str(script), str(path)], capture_output=True, text=True)
+                    self.assertEqual(result.returncode, 2, result.stderr)
+                    output = json.loads(result.stdout)
+                    self.assertEqual(output["status"], "unavailable")
+                    self.assertIn("method", output["reason"])
+                    self.assertNotIn("Traceback", result.stderr)
+
+    def test_cli_excessive_json_nesting_is_unavailable(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "nested.json"
+            path.write_text('{"format_version":1,"unused":' + "[" * 10000 + "0" + "]" * 10000 + "}", encoding="utf-8")
+            result = subprocess.run([sys.executable, "-I", str(ROOT / "scripts/check_catalogue.py"), str(path)], capture_output=True, text=True)
+            self.assertEqual(result.returncode, 2, result.stderr)
+            output = json.loads(result.stdout)
+            self.assertEqual(output["status"], "unavailable")
+            self.assertIn("nesting", output["reason"])
+            self.assertNotIn("Traceback", result.stderr)
+
     def test_cli_statuses_and_duplicate_json_key(self):
         script = ROOT / "scripts/check_catalogue.py"
         valid = subprocess.run([sys.executable, "-I", str(script), str(FIXTURE)], capture_output=True, text=True)

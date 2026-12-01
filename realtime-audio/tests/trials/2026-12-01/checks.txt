@@ -1,0 +1,149 @@
+COMMAND: /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python /workspace/scratch/272a711f8ecb/ai-skills/realtime-audio/scripts/check_pcm_timeline.py /workspace/scratch/272a711f8ecb/domain-skills-trials/realtime-audio/input/manifest.json
+STDOUT:
+{
+  "status": "fail",
+  "reason": "Source frame span differs from accepted acquisition interval"
+}
+STDERR:
+
+EXIT CODE: 1
+INDEPENDENT BYTE AND FRAME INSPECTION:
+{
+  "file_bytes": 108,
+  "sha256": "df5764fd0e893692aa0a5d314db1bd4ca4370e6ec628b3329a3cc52a972e0648",
+  "wave_params": {
+    "nchannels": 2,
+    "sampwidth": 2,
+    "framerate": 8000,
+    "nframes": 16,
+    "comptype": "NONE",
+    "compname": "not compressed"
+  },
+  "header_hex_first_44_bytes": "524946466400000057415645666d74201000000001000200401f0000007d0000040010006461746140000000",
+  "payload_bytes": 64,
+  "decoded_pcm16_frames": [
+    [
+      0,
+      0
+    ],
+    [
+      500,
+      -250
+    ],
+    [
+      1000,
+      -500
+    ],
+    [
+      1500,
+      -750
+    ],
+    [
+      2000,
+      -1000
+    ],
+    [
+      2500,
+      -1250
+    ],
+    [
+      3000,
+      -1500
+    ],
+    [
+      3500,
+      -1750
+    ],
+    [
+      4000,
+      -2000
+    ],
+    [
+      4500,
+      -2250
+    ],
+    [
+      5000,
+      -2500
+    ],
+    [
+      5500,
+      -2750
+    ],
+    [
+      6000,
+      -3000
+    ],
+    [
+      6500,
+      -3250
+    ],
+    [
+      7000,
+      -3500
+    ],
+    [
+      7500,
+      -3750
+    ]
+  ],
+  "channel_stats": [
+    {
+      "channel_index": 0,
+      "min": 0,
+      "max": 7500,
+      "rms_raw": 4401.704215414752,
+      "rail_count": 0
+    },
+    {
+      "channel_index": 1,
+      "min": -3750,
+      "max": 0,
+      "rms_raw": 2200.852107707376,
+      "rail_count": 0
+    }
+  ],
+  "equal_weight_mono_samples_raw": [
+    0.0,
+    125.0,
+    250.0,
+    375.0,
+    500.0,
+    625.0,
+    750.0,
+    875.0,
+    1000.0,
+    1125.0,
+    1250.0,
+    1375.0,
+    1500.0,
+    1625.0,
+    1750.0,
+    1875.0
+  ],
+  "equal_weight_mono_peak_raw": 1875.0,
+  "wav_duration_ms": 2.0,
+  "captured_frame_span": 20,
+  "captured_span_duration_ms": 2.5,
+  "declared_block_end_frame": 16,
+  "timing_from_frame_boundaries": [
+    {
+      "start_frame": 0,
+      "end_frame_exclusive": 8,
+      "capture_start_ms": 100.0,
+      "capture_end_boundary_ms": 101.0,
+      "arrival_ms": 103,
+      "arrival_minus_start_ms": 3.0,
+      "arrival_minus_end_boundary_ms": 2.0
+    },
+    {
+      "start_frame": 8,
+      "end_frame_exclusive": 16,
+      "capture_start_ms": 101.0,
+      "capture_end_boundary_ms": 102.0,
+      "arrival_ms": 105.5,
+      "arrival_minus_start_ms": 4.5,
+      "arrival_minus_end_boundary_ms": 3.5
+    }
+  ]
+}

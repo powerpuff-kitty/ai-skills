@@ -1,0 +1,50 @@
+{
+  "format_version": 1,
+  "contract": {
+    "width": 4,
+    "height": 3,
+    "layout": "rgba8-top-left",
+    "color_space": "srgb",
+    "alpha": "straight"
+  },
+  "renderer_id": "synthetic-hand-authored-v1",
+  "source_revision": "fixture-v1",
+  "decoder_id": "unencoded-fixture-v1",
+  "recipe": {
+    "path": "recipe.json",
+    "sha256": "987a95b48fdab9197fc15d0e74fce8e79414f28df9a0eb72262167dafb934597"
+  },
+  "reference": {
+    "path": "reference.rgba",
+    "sha256": "1db494b4e9781c5e422f4ab27ffd36b235ee27514ee00206e8ec4b80c87addc5",
+    "renderer_id": "synthetic-hand-authored-v1",
+    "source_revision": "fixture-v1",
+    "recipe_sha256": "987a95b48fdab9197fc15d0e74fce8e79414f28df9a0eb72262167dafb934597",
+    "width": 4,
+    "height": 3
+  },
+  "tiles": [
+    {
+      "path": "left.rgba",
+      "sha256": "499838b759498414aee5f13c1901ed456272b6fad38116cbd40b882e1a16589d",
+      "renderer_id": "synthetic-hand-authored-v1",
+      "source_revision": "fixture-v1",
+      "recipe_sha256": "987a95b48fdab9197fc15d0e74fce8e79414f28df9a0eb72262167dafb934597",
+      "x": 0,
+      "y": 0,
+      "width": 2,
+      "height": 3
+    },
+    {
+      "path": "right.rgba",
+      "sha256": "d874c1b068a1a2882f85b280c5d60e40b6739d71c0b468949807a93b42ee8825",
+      "renderer_id": "synthetic-hand-authored-v1",
+      "source_revision": "fixture-v1",
+      "recipe_sha256": "987a95b48fdab9197fc15d0e74fce8e79414f28df9a0eb72262167dafb934597",
+      "x": 2,
+      "y": 0,
+      "width": 2,
+      "height": 3
+    }
+  ]
+}

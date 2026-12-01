@@ -1,0 +1,16 @@
+{
+  "LICENSE": "da8e7b98c9f5547396031dd15ffe7a820eb8c2b9e4d1b32c9eb69bbc0d2c5af4",
+  "SKILL.md": "1c560ab44405a8b01af4cdd3526e652674432292228fd1768d1603a3015a04e1",
+  "agents/openai.yaml": "0646b0506d07beccfc5f82d8b436435c84751f290db30c83ff025d958a63e93d",
+  "assets/asset-record.md": "c2661acd505c396d50bd52e62695dc8ed4c2b64cb62924ef88e6851c01571bbd",
+  "references/preparation-and-exchange.md": "532d39b0385ee1f388259fdb38754a7778ef6771ad051f2ce692379453b76dd0",
+  "references/worked-cases.md": "987d9b044bcde131cfd5a1c1e3642d73bf1b0ee16aec97503b45858b3147e8ed",
+  "scripts/check_asset_records.py": "d9d35aab9d13fbe0938e9a7defa813aa24fa6c369c57f88058db5f233682698b",
+  "tests/cases.json": "077b232ea854f4a8f9a154fd81c248015983f34f74e7335c61441c2af8cbce47",
+  "tests/fixtures/candidate-inspection.json": "01af28d1bda1cd13b8e5576de9cf5dea614e12371e0cafa8d05761c773755c10",
+  "tests/fixtures/candidate.obj": "6d03d8e311e383923fe8d50d2d37f480d5d18539695c584c31a83cf0c23f54be",
+  "tests/fixtures/manifest.json": "39e4d8875ede338bc2c8145907f3bd7ff77e5d768afa88754493259cc3ea4e55",
+  "tests/fixtures/source-inspection.json": "ece0a107683c0f68ad0f50cba92a98a8c3d3588453e764f44e4f04bb5b86fce2",
+  "tests/fixtures/source.obj": "0c84975d001dc7bcc41b57e5c53a8b1991d1996adce112690c0ec839d847cb63",
+  "tests/test_evidence.py": "c4259cb508b9a1c5127ebd9bf092f9653f5f2882ed3ffe7712aac5fc83e1c31e"
+}

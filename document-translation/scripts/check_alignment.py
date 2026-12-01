@@ -160,7 +160,8 @@ def check(manifest_path):
             errors.append(key + ": duplicate source segment id")
         source_ids.append(key)
         source_text = text(segment.get("text"), "source text")
-        if segment.get("kind") not in {"heading", "paragraph", "table", "caption", "footnote", "list"}:
+        kind = text(segment.get("kind"), "source segment kind")
+        if kind not in {"heading", "paragraph", "table", "caption", "footnote", "list"}:
             raise InputError("unsupported source segment kind")
         anchor = obj(segment.get("anchor"), "segment anchor")
         if "page" not in anchor and "locator" not in anchor:
@@ -216,6 +217,8 @@ def main(argv=None):
     try:
         result = check(args.manifest)
         code = 0 if result["status"] == "pass" else 1
+    except RecursionError:
+        result, code = {"status": "unavailable", "reason": "evidence nesting exceeds supported depth"}, 2
     except (ValueError, OSError, UnicodeError) as exc:
         result, code = {"status": "unavailable", "reason": str(exc)}, 2
     print(json.dumps(result, ensure_ascii=False, indent=2, allow_nan=False))

@@ -1,0 +1,30 @@
+{
+  "format_version": 1,
+  "contract": {
+    "simulation_hz": 60,
+    "seed": 42,
+    "build_id": "hand-recorded-synthetic-v1",
+    "accepted_final_state": {
+      "x": 2,
+      "ammo": 2,
+      "alive": true
+    },
+    "durable_reward_keys": [
+      "first-finish"
+    ]
+  },
+  "inputs": {
+    "path": "input.json",
+    "sha256": "f8838c63300566650929d82bdfbdf26a66b1b1a53ffafa261f2d346c344aee8c"
+  },
+  "runs": [
+    {
+      "path": "steady.json",
+      "sha256": "e47ccbab0072a05fec426287bee16a4ac9d1e978236dc6d9bfa8edfdf15564f9"
+    },
+    {
+      "path": "jitter.json",
+      "sha256": "9ff27af834c9f85fd77176bd036ba6f07e9ea62c228f3190ea7ce3cdaa5e965e"
+    }
+  ]
+}

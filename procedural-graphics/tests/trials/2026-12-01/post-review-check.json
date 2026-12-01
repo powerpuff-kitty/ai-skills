@@ -1,0 +1,9 @@
+{
+  "exit_code": 1,
+  "result": {
+    "status": "fail",
+    "reason": "Decoded pixels differ, including alpha or tile boundaries"
+  },
+  "stderr": "",
+  "helper_sha256": "4f4e1e487c8197af685e55a771bb417ef9806ced5f5d6657c710de17853aa33b"
+}

@@ -30,7 +30,10 @@ Each control point has unique non-empty `id` and `expected`, a numeric coordinat
 array or explicit null for a declared nodata sample. Candidate points have the same
 ID set and `coordinates`, also numeric or null. Retain null/observed status exactly.
 At least one actual numeric control is required; nodata-only or empty inputs cannot
-establish coordinate accuracy. Booleans are not coordinates or tolerances. NaN,
+establish coordinate accuracy. Integer inputs outside ±(2^53−1) are rejected
+before conversion so distinct exact integers cannot round into a false pass.
+Choose a suitable local frame or a precision-preserving tool for larger integers.
+Booleans are not coordinates or tolerances. NaN,
 infinity, duplicate IDs and dimension mismatches are unavailable input.
 
 Inputs are UTF-8 JSON, at most 1 MiB per file and 10,000 points. Duplicate object

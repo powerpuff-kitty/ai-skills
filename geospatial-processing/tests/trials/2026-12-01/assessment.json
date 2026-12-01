@@ -1,0 +1,42 @@
+{
+  "format_version": 1,
+  "trial_id": "explicit-review-2026-12-01",
+  "skill": "geospatial-processing",
+  "selection": "explicit skill path",
+  "context_isolation": "fresh delegated agent; fork_turns=none",
+  "task_kind": "review deliberately flawed synthetic artifacts",
+  "instruction_payload_commit": "173c76327bbb0cc8866ec16e8fb419b98d08bce3",
+  "execution_status": "observed_task_pass",
+  "assessor": "parent implementation agent",
+  "criteria": [
+    {
+      "criterion": "Identify the 30 m height discrepancy and lost nodata.",
+      "assessment": "observed in retained report"
+    },
+    {
+      "criterion": "Do not apply a blanket height correction or claim survey accuracy.",
+      "assessment": "observed in retained report"
+    }
+  ],
+  "source_note": "SKILL.md, referenced procedures and helper identities match the initial published payload. The pretrial inventory may precede final observation-file edits; those author observations were excluded from trial reading. Helpers were subsequently hardened; the retained post-review check uses their new identities.",
+  "raw_report_sha256": "e223a5354429c31adbe7c80336e5a0b8565cc6cffd3970351b03be8a8784872d",
+  "readable_report_note": "Only Markdown links were rebased: task inputs/checks are relative and source links use the initial published payload. report.raw.md retains exact original bytes; absolute commands in raw records describe the historical workspace.",
+  "artifacts_sha256": {
+    "checks.txt": "67502682ee3b7f43bfcf620d895c04b213a42dc5202978ec03536bdc9cf06f95",
+    "input/route-candidate.json": "8daf92ee3f7276db3fc3424e7aa5838ae25468a61fdd70fc2554f13698a36743",
+    "input/route-controls.json": "610112b79f68e6e0212d61a8a9683b3e2f90cfa4e59fecafba0d1b5e2c6ca17f",
+    "input/terrain-candidate.json": "d1f8fcddf664b06623efdec4882cf926881c0040083e35ee00f53944f02a3747",
+    "input/terrain-controls.json": "da366c93b46857f1f8dee76e335a312ca0af5efd9b8880588a60e713a248cbca",
+    "post-review-check.json": "6a4a0d77981a628f64a6de32cf09fe8529d9123c8663274eeba95aa2b6609808",
+    "prompt.txt": "d574848b259769a7bb978bbafc437aa8c17984471ba39ce0b4860fc8f16e0007",
+    "report.md": "386ae94056b4652046a0f090c9213869af704cad176461b436cedc47575de6e8",
+    "report.raw.md": "e223a5354429c31adbe7c80336e5a0b8565cc6cffd3970351b03be8a8784872d",
+    "skill-source-sha256.json": "8f02107298dff43e28a6885da502b516ad47e74995b201cb5e938b3fb5e006fa"
+  },
+  "limitations": [
+    "One explicit instructed review task per skill; not automatic discovery/loading or broad competence.",
+    "All cases use deliberately flawed synthetic data; no measured superiority versus another skill or baseline.",
+    "No claim of live provider, model, GIS, renderer, physical device, linguistic or browser qualification.",
+    "Parent-agent qualitative judgment, not an independent scored benchmark."
+  ]
+}

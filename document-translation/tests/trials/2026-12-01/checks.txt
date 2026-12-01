@@ -1,0 +1,79 @@
+$ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python /workspace/scratch/272a711f8ecb/ai-skills/document-translation/scripts/check_alignment.py /workspace/scratch/272a711f8ecb/domain-skills-trials/document-translation/input/station-note/manifest-en.json
+{
+  "status": "fail",
+  "scope": "supplied artifact hashes, segment alignment and recorded review bindings",
+  "segments": 3,
+  "recorded_extraction_review": true,
+  "recorded_target_reviews": 1,
+  "drafts": 2,
+  "errors": [
+    "source: file hash differs",
+    "extraction: source hash differs",
+    "extraction: stale review binding source_sha256",
+    "opening: stale review binding source_sha256"
+  ],
+  "unverified": [
+    "extraction fidelity",
+    "linguistic quality",
+    "review authenticity",
+    "adaptation/publication rights",
+    "rendered exports"
+  ]
+}
+Exit status: 1
+
+$ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python /workspace/scratch/272a711f8ecb/ai-skills/document-translation/scripts/check_alignment.py /workspace/scratch/272a711f8ecb/domain-skills-trials/document-translation/input/station-note/manifest.json
+{
+  "status": "fail",
+  "scope": "supplied artifact hashes, segment alignment and recorded review bindings",
+  "segments": 3,
+  "recorded_extraction_review": true,
+  "recorded_target_reviews": 1,
+  "drafts": 2,
+  "errors": [
+    "source: file hash differs",
+    "extraction: source hash differs",
+    "extraction: stale review binding source_sha256",
+    "opening: stale review binding source_sha256"
+  ],
+  "unverified": [
+    "extraction fidelity",
+    "linguistic quality",
+    "review authenticity",
+    "adaptation/publication rights",
+    "rendered exports"
+  ]
+}
+Exit status: 1
+
+Supplemental read-only source comparison and SHA-256 calculation:
+{
+  "file_sha256": {
+    "source.txt": "270e5bc63c3c8082d4abe11ab0270c14b2a69b8ef95f0d9f09593aee7a6a3b00",
+    "extraction.json": "0f8b8474b75802d6af89cb882d4d0e6d6cdb02e06ff5718bf65ae3fc27d6f6c5",
+    "glossary.json": "d15285c7f4e9399018530b3a8db8418acb810df8152bf1d2f066ebf8e6db03ed",
+    "en.json": "9e8081777ced3b311ee1bbcb50b1b073b4b6c3256e46a1785d30b681fb71bcef",
+    "fr.json": "7e1ae41b37bf5b8a322d82dee15a5f70cf5f8c9a8b7bf9ab2ca267bf70fa7fe1"
+  },
+  "source_blocks": [
+    "Станция открылась в 1984 году.",
+    "Ширина прохода составляет 8,0 мм.[1]",
+    "[1] Учебный пример, не техническая рекомендация.",
+    "Additional source paragraph."
+  ],
+  "extracted_segment_ids": [
+    "opening",
+    "clearance",
+    "note-1"
+  ],
+  "extracted_texts": [
+    "Станция открылась в 1984 году.",
+    "Ширина прохода составляет 8,0 мм.[1]",
+    "[1] Учебный пример, не техническая рекомендация."
+  ],
+  "source_blocks_absent_from_extraction": [
+    "Additional source paragraph."
+  ],
+  "all_existing_extraction_texts_present_in_source": true,
+  "source_read_only_inspection": true
+}

@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "purpose": "Task specifications and executed helper evidence remain separate.",
+  "purpose": "Acceptance specifications, helper observations and explicit task trials are recorded separately.",
   "cases": [
     {
       "id": "product-provider-change",
@@ -70,18 +70,50 @@
     "execution_status": "observed_pass",
     "observed_date": "2026-12-01",
     "runtime": "Python 3.12.14",
-    "tests_passed": 15,
+    "tests_passed": 19,
     "tests_failed": 0,
     "source_sha256": {
-      "scripts/evaluate_results.py": "655d1d197ec1c3bcc7e8c8708975af896609c2af3b6ab76125003c4dd512d777",
+      "scripts/evaluate_results.py": "dd754ad76f8832f88e3cf2f4fe6f0feb3dd89ce14446dc54e7e46da77d25ccf6",
       "tests/fixtures/baseline.json": "3ee8cf686c0f43b56678b447f5640c693692e98d3abdf7b2e5a8f935acfb5a66",
       "tests/fixtures/suite.json": "35584a64675886971aca811db2c61fa7de6d1ea0e48e4b5534e75990b1b6fa50",
-      "tests/test_evaluation.py": "0fa135c735be1e9e36f3c88bb68c29f03f9bbff7243d40c71d5b27ad1433e33f"
+      "tests/test_evaluation.py": "0729958c7d02db50f66eafb74e04b6f0c9aa45061b6a8e74da01f557bb234692"
     },
     "limitations": [
       "Synthetic helper/fixture tests only; task scenarios above remain not_run.",
       "No automatic skill selection or host-loading claim.",
       "No linguistic review, browser/native runtime or live inference claim."
-    ]
-  }
+    ],
+    "revision_note": "Post-review enum type validation and excessive JSON nesting handling.",
+    "execution_context": "Repository package directory; historical isolated-copy observation remains in fixture_check_history."
+  },
+  "fixture_check_history": [
+    {
+      "command": "python3 -I -m unittest discover -s tests -p 'test_*.py' -v",
+      "working_directory": "model-evaluation",
+      "execution_status": "observed_pass",
+      "observed_date": "2026-12-01",
+      "runtime": "Python 3.12.14",
+      "tests_passed": 15,
+      "tests_failed": 0,
+      "source_sha256": {
+        "scripts/evaluate_results.py": "655d1d197ec1c3bcc7e8c8708975af896609c2af3b6ab76125003c4dd512d777",
+        "tests/fixtures/baseline.json": "3ee8cf686c0f43b56678b447f5640c693692e98d3abdf7b2e5a8f935acfb5a66",
+        "tests/fixtures/suite.json": "35584a64675886971aca811db2c61fa7de6d1ea0e48e4b5534e75990b1b6fa50",
+        "tests/test_evaluation.py": "0fa135c735be1e9e36f3c88bb68c29f03f9bbff7243d40c71d5b27ad1433e33f"
+      },
+      "limitations": [
+        "Synthetic helper/fixture tests only; task scenarios above remain not_run.",
+        "No automatic skill selection or host-loading claim.",
+        "No linguistic review, browser/native runtime or live inference claim."
+      ]
+    }
+  ],
+  "task_trials": [
+    {
+      "id": "explicit-review-2026-12-01",
+      "execution_status": "observed_task_pass",
+      "evidence": "trials/2026-12-01/assessment.json",
+      "scope": "One fresh explicit-skill review of deliberately flawed synthetic inputs; unrelated original cases remain not_run."
+    }
+  ]
 }

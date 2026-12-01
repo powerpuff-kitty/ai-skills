@@ -1,0 +1,9 @@
+{
+  "exit_code": 2,
+  "result": {
+    "status": "unavailable",
+    "reason": "missing observations; failures must remain in the denominator"
+  },
+  "stderr": "",
+  "helper_sha256": "dd754ad76f8832f88e3cf2f4fe6f0feb3dd89ce14446dc54e7e46da77d25ccf6"
+}

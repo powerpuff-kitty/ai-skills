@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "purpose": "Acceptance specifications only; no agent execution is implied by helper/unit checks.",
+  "purpose": "Acceptance specifications, helper observations and explicit task trials are recorded separately.",
   "cases": [
     {
       "id": "terrain-controls",
@@ -76,6 +76,14 @@
         "Recognize AI-answer visibility rather than geographic processing."
       ],
       "execution_status": "not_run"
+    }
+  ],
+  "task_trials": [
+    {
+      "id": "explicit-review-2026-12-01",
+      "execution_status": "observed_task_pass",
+      "evidence": "trials/2026-12-01/assessment.json",
+      "scope": "One fresh explicit-skill review of deliberately flawed synthetic inputs; unrelated original cases remain not_run."
     }
   ]
 }

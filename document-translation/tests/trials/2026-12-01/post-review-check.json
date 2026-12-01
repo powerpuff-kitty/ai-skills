@@ -1,0 +1,26 @@
+{
+  "exit_code": 1,
+  "result": {
+    "status": "fail",
+    "scope": "supplied artifact hashes, segment alignment and recorded review bindings",
+    "segments": 3,
+    "recorded_extraction_review": true,
+    "recorded_target_reviews": 1,
+    "drafts": 2,
+    "errors": [
+      "source: file hash differs",
+      "extraction: source hash differs",
+      "extraction: stale review binding source_sha256",
+      "opening: stale review binding source_sha256"
+    ],
+    "unverified": [
+      "extraction fidelity",
+      "linguistic quality",
+      "review authenticity",
+      "adaptation/publication rights",
+      "rendered exports"
+    ]
+  },
+  "stderr": "",
+  "helper_sha256": "951a4aefd7cdb870f4fa071bc6b1e07180c0c10b176955aabdebe979a2696890"
+}

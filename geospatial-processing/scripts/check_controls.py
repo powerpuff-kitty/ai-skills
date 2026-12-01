@@ -49,6 +49,8 @@ def array(value, field, maximum=10000):
 def number(value, field):
     if type(value) not in (int, float):
         raise ValueError(field + " must be numeric, not boolean")
+    if type(value) is int and abs(value) > 2**53 - 1:
+        raise ValueError(field + " integer is outside the exact floating-point comparison range")
     try:
         value = float(value)
     except OverflowError as error:

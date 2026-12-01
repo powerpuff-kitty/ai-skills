@@ -75,6 +75,7 @@ def run(args):
             page.locator("#losses").check()
             require(page.locator(".mark").count() == 1, "Filtered chart mismatch")
             require(page.locator("#table-rows tr").count() == 1, "Filtered table mismatch")
+            require("-10" in page.locator("#summary").inner_text(), "Filtered summary mismatch")
             require("April" in page.locator("#details").inner_text(), "Removed selection stayed stale")
             with page.expect_download() as downloaded:
                 page.locator("#download").click()

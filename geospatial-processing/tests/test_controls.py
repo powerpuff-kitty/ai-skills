@@ -20,6 +20,13 @@ def fixture(stem="terrain"):
 
 
 class ControlTests(unittest.TestCase):
+    def test_large_integer_coordinates_cannot_round_into_a_pass(self):
+        controls, candidate = fixture("route")
+        controls["points"][0]["expected"][0] = 9007199254740992
+        candidate["points"][0]["coordinates"][0] = 9007199254740993
+        with self.assertRaisesRegex(ValueError, "exact floating-point"):
+            HELPER.assess(controls, candidate)
+
     def test_terrain_and_route_controls_pass(self):
         for stem in ("terrain", "route"):
             with self.subTest(stem=stem):

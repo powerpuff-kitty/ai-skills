@@ -145,7 +145,8 @@ def check(data):
                 errors.append(label + ": interpolation parameters differ")
             if any(x not in translated for x in protected):
                 errors.append(label + ": protected token missing")
-            if target.get("method") not in {"authored", "machine-assisted", "imported"}:
+            method = text(target.get("method"), "translation method")
+            if method not in {"authored", "machine-assisted", "imported"}:
                 raise InputError("unsupported translation method")
             review = object_value(target.get("review"), "review")
             if review.get("status") == "draft":
@@ -184,6 +185,8 @@ def main(argv=None):
     try:
         result = check(read_json(args.catalogue))
         code = 0 if result["status"] == "pass" else 1
+    except RecursionError:
+        result, code = {"status": "unavailable", "reason": "evidence nesting exceeds supported depth"}, 2
     except (ValueError, OSError, UnicodeError) as exc:
         result, code = {"status": "unavailable", "reason": str(exc)}, 2
     print(json.dumps(result, ensure_ascii=False, indent=2, allow_nan=False))

@@ -1,0 +1,30 @@
+{
+  "format_version": 1,
+  "document_id": "synthetic-station-note",
+  "source_language": "ru",
+  "target_language": "fr",
+  "fixture_notice": "Authored synthetic content and review records; no human-review or source-corpus completion claim.",
+  "source": {
+    "path": "source.txt",
+    "sha256": "6b20906f50535c041f5c07680aa47bb1037fcfeb12fa47dbef674dccb5a27c63"
+  },
+  "extraction": {
+    "path": "extraction.json",
+    "sha256": "0f8b8474b75802d6af89cb882d4d0e6d6cdb02e06ff5718bf65ae3fc27d6f6c5"
+  },
+  "glossary": {
+    "path": "glossary.json",
+    "sha256": "d15285c7f4e9399018530b3a8db8418acb810df8152bf1d2f066ebf8e6db03ed"
+  },
+  "translation": {
+    "path": "fr.json",
+    "sha256": "7e1ae41b37bf5b8a322d82dee15a5f70cf5f8c9a8b7bf9ab2ca267bf70fa7fe1"
+  },
+  "extraction_review": {
+    "status": "reviewed",
+    "reviewer": "synthetic-review-record",
+    "reviewed_at": "2026-12-01T10:00:00Z",
+    "source_sha256": "6b20906f50535c041f5c07680aa47bb1037fcfeb12fa47dbef674dccb5a27c63",
+    "extraction_sha256": "0f8b8474b75802d6af89cb882d4d0e6d6cdb02e06ff5718bf65ae3fc27d6f6c5"
+  }
+}

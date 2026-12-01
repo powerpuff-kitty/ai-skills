@@ -1,0 +1,12 @@
+{
+  "check": "multilingual-source",
+  "command": [
+    "python3",
+    "/workspace/scratch/272a711f8ecb/domain-skills-review/source/pdf-generation/assets/multilingual-example.py",
+    "--output",
+    "/workspace/scratch/272a711f8ecb/domain-skills-review/existing-extensions/multilingual.docx"
+  ],
+  "exit_code": 0,
+  "stdout": "{\"status\": \"source_written\", \"output\": \"/workspace/scratch/272a711f8ecb/domain-skills-review/existing-extensions/multilingual.docx\", \"ledger_rows\": 70, \"fonts\": [\"DejaVu Sans\", \"Noto Sans CJK JP\", \"Noto Naskh Arabic\"], \"pdf_rendering\": \"not_run\", \"visual_review\": \"not_run\"}\n",
+  "stderr": ""
+}

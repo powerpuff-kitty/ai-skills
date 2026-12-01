@@ -1,0 +1,20 @@
+test_additive_txt_cannot_remove_existing_verification (test_dns_plan.DnsPlanTests.test_additive_txt_cannot_remove_existing_verification) ... ok
+test_apex_flattening_is_not_silently_certified (test_dns_plan.DnsPlanTests.test_apex_flattening_is_not_silently_certified) ... ok
+test_app_and_additive_mail_changes_pass (test_dns_plan.DnsPlanTests.test_app_and_additive_mail_changes_pass) ... ok
+test_before_hash_drift_is_a_conflict (test_dns_plan.DnsPlanTests.test_before_hash_drift_is_a_conflict) ... ok
+test_cli_pass_conflict_and_unavailable (test_dns_plan.DnsPlanTests.test_cli_pass_conflict_and_unavailable) ... ok
+test_cname_conflict_fails_even_when_declared (test_dns_plan.DnsPlanTests.test_cname_conflict_fails_even_when_declared) ... ok
+test_duplicate_rrset_or_operations_are_unavailable (test_dns_plan.DnsPlanTests.test_duplicate_rrset_or_operations_are_unavailable) ... ok
+test_explicit_remove_is_supported_without_extra_permission_gate (test_dns_plan.DnsPlanTests.test_explicit_remove_is_supported_without_extra_permission_gate) ... ok
+test_noop_plan_is_valid (test_dns_plan.DnsPlanTests.test_noop_plan_is_valid) ... ok
+test_owner_case_and_value_order_do_not_create_changes (test_dns_plan.DnsPlanTests.test_owner_case_and_value_order_do_not_create_changes) ... ok
+test_provider_attribute_types_are_preserved (test_dns_plan.DnsPlanTests.test_provider_attribute_types_are_preserved) ... ok
+test_txt_case_is_not_normalized_away (test_dns_plan.DnsPlanTests.test_txt_case_is_not_normalized_away) ... ok
+test_unlisted_ttl_or_provider_flag_change_fails (test_dns_plan.DnsPlanTests.test_unlisted_ttl_or_provider_flag_change_fails) ... ok
+test_unrelated_mail_change_fails (test_dns_plan.DnsPlanTests.test_unrelated_mail_change_fails) ... ok
+test_zone_suffix_attack_and_boolean_ttl_are_unavailable (test_dns_plan.DnsPlanTests.test_zone_suffix_attack_and_boolean_ttl_are_unavailable) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.272s
+
+OK

@@ -121,5 +121,17 @@ class EvidenceTests(unittest.TestCase):
             checker.check(self.path)
 
 
+    def test_malformed_path_and_large_integer_keep_structured_cli_outcome(self):
+        self.data["inputs"]["path"] = "invalid\x00.json"
+        self.save()
+        for malformed in (self.path.read_text(), '{"format_version":1,"x":' + "9" * 5000 + "}"):
+            with self.subTest(kind="nul path" if "invalid" in malformed else "large integer"):
+                self.path.write_text(malformed)
+                result = subprocess.run([sys.executable, "-B", "-I", str(SCRIPT), str(self.path)], capture_output=True, text=True)
+                self.assertEqual(1, result.returncode, result.stderr)
+                self.assertEqual("fail", json.loads(result.stdout)["status"])
+                self.assertNotIn("Traceback", result.stderr)
+
+
 if __name__ == "__main__":
     unittest.main()

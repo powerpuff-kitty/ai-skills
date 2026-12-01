@@ -1,0 +1,21 @@
+{
+  "format_version": 1,
+  "zone": "example.test.",
+  "before_sha256": "183e7c17da288338531a010a404861b0e7b4c7476318af9f432dcaf79e97ed06",
+  "changes": [
+    {
+      "action": "set",
+      "record": {
+        "name": "app.example.test.",
+        "type": "CNAME",
+        "ttl": 300,
+        "values": [
+          "edge.example.test."
+        ],
+        "attributes": {
+          "proxied": false
+        }
+      }
+    }
+  ]
+}

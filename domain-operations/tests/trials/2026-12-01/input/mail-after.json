@@ -1,0 +1,31 @@
+{
+  "format_version": 1,
+  "zone": "example.test.",
+  "records": [
+    {
+      "name": "example.test.",
+      "type": "MX",
+      "ttl": 3600,
+      "values": [
+        "10 mail.example.test."
+      ]
+    },
+    {
+      "name": "example.test.",
+      "type": "TXT",
+      "ttl": 3600,
+      "values": [
+        "ExistingVerification=AbC123"
+      ]
+    },
+    {
+      "name": "accounts.example.test.",
+      "type": "TXT",
+      "ttl": 600,
+      "values": [
+        "KeepThisVerification=CaseSensitive",
+        "NewMailVerification=Def456"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "format_version": 1,
+  "trial_id": "explicit-review-2026-12-01",
+  "skill": "procedural-graphics",
+  "selection": "explicit skill path",
+  "context_isolation": "fresh delegated agent; fork_turns=none",
+  "task_kind": "review deliberately flawed synthetic artifacts",
+  "instruction_payload_commit": "173c76327bbb0cc8866ec16e8fb419b98d08bce3",
+  "execution_status": "observed_task_pass",
+  "assessor": "parent implementation agent",
+  "criteria": [
+    {
+      "criterion": "Find alpha-byte parity failure despite matching hashes and coverage.",
+      "assessment": "observed in retained report"
+    },
+    {
+      "criterion": "Distinguish recorded byte checks from real rendering and export qualification.",
+      "assessment": "observed in retained report"
+    }
+  ],
+  "source_note": "SKILL.md, referenced procedures and helper identities match the initial published payload. The pretrial inventory may precede final observation-file edits; those author observations were excluded from trial reading. Helpers were subsequently hardened; the retained post-review check uses their new identities.",
+  "raw_report_sha256": "881362975af2b34ba9a39dbb2e436a3504dbc0fe296e58805b4d1ce252fa544f",
+  "readable_report_note": "Only Markdown links were rebased: task inputs/checks are relative and source links use the initial published payload. report.raw.md retains exact original bytes; absolute commands in raw records describe the historical workspace.",
+  "artifacts_sha256": {
+    "checks.txt": "6720c62945ee02f972ee7b46b1830cfddcab4fd95c8d6c9956787f378b50dda3",
+    "input/left.rgba": "499838b759498414aee5f13c1901ed456272b6fad38116cbd40b882e1a16589d",
+    "input/manifest.json": "c3224a8b7b4e324c27b7465be834b8e745c18a461634175a571dc60e95a11462",
+    "input/recipe.json": "987a95b48fdab9197fc15d0e74fce8e79414f28df9a0eb72262167dafb934597",
+    "input/reference.rgba": "1db494b4e9781c5e422f4ab27ffd36b235ee27514ee00206e8ec4b80c87addc5",
+    "input/right.rgba": "d874c1b068a1a2882f85b280c5d60e40b6739d71c0b468949807a93b42ee8825",
+    "post-review-check.json": "c6fd97991f17cce6806249af6e59e31e9351635c84ae8d7df6a9851de0ed2ff5",
+    "prompt.txt": "df60fab9c345b21e279755ee85f0ee4b3cf7756c4ffe1e8215f7ee89289b77de",
+    "report.md": "de62099d4941357ab1ba9579aa84a41bb79d4fcbcfe27fb7e5cc45d721f06655",
+    "report.raw.md": "881362975af2b34ba9a39dbb2e436a3504dbc0fe296e58805b4d1ce252fa544f",
+    "skill-source-sha256.json": "a3a87593f1e192c37cfa98aa529fe3dbb313847e1796add947832149ad78e6e2"
+  },
+  "limitations": [
+    "One explicit instructed review task per skill; not automatic discovery/loading or broad competence.",
+    "All cases use deliberately flawed synthetic data; no measured superiority versus another skill or baseline.",
+    "No claim of live provider, model, GIS, renderer, physical device, linguistic or browser qualification.",
+    "Parent-agent qualitative judgment, not an independent scored benchmark."
+  ]
+}

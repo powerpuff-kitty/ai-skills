@@ -1,0 +1,17 @@
+{
+  "LICENSE": "da8e7b98c9f5547396031dd15ffe7a820eb8c2b9e4d1b32c9eb69bbc0d2c5af4",
+  "SKILL.md": "d453d7eb9d2c0a9730dc1dec16ec8cab0f4b4abf834c95234b95e3918f5942cc",
+  "agents/openai.yaml": "177811877c6a48a80032767880f3a9be431f4bda33eb0adb179c38b82c019fc5",
+  "assets/ingestion-record.md": "bf8d7ca1d63675d3d68a75558a133e6e5c8a1c973ee912d0fdd7e150a7f41aec",
+  "references/checker.md": "975ef831fef664e9aba0762c32e80dd1a4abf5104cf5dc729f406fcb2a69aba3",
+  "references/method.md": "0e2e90b09135b059e024f72dfb45cd68840841cabdef9ad5b8dfa2f5b08e3c30",
+  "references/worked-examples.md": "2792e2e94b8682192d743c11acfac21652682cfbf1edf785eb35a0ab12aadf73",
+  "scripts/check_lineage.py": "70cb742004f50fc514d028cd5f181c8f9666fbba61950c33d16aa64c711e67f4",
+  "tests/cases.json": "d32dcbf27268b21cf83458ce07937e4381c3dad4d2b63410373efaab3632c128",
+  "tests/fixtures/bulletin-normalized.json": "660cd7d18e7628b0391bebd8c6a0acf228baeadf8db4d0b873bb5783793ae5f8",
+  "tests/fixtures/bulletin-source.json": "ec7a3e6ccaed99cf9f3f125d27b2ce33451222600644de878e3ba60e3b26e847",
+  "tests/fixtures/telemetry-normalized.json": "2c1281358e8791c3966f33304efc62868efbf6ca89b12f47b133f2659ac7c97b",
+  "tests/fixtures/telemetry-source.json": "a36a81640152c3aab293fc1d5861193ab26b802f5e9e8c8b3189143c47740771",
+  "tests/observations-2026-12-01.md": "a06167b01f6d4a8237856c8ff3c58c55632a2a1fa4f16d06336b7a965dc34893",
+  "tests/test_lineage.py": "e1d8a9bf0c70e1262c9dcd2a369899ea30e44b55fc11c2a5f325dcf3af9a6574"
+}

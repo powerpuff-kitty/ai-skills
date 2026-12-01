@@ -1,0 +1,14 @@
+{
+  "LICENSE": "da8e7b98c9f5547396031dd15ffe7a820eb8c2b9e4d1b32c9eb69bbc0d2c5af4",
+  "SKILL.md": "f0af065a90aef0abe6f1697d8f2de79424420f1a859465210ee44aee03cf21dd",
+  "agents/openai.yaml": "ef697f28131ceab1cea3bbc1a653fb1b63dcc9d3bb3b8b0d3aeaf99d2dd66cb9",
+  "assets/audio-record.md": "83fe1476a85af79ff1cab784af8c1b559a4fbae44be83c53a88fe81cc711e93b",
+  "references/formats-clocks-buffers.md": "c05fff8f223ee5b7be4888fe08126afb8f9b9192b44fca5e90907a956673027f",
+  "references/lifecycle-and-speech.md": "5b3bc22b15915699a8cdf81697f7ee01fb5774629df560bc682f077933a941ef",
+  "references/worked-cases.md": "61bb51c4e254647d584c256b5c5e14da196f746834761ea7e74796760422a283",
+  "scripts/check_pcm_timeline.py": "f52cbed6132222c771012307cc5886f683e278cd7a495e74f897aea10e77e058",
+  "tests/cases.json": "fc71070f16c81aebeab8841049b51ee93c98a6bb3f63bd7fa1e874f6f92d9167",
+  "tests/fixtures/capture.wav": "df5764fd0e893692aa0a5d314db1bd4ca4370e6ec628b3329a3cc52a972e0648",
+  "tests/fixtures/manifest.json": "9444887fd1244f0d74a748adfc36b81500ab6886e95d6d508124c3556e124bd2",
+  "tests/test_evidence.py": "001a37d35c2b0d3f6833bc68b336d31381f2516697cc0d96d0e208257e6c0dce"
+}

@@ -1,0 +1,353 @@
+{
+  "fixed_copy": "/workspace/scratch/272a711f8ecb/domain-skills-review/fixed-data-language",
+  "source_manifest_sha256": "69e8687b07799a2c1c27db91b17d84ee2dbc789d9fe0011cc408c66c6f4ab3ea",
+  "verification": [
+    {
+      "path": "document-translation/LICENSE",
+      "expected": "da8e7b98c9f5547396031dd15ffe7a820eb8c2b9e4d1b32c9eb69bbc0d2c5af4",
+      "actual": "da8e7b98c9f5547396031dd15ffe7a820eb8c2b9e4d1b32c9eb69bbc0d2c5af4",
+      "match": true
+    },
+    {
+      "path": "document-translation/SKILL.md",
+      "expected": "fc0b4ea94fe60487b0dcbcf5e6a24b064578bdc049cdddf9f535cdf0d417c67a",
+      "actual": "fc0b4ea94fe60487b0dcbcf5e6a24b064578bdc049cdddf9f535cdf0d417c67a",
+      "match": true
+    },
+    {
+      "path": "document-translation/agents/openai.yaml",
+      "expected": "fdd2e97fd1c14022dbc58c87d67a25b40e2f03d6c59d1e7dfd7a8b3603617ff7",
+      "actual": "fdd2e97fd1c14022dbc58c87d67a25b40e2f03d6c59d1e7dfd7a8b3603617ff7",
+      "match": true
+    },
+    {
+      "path": "document-translation/assets/translation-record.md",
+      "expected": "6e814c629a8e7393d0fb1d28b8eb8418a38e0db9197d8b6a8d0af4e1bc1c5f67",
+      "actual": "6e814c629a8e7393d0fb1d28b8eb8418a38e0db9197d8b6a8d0af4e1bc1c5f67",
+      "match": true
+    },
+    {
+      "path": "document-translation/references/method.md",
+      "expected": "7c309f2364271c226d7e7905d784e628ff6aaae774545d2f7ecbc07ff0b99c81",
+      "actual": "7c309f2364271c226d7e7905d784e628ff6aaae774545d2f7ecbc07ff0b99c81",
+      "match": true
+    },
+    {
+      "path": "document-translation/references/worked-examples.md",
+      "expected": "6fc39cd490ec7957b6fc2826f852d3f68f505c9ff6e17c8ba9221ad0a7820ed0",
+      "actual": "6fc39cd490ec7957b6fc2826f852d3f68f505c9ff6e17c8ba9221ad0a7820ed0",
+      "match": true
+    },
+    {
+      "path": "document-translation/scripts/check_alignment.py",
+      "expected": "951a4aefd7cdb870f4fa071bc6b1e07180c0c10b176955aabdebe979a2696890",
+      "actual": "951a4aefd7cdb870f4fa071bc6b1e07180c0c10b176955aabdebe979a2696890",
+      "match": true
+    },
+    {
+      "path": "document-translation/tests/cases.json",
+      "expected": "6d765d5c887a492b14430d9fcd6c417924ee5d2acaeb072dc5063a0b13181d46",
+      "actual": "6d765d5c887a492b14430d9fcd6c417924ee5d2acaeb072dc5063a0b13181d46",
+      "match": true
+    },
+    {
+      "path": "document-translation/tests/fixtures/station-note/en.json",
+      "expected": "9e8081777ced3b311ee1bbcb50b1b073b4b6c3256e46a1785d30b681fb71bcef",
+      "actual": "9e8081777ced3b311ee1bbcb50b1b073b4b6c3256e46a1785d30b681fb71bcef",
+      "match": true
+    },
+    {
+      "path": "document-translation/tests/fixtures/station-note/extraction.json",
+      "expected": "0f8b8474b75802d6af89cb882d4d0e6d6cdb02e06ff5718bf65ae3fc27d6f6c5",
+      "actual": "0f8b8474b75802d6af89cb882d4d0e6d6cdb02e06ff5718bf65ae3fc27d6f6c5",
+      "match": true
+    },
+    {
+      "path": "document-translation/tests/fixtures/station-note/fr.json",
+      "expected": "7e1ae41b37bf5b8a322d82dee15a5f70cf5f8c9a8b7bf9ab2ca267bf70fa7fe1",
+      "actual": "7e1ae41b37bf5b8a322d82dee15a5f70cf5f8c9a8b7bf9ab2ca267bf70fa7fe1",
+      "match": true
+    },
+    {
+      "path": "document-translation/tests/fixtures/station-note/glossary.json",
+      "expected": "d15285c7f4e9399018530b3a8db8418acb810df8152bf1d2f066ebf8e6db03ed",
+      "actual": "d15285c7f4e9399018530b3a8db8418acb810df8152bf1d2f066ebf8e6db03ed",
+      "match": true
+    },
+    {
+      "path": "document-translation/tests/fixtures/station-note/manifest-en.json",
+      "expected": "84c485f328d8de9b2de92b9b7a8c24a86be435702b789badaed5a14557fab066",
+      "actual": "84c485f328d8de9b2de92b9b7a8c24a86be435702b789badaed5a14557fab066",
+      "match": true
+    },
+    {
+      "path": "document-translation/tests/fixtures/station-note/manifest.json",
+      "expected": "e611cda6244b0a17d6fa9c09cb9a0ec57adccaa97179ce50d23a31fda2286276",
+      "actual": "e611cda6244b0a17d6fa9c09cb9a0ec57adccaa97179ce50d23a31fda2286276",
+      "match": true
+    },
+    {
+      "path": "document-translation/tests/fixtures/station-note/source.txt",
+      "expected": "6b20906f50535c041f5c07680aa47bb1037fcfeb12fa47dbef674dccb5a27c63",
+      "actual": "6b20906f50535c041f5c07680aa47bb1037fcfeb12fa47dbef674dccb5a27c63",
+      "match": true
+    },
+    {
+      "path": "document-translation/tests/observations-2026-12-01.md",
+      "expected": "60f47bb22423f27291df812d49a26b6e6555dd36e826af40e7a5a9f793f0aa65",
+      "actual": "60f47bb22423f27291df812d49a26b6e6555dd36e826af40e7a5a9f793f0aa65",
+      "match": true
+    },
+    {
+      "path": "document-translation/tests/test_alignment.py",
+      "expected": "68e19b5fb11350a862e7eadcf946387b7235e617141ea218f888bdf2fbe5ffb1",
+      "actual": "68e19b5fb11350a862e7eadcf946387b7235e617141ea218f888bdf2fbe5ffb1",
+      "match": true
+    },
+    {
+      "path": "geospatial-processing/LICENSE",
+      "expected": "da8e7b98c9f5547396031dd15ffe7a820eb8c2b9e4d1b32c9eb69bbc0d2c5af4",
+      "actual": "da8e7b98c9f5547396031dd15ffe7a820eb8c2b9e4d1b32c9eb69bbc0d2c5af4",
+      "match": true
+    },
+    {
+      "path": "geospatial-processing/SKILL.md",
+      "expected": "fe34a46fb21257d69076a39b01d627c2a6afaf670f2d0729f5304c753782506a",
+      "actual": "fe34a46fb21257d69076a39b01d627c2a6afaf670f2d0729f5304c753782506a",
+      "match": true
+    },
+    {
+      "path": "geospatial-processing/agents/openai.yaml",
+      "expected": "076d3e2c125abab49752abda272fdd4500f9c6a2f0394a93332d53ce80ae0fc1",
+      "actual": "076d3e2c125abab49752abda272fdd4500f9c6a2f0394a93332d53ce80ae0fc1",
+      "match": true
+    },
+    {
+      "path": "geospatial-processing/assets/spatial-record.md",
+      "expected": "0ce01212266bcb03a0af41d004283618628fa4615c4cbcfa6c4f7967f22e05aa",
+      "actual": "0ce01212266bcb03a0af41d004283618628fa4615c4cbcfa6c4f7967f22e05aa",
+      "match": true
+    },
+    {
+      "path": "geospatial-processing/references/checker.md",
+      "expected": "ed226bfdac90dc8489ced02cab71af9ec2b781fb488e98ad8c80f17a61a74530",
+      "actual": "ed226bfdac90dc8489ced02cab71af9ec2b781fb488e98ad8c80f17a61a74530",
+      "match": true
+    },
+    {
+      "path": "geospatial-processing/references/method.md",
+      "expected": "3db37686646e953375ecefd393339d492344122871a9e87f338c32a92d436e96",
+      "actual": "3db37686646e953375ecefd393339d492344122871a9e87f338c32a92d436e96",
+      "match": true
+    },
+    {
+      "path": "geospatial-processing/references/worked-examples.md",
+      "expected": "c8020c022f3c15e6bb8dfca55e77a81058934362004932a3c238a4e01bc1b86b",
+      "actual": "c8020c022f3c15e6bb8dfca55e77a81058934362004932a3c238a4e01bc1b86b",
+      "match": true
+    },
+    {
+      "path": "geospatial-processing/scripts/check_controls.py",
+      "expected": "ab4ce531ca0cebf1fdcbdf9292b608496b058381a44da6eaadda23d416b5ee7e",
+      "actual": "ab4ce531ca0cebf1fdcbdf9292b608496b058381a44da6eaadda23d416b5ee7e",
+      "match": true
+    },
+    {
+      "path": "geospatial-processing/tests/cases.json",
+      "expected": "7dfe1dd00733fc7e11d1847a61fcf0afd49dadaaeb52ade94ede76db63986b28",
+      "actual": "7dfe1dd00733fc7e11d1847a61fcf0afd49dadaaeb52ade94ede76db63986b28",
+      "match": true
+    },
+    {
+      "path": "geospatial-processing/tests/fixtures/route-candidate.json",
+      "expected": "8daf92ee3f7276db3fc3424e7aa5838ae25468a61fdd70fc2554f13698a36743",
+      "actual": "8daf92ee3f7276db3fc3424e7aa5838ae25468a61fdd70fc2554f13698a36743",
+      "match": true
+    },
+    {
+      "path": "geospatial-processing/tests/fixtures/route-controls.json",
+      "expected": "610112b79f68e6e0212d61a8a9683b3e2f90cfa4e59fecafba0d1b5e2c6ca17f",
+      "actual": "610112b79f68e6e0212d61a8a9683b3e2f90cfa4e59fecafba0d1b5e2c6ca17f",
+      "match": true
+    },
+    {
+      "path": "geospatial-processing/tests/fixtures/terrain-candidate.json",
+      "expected": "7af7afd99dbaa810b7f45dbd49222ff83d49c74a8036a2916ce40a15e5efc258",
+      "actual": "7af7afd99dbaa810b7f45dbd49222ff83d49c74a8036a2916ce40a15e5efc258",
+      "match": true
+    },
+    {
+      "path": "geospatial-processing/tests/fixtures/terrain-controls.json",
+      "expected": "da366c93b46857f1f8dee76e335a312ca0af5efd9b8880588a60e713a248cbca",
+      "actual": "da366c93b46857f1f8dee76e335a312ca0af5efd9b8880588a60e713a248cbca",
+      "match": true
+    },
+    {
+      "path": "geospatial-processing/tests/observations-2026-12-01.md",
+      "expected": "bb3bc9e9762c6b5fd05a39deb7e8f32a07325cb8b39b7ff84dd0ed2d6d63eedb",
+      "actual": "bb3bc9e9762c6b5fd05a39deb7e8f32a07325cb8b39b7ff84dd0ed2d6d63eedb",
+      "match": true
+    },
+    {
+      "path": "geospatial-processing/tests/test_controls.py",
+      "expected": "ca29ee4657874d73ff2fe78ca2c2c75916250041baf85b0c4381ebb9c3428c16",
+      "actual": "ca29ee4657874d73ff2fe78ca2c2c75916250041baf85b0c4381ebb9c3428c16",
+      "match": true
+    },
+    {
+      "path": "localization-engineering/LICENSE",
+      "expected": "da8e7b98c9f5547396031dd15ffe7a820eb8c2b9e4d1b32c9eb69bbc0d2c5af4",
+      "actual": "da8e7b98c9f5547396031dd15ffe7a820eb8c2b9e4d1b32c9eb69bbc0d2c5af4",
+      "match": true
+    },
+    {
+      "path": "localization-engineering/SKILL.md",
+      "expected": "2bb27ba6975c197feb333702236b5f206c35aaedda154bc3e3a9d800766d410d",
+      "actual": "2bb27ba6975c197feb333702236b5f206c35aaedda154bc3e3a9d800766d410d",
+      "match": true
+    },
+    {
+      "path": "localization-engineering/agents/openai.yaml",
+      "expected": "21ad431511dd4d4aa4d539b8fb785d795ba1f37d8ad281e8e15a79873d2da783",
+      "actual": "21ad431511dd4d4aa4d539b8fb785d795ba1f37d8ad281e8e15a79873d2da783",
+      "match": true
+    },
+    {
+      "path": "localization-engineering/assets/localization-record.md",
+      "expected": "f0ca8c345593655121214655f46b9888e2f52ad52c7fe7521183a720629812f6",
+      "actual": "f0ca8c345593655121214655f46b9888e2f52ad52c7fe7521183a720629812f6",
+      "match": true
+    },
+    {
+      "path": "localization-engineering/references/method.md",
+      "expected": "7aa1d50e68535c674f3f97959a87c1f0af029b332167e46730b6a93374114675",
+      "actual": "7aa1d50e68535c674f3f97959a87c1f0af029b332167e46730b6a93374114675",
+      "match": true
+    },
+    {
+      "path": "localization-engineering/references/worked-examples.md",
+      "expected": "4a4464ad21aef58a07374f3d0f9449d52095b173f40e48cea9290d9889886835",
+      "actual": "4a4464ad21aef58a07374f3d0f9449d52095b173f40e48cea9290d9889886835",
+      "match": true
+    },
+    {
+      "path": "localization-engineering/scripts/check_catalogue.py",
+      "expected": "c151e5d9df1d7861c5d562677a0ebaa1fa9d63ed765f9846236b126c6c2db0a9",
+      "actual": "c151e5d9df1d7861c5d562677a0ebaa1fa9d63ed765f9846236b126c6c2db0a9",
+      "match": true
+    },
+    {
+      "path": "localization-engineering/tests/cases.json",
+      "expected": "d5b34d8f9bfb0c22a67e0a2b11829b65af491732bf73bcbb704a71ee7a934982",
+      "actual": "d5b34d8f9bfb0c22a67e0a2b11829b65af491732bf73bcbb704a71ee7a934982",
+      "match": true
+    },
+    {
+      "path": "localization-engineering/tests/fixtures/catalogue.json",
+      "expected": "23fb9ee49e99f07749d72e97a9b049398a03047378600954047ede92808c678c",
+      "actual": "23fb9ee49e99f07749d72e97a9b049398a03047378600954047ede92808c678c",
+      "match": true
+    },
+    {
+      "path": "localization-engineering/tests/observations-2026-12-01.md",
+      "expected": "d7ef52b2065784ed989cb3c8019db9c3fa44188331d6859f9fc1c1e5265bd497",
+      "actual": "d7ef52b2065784ed989cb3c8019db9c3fa44188331d6859f9fc1c1e5265bd497",
+      "match": true
+    },
+    {
+      "path": "localization-engineering/tests/test_catalogue.py",
+      "expected": "cad434de7d3024d3e4a3e0f1f48f18888e32c5ea3740ab624846d629fdbeb4de",
+      "actual": "cad434de7d3024d3e4a3e0f1f48f18888e32c5ea3740ab624846d629fdbeb4de",
+      "match": true
+    },
+    {
+      "path": "model-evaluation/LICENSE",
+      "expected": "da8e7b98c9f5547396031dd15ffe7a820eb8c2b9e4d1b32c9eb69bbc0d2c5af4",
+      "actual": "da8e7b98c9f5547396031dd15ffe7a820eb8c2b9e4d1b32c9eb69bbc0d2c5af4",
+      "match": true
+    },
+    {
+      "path": "model-evaluation/SKILL.md",
+      "expected": "ca85459219da8a7aa5c4bd25d2a4a5e9009c3ee20b95a8e43573ab480b65673b",
+      "actual": "ca85459219da8a7aa5c4bd25d2a4a5e9009c3ee20b95a8e43573ab480b65673b",
+      "match": true
+    },
+    {
+      "path": "model-evaluation/agents/openai.yaml",
+      "expected": "c655c1075f03a4734dbf0ec7a8c698466541d4e61f4a123fa0a4758378d8b153",
+      "actual": "c655c1075f03a4734dbf0ec7a8c698466541d4e61f4a123fa0a4758378d8b153",
+      "match": true
+    },
+    {
+      "path": "model-evaluation/assets/evaluation-record.md",
+      "expected": "1d18b68d68562031343251b22fc1c5c448e0fcd11046a23a5b1e793a4d6d0fb1",
+      "actual": "1d18b68d68562031343251b22fc1c5c448e0fcd11046a23a5b1e793a4d6d0fb1",
+      "match": true
+    },
+    {
+      "path": "model-evaluation/references/method.md",
+      "expected": "436740febb01ff8a4de4e112078d65501b52bfe0c84d37dd2a4d5352f367ee2d",
+      "actual": "436740febb01ff8a4de4e112078d65501b52bfe0c84d37dd2a4d5352f367ee2d",
+      "match": true
+    },
+    {
+      "path": "model-evaluation/references/worked-examples.md",
+      "expected": "cd4b8d0cc286f69b2e01e62c023a8f0011ebe2b9e999063a25e8e36ee3cebbf3",
+      "actual": "cd4b8d0cc286f69b2e01e62c023a8f0011ebe2b9e999063a25e8e36ee3cebbf3",
+      "match": true
+    },
+    {
+      "path": "model-evaluation/scripts/evaluate_results.py",
+      "expected": "dd754ad76f8832f88e3cf2f4fe6f0feb3dd89ce14446dc54e7e46da77d25ccf6",
+      "actual": "dd754ad76f8832f88e3cf2f4fe6f0feb3dd89ce14446dc54e7e46da77d25ccf6",
+      "match": true
+    },
+    {
+      "path": "model-evaluation/tests/cases.json",
+      "expected": "63c79f083e84ef356b20b8d39ee931916e04c448a4e28dd4112313ef9cb75bf4",
+      "actual": "63c79f083e84ef356b20b8d39ee931916e04c448a4e28dd4112313ef9cb75bf4",
+      "match": true
+    },
+    {
+      "path": "model-evaluation/tests/fixtures/baseline.json",
+      "expected": "3ee8cf686c0f43b56678b447f5640c693692e98d3abdf7b2e5a8f935acfb5a66",
+      "actual": "3ee8cf686c0f43b56678b447f5640c693692e98d3abdf7b2e5a8f935acfb5a66",
+      "match": true
+    },
+    {
+      "path": "model-evaluation/tests/fixtures/suite.json",
+      "expected": "35584a64675886971aca811db2c61fa7de6d1ea0e48e4b5534e75990b1b6fa50",
+      "actual": "35584a64675886971aca811db2c61fa7de6d1ea0e48e4b5534e75990b1b6fa50",
+      "match": true
+    },
+    {
+      "path": "model-evaluation/tests/observations-2026-12-01.md",
+      "expected": "e1188c5ea86d15650fb2f3f79c3dc68da792690d607ce13d818da662f2541887",
+      "actual": "e1188c5ea86d15650fb2f3f79c3dc68da792690d607ce13d818da662f2541887",
+      "match": true
+    },
+    {
+      "path": "model-evaluation/tests/test_evaluation.py",
+      "expected": "0729958c7d02db50f66eafb74e04b6f0c9aa45061b6a8e74da01f557bb234692",
+      "actual": "0729958c7d02db50f66eafb74e04b6f0c9aa45061b6a8e74da01f557bb234692",
+      "match": true
+    }
+  ],
+  "changed_paths": [
+    "document-translation/scripts/check_alignment.py",
+    "document-translation/tests/cases.json",
+    "document-translation/tests/observations-2026-12-01.md",
+    "document-translation/tests/test_alignment.py",
+    "geospatial-processing/references/checker.md",
+    "geospatial-processing/scripts/check_controls.py",
+    "geospatial-processing/tests/test_controls.py",
+    "localization-engineering/scripts/check_catalogue.py",
+    "localization-engineering/tests/cases.json",
+    "localization-engineering/tests/observations-2026-12-01.md",
+    "localization-engineering/tests/test_catalogue.py",
+    "model-evaluation/scripts/evaluate_results.py",
+    "model-evaluation/tests/cases.json",
+    "model-evaluation/tests/observations-2026-12-01.md",
+    "model-evaluation/tests/test_evaluation.py"
+  ]
+}

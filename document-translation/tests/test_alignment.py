@@ -110,6 +110,34 @@ class AlignmentChecks(unittest.TestCase):
         with self.assertRaises(CHECK.InputError):
             CHECK.check(self.manifest_path)
 
+    def test_cli_malformed_segment_kind_is_unavailable(self):
+        extraction = self.read("extraction")
+        script = ROOT / "scripts/check_alignment.py"
+        for value in ([], {}, True, None, 7, "unsupported"):
+            with self.subTest(value=value):
+                extraction["segments"][0]["kind"] = value
+                self.write_json("extraction", extraction)
+                with self.assertRaises(CHECK.InputError):
+                    CHECK.check(self.manifest_path)
+                result = subprocess.run([sys.executable, "-I", str(script), str(self.manifest_path)], text=True, capture_output=True)
+                self.assertEqual(result.returncode, 2, result.stderr)
+                output = json.loads(result.stdout)
+                self.assertEqual(output["status"], "unavailable")
+                self.assertIn("kind", output["reason"])
+                self.assertNotIn("Traceback", result.stderr)
+
+    def test_cli_excessive_nested_artifact_is_unavailable(self):
+        path = self.base / self.manifest["extraction"]["path"]
+        path.write_text('{"format_version":1,"unused":' + "[" * 10000 + "0" + "]" * 10000 + "}", encoding="utf-8")
+        self.manifest["extraction"]["sha256"] = hashlib.sha256(path.read_bytes()).hexdigest()
+        self.manifest_path.write_text(json.dumps(self.manifest), encoding="utf-8")
+        result = subprocess.run([sys.executable, "-I", str(ROOT / "scripts/check_alignment.py"), str(self.manifest_path)], text=True, capture_output=True)
+        self.assertEqual(result.returncode, 2, result.stderr)
+        output = json.loads(result.stdout)
+        self.assertEqual(output["status"], "unavailable")
+        self.assertIn("nesting", output["reason"])
+        self.assertNotIn("Traceback", result.stderr)
+
     def test_cli_missing_artifact_is_not_a_success(self):
         (self.base / "source.txt").unlink()
         result = subprocess.run([sys.executable, "-I", str(ROOT / "scripts/check_alignment.py"), str(self.manifest_path)], text=True, capture_output=True)

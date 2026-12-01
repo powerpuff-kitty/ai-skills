@@ -45,7 +45,12 @@ python3 scripts/check_pcm_timeline.py tests/fixtures/manifest.json
 python3 -I -m unittest discover -s tests -p test_evidence.py -v
 ```
 
-Manifest v1 binds an actual PCM16 WAV hash to a single-clock acquisition record.
+Manifest v1 binds an actual classic RIFF/WAVE PCM16 hash to a single-clock
+acquisition record. The helper validates 16-bit precision, format/block alignment,
+byte rate, complete chunk lengths and frame divisibility before decoding samples.
+Compressed, extensible, other-precision and empty-audio inputs are unsupported;
+their non-pass outcome is distinct from a measured silent signal. Unknown RIFF
+chunks can be skipped only within their validated declared bounds.
 The contract declares rate/channels, session/clock IDs, origin in milliseconds,
 captured frame span and an arrival-latency bound. Blocks are contiguous source-frame
 intervals, either `data` with arrival time or `gap` with a reason. Data blocks account

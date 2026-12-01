@@ -1,0 +1,9 @@
+{
+  "exit_code": 1,
+  "result": {
+    "status": "fail",
+    "reason": "Final state differs from independent accepted expectation"
+  },
+  "stderr": "",
+  "helper_sha256": "fe6d527400dcc8ecfcdac4a3ac5f1620f7d797663069faeb163e179dbddc304f"
+}

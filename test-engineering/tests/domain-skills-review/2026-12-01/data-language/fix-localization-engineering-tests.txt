@@ -1,0 +1,9 @@
+test_cli_malformed_translation_method_is_unavailable (__main__.CatalogueChecks.test_cli_malformed_translation_method_is_unavailable) ... ok
+test_cli_excessive_json_nesting_is_unavailable (__main__.CatalogueChecks.test_cli_excessive_json_nesting_is_unavailable) ... ok
+test_complete_records_keep_drafts_distinct (__main__.CatalogueChecks.test_complete_records_keep_drafts_distinct) ... ok
+test_cli_statuses_and_duplicate_json_key (__main__.CatalogueChecks.test_cli_statuses_and_duplicate_json_key) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.345s
+
+OK

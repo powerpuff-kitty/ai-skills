@@ -1,0 +1,9 @@
+{
+  "exit_code": 1,
+  "result": {
+    "status": "fail",
+    "reason": "Source frame span differs from accepted acquisition interval"
+  },
+  "stderr": "",
+  "helper_sha256": "958e3edeae97fc7e91b6134646e4fec9b6b6b3a36a4dad771e65a53d634542d2"
+}

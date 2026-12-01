@@ -1,0 +1,14 @@
+{
+  "LICENSE": "da8e7b98c9f5547396031dd15ffe7a820eb8c2b9e4d1b32c9eb69bbc0d2c5af4",
+  "SKILL.md": "ca85459219da8a7aa5c4bd25d2a4a5e9009c3ee20b95a8e43573ab480b65673b",
+  "agents/openai.yaml": "c655c1075f03a4734dbf0ec7a8c698466541d4e61f4a123fa0a4758378d8b153",
+  "assets/evaluation-record.md": "1d18b68d68562031343251b22fc1c5c448e0fcd11046a23a5b1e793a4d6d0fb1",
+  "references/method.md": "436740febb01ff8a4de4e112078d65501b52bfe0c84d37dd2a4d5352f367ee2d",
+  "references/worked-examples.md": "cd4b8d0cc286f69b2e01e62c023a8f0011ebe2b9e999063a25e8e36ee3cebbf3",
+  "scripts/evaluate_results.py": "655d1d197ec1c3bcc7e8c8708975af896609c2af3b6ab76125003c4dd512d777",
+  "tests/cases.json": "db262a0e791a51174b84a00f96b5c0a0d9237c9484ecd204ff851c978ff59708",
+  "tests/fixtures/baseline.json": "3ee8cf686c0f43b56678b447f5640c693692e98d3abdf7b2e5a8f935acfb5a66",
+  "tests/fixtures/suite.json": "35584a64675886971aca811db2c61fa7de6d1ea0e48e4b5534e75990b1b6fa50",
+  "tests/observations-2026-12-01.md": "b7bf3cdb6fb4b9e655e433ecfb7fb1c596cf0f90e2c312a776e06fe99d3d3aeb",
+  "tests/test_evaluation.py": "0fa135c735be1e9e36f3c88bb68c29f03f9bbff7243d40c71d5b27ad1433e33f"
+}

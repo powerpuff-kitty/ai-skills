@@ -1,0 +1,215 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "results": [
+    {
+      "package": "procedural-graphics",
+      "probe": "unaltered-baseline",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "-I",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/source/procedural-graphics/scripts/check_rgba_tiles.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/graphics-operations/probe-artifacts/procedural-graphics/manifest.json"
+      ],
+      "exit": 0,
+      "stdout": "{\n  \"status\": \"pass\",\n  \"scope\": \"Recorded RGBA8 byte parity and identity\",\n  \"width\": 4,\n  \"height\": 3,\n  \"tiles\": 2,\n  \"rgba_sha256\": \"1db494b4e9781c5e422f4ab27ffd36b235ee27514ee00206e8ec4b80c87addc5\",\n  \"unverified\": [\n    \"actual renderer execution\",\n    \"visual/colorimetric quality\",\n    \"host lifecycle\",\n    \"peak memory\"\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "package": "procedural-graphics",
+      "probe": "nul-path",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "-I",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/source/procedural-graphics/scripts/check_rgba_tiles.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/graphics-operations/probe-artifacts/procedural-graphics/nul-path.json"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/procedural-graphics/scripts/check_rgba_tiles.py\", line 196, in <module>\n    sys.exit(cli(check))\n             ^^^^^^^^^^\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/procedural-graphics/scripts/check_rgba_tiles.py\", line 133, in cli\n    result = check(args.manifest)\n             ^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/procedural-graphics/scripts/check_rgba_tiles.py\", line 157, in check\n    recipe = artifact(base, data.get(\"recipe\"), MAX_JSON)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/procedural-graphics/scripts/check_rgba_tiles.py\", line 114, in artifact\n    data = read_bytes(path, limit)\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/procedural-graphics/scripts/check_rgba_tiles.py\", line 72, in read_bytes\n    with path.open(\"rb\") as handle:\n         ^^^^^^^^^^^^^^^\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py\", line 1013, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: embedded null byte\n"
+    },
+    {
+      "package": "procedural-graphics",
+      "probe": "large-integer",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "-I",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/source/procedural-graphics/scripts/check_rgba_tiles.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/graphics-operations/probe-artifacts/procedural-graphics/large-integer.json"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/procedural-graphics/scripts/check_rgba_tiles.py\", line 196, in <module>\n    sys.exit(cli(check))\n             ^^^^^^^^^^\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/procedural-graphics/scripts/check_rgba_tiles.py\", line 133, in cli\n    result = check(args.manifest)\n             ^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/procedural-graphics/scripts/check_rgba_tiles.py\", line 146, in check\n    base, data = document(path)\n                 ^^^^^^^^^^^^^^\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/procedural-graphics/scripts/check_rgba_tiles.py\", line 122, in document\n    data = read_json(path)\n           ^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/procedural-graphics/scripts/check_rgba_tiles.py\", line 94, in read_json\n    result = json.loads(read_bytes(path, MAX_JSON).decode(\"utf-8\"),\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/__init__.py\", line 359, in loads\n    return cls(**kw).decode(s)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/decoder.py\", line 338, in decode\n    obj, end = self.raw_decode(s, idx=_w(s, 0).end())\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/decoder.py\", line 354, in raw_decode\n    obj, end = self.scan_once(s, idx)\n               ^^^^^^^^^^^^^^^^^^^^^^\nValueError: Exceeds the limit (4300 digits) for integer string conversion: value has 5000 digits; use sys.set_int_max_str_digits() to increase the limit\n"
+    },
+    {
+      "package": "3d-asset-pipeline",
+      "probe": "unaltered-baseline",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "-I",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/source/3d-asset-pipeline/scripts/check_asset_records.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/graphics-operations/probe-artifacts/3d-asset-pipeline/manifest.json"
+      ],
+      "exit": 0,
+      "stdout": "{\n  \"status\": \"pass\",\n  \"scope\": \"Artifact-bound inspection-record consistency\",\n  \"controls\": 3,\n  \"max_control_error_m\": 0.0,\n  \"unverified\": [\n    \"record extraction correctness\",\n    \"format validity\",\n    \"rendered appearance\",\n    \"legal rights\",\n    \"live resource disposal\",\n    \"GPU memory\"\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "package": "3d-asset-pipeline",
+      "probe": "nul-path",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "-I",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/source/3d-asset-pipeline/scripts/check_asset_records.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/graphics-operations/probe-artifacts/3d-asset-pipeline/nul-path.json"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/3d-asset-pipeline/scripts/check_asset_records.py\", line 229, in <module>\n    sys.exit(cli(check))\n             ^^^^^^^^^^\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/3d-asset-pipeline/scripts/check_asset_records.py\", line 133, in cli\n    result = check(args.manifest)\n             ^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/3d-asset-pipeline/scripts/check_asset_records.py\", line 175, in check\n    asset_bytes = artifact(base, item.get(\"artifact\"))\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/3d-asset-pipeline/scripts/check_asset_records.py\", line 114, in artifact\n    data = read_bytes(path, limit)\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/3d-asset-pipeline/scripts/check_asset_records.py\", line 72, in read_bytes\n    with path.open(\"rb\") as handle:\n         ^^^^^^^^^^^^^^^\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py\", line 1013, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: embedded null byte\n"
+    },
+    {
+      "package": "3d-asset-pipeline",
+      "probe": "large-integer",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "-I",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/source/3d-asset-pipeline/scripts/check_asset_records.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/graphics-operations/probe-artifacts/3d-asset-pipeline/large-integer.json"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/3d-asset-pipeline/scripts/check_asset_records.py\", line 229, in <module>\n    sys.exit(cli(check))\n             ^^^^^^^^^^\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/3d-asset-pipeline/scripts/check_asset_records.py\", line 133, in cli\n    result = check(args.manifest)\n             ^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/3d-asset-pipeline/scripts/check_asset_records.py\", line 159, in check\n    base, data = document(path)\n                 ^^^^^^^^^^^^^^\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/3d-asset-pipeline/scripts/check_asset_records.py\", line 122, in document\n    data = read_json(path)\n           ^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/3d-asset-pipeline/scripts/check_asset_records.py\", line 94, in read_json\n    result = json.loads(read_bytes(path, MAX_JSON).decode(\"utf-8\"),\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/__init__.py\", line 359, in loads\n    return cls(**kw).decode(s)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/decoder.py\", line 338, in decode\n    obj, end = self.raw_decode(s, idx=_w(s, 0).end())\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/decoder.py\", line 354, in raw_decode\n    obj, end = self.scan_once(s, idx)\n               ^^^^^^^^^^^^^^^^^^^^^^\nValueError: Exceeds the limit (4300 digits) for integer string conversion: value has 5000 digits; use sys.set_int_max_str_digits() to increase the limit\n"
+    },
+    {
+      "package": "realtime-audio",
+      "probe": "unaltered-baseline",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "-I",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/source/realtime-audio/scripts/check_pcm_timeline.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/graphics-operations/probe-artifacts/realtime-audio/manifest.json"
+      ],
+      "exit": 0,
+      "stdout": "{\n  \"status\": \"pass\",\n  \"scope\": \"PCM16 WAV and recorded single-clock frame accounting\",\n  \"delivered_frames\": 16,\n  \"gap_frames\": 4,\n  \"sample_peak_integer\": 7500,\n  \"rail_samples\": 0,\n  \"max_recorded_arrival_latency_ms\": 3.0,\n  \"unverified\": [\n    \"capture clock truth\",\n    \"real-time scheduling\",\n    \"resampling quality\",\n    \"speech quality\",\n    \"device playback\",\n    \"power\"\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "package": "realtime-audio",
+      "probe": "nul-path",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "-I",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/source/realtime-audio/scripts/check_pcm_timeline.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/graphics-operations/probe-artifacts/realtime-audio/nul-path.json"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/realtime-audio/scripts/check_pcm_timeline.py\", line 216, in <module>\n    sys.exit(cli(check))\n             ^^^^^^^^^^\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/realtime-audio/scripts/check_pcm_timeline.py\", line 133, in cli\n    result = check(args.manifest)\n             ^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/realtime-audio/scripts/check_pcm_timeline.py\", line 160, in check\n    raw = artifact(base, data.get(\"wav\"))\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/realtime-audio/scripts/check_pcm_timeline.py\", line 114, in artifact\n    data = read_bytes(path, limit)\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/realtime-audio/scripts/check_pcm_timeline.py\", line 72, in read_bytes\n    with path.open(\"rb\") as handle:\n         ^^^^^^^^^^^^^^^\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py\", line 1013, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: embedded null byte\n"
+    },
+    {
+      "package": "realtime-audio",
+      "probe": "large-integer",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "-I",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/source/realtime-audio/scripts/check_pcm_timeline.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/graphics-operations/probe-artifacts/realtime-audio/large-integer.json"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/realtime-audio/scripts/check_pcm_timeline.py\", line 216, in <module>\n    sys.exit(cli(check))\n             ^^^^^^^^^^\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/realtime-audio/scripts/check_pcm_timeline.py\", line 133, in cli\n    result = check(args.manifest)\n             ^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/realtime-audio/scripts/check_pcm_timeline.py\", line 151, in check\n    base, data = document(path)\n                 ^^^^^^^^^^^^^^\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/realtime-audio/scripts/check_pcm_timeline.py\", line 122, in document\n    data = read_json(path)\n           ^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/realtime-audio/scripts/check_pcm_timeline.py\", line 94, in read_json\n    result = json.loads(read_bytes(path, MAX_JSON).decode(\"utf-8\"),\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/__init__.py\", line 359, in loads\n    return cls(**kw).decode(s)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/decoder.py\", line 338, in decode\n    obj, end = self.raw_decode(s, idx=_w(s, 0).end())\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/decoder.py\", line 354, in raw_decode\n    obj, end = self.scan_once(s, idx)\n               ^^^^^^^^^^^^^^^^^^^^^^\nValueError: Exceeds the limit (4300 digits) for integer string conversion: value has 5000 digits; use sys.set_int_max_str_digits() to increase the limit\n"
+    },
+    {
+      "package": "game-simulation",
+      "probe": "unaltered-baseline",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "-I",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/source/game-simulation/scripts/check_replay_traces.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/graphics-operations/probe-artifacts/game-simulation/manifest.json"
+      ],
+      "exit": 0,
+      "stdout": "{\n  \"status\": \"pass\",\n  \"scope\": \"Recorded replay equality and explicit event/final-state expectations\",\n  \"runs\": 2,\n  \"steps_per_run\": 3,\n  \"edges_per_run\": 2,\n  \"unverified\": [\n    \"engine execution\",\n    \"physics correctness beyond supplied expectations\",\n    \"cross-platform determinism\",\n    \"touch/controller comfort\",\n    \"device frame time\"\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "package": "game-simulation",
+      "probe": "nul-path",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "-I",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/source/game-simulation/scripts/check_replay_traces.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/graphics-operations/probe-artifacts/game-simulation/nul-path.json"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/game-simulation/scripts/check_replay_traces.py\", line 235, in <module>\n    sys.exit(cli(check))\n             ^^^^^^^^^^\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/game-simulation/scripts/check_replay_traces.py\", line 133, in cli\n    result = check(args.manifest)\n             ^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/game-simulation/scripts/check_replay_traces.py\", line 177, in check\n    inputs = decoded_artifact(base, data.get(\"inputs\"))\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/game-simulation/scripts/check_replay_traces.py\", line 159, in decoded_artifact\n    raw = artifact(base, descriptor, MAX_JSON)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/game-simulation/scripts/check_replay_traces.py\", line 114, in artifact\n    data = read_bytes(path, limit)\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/game-simulation/scripts/check_replay_traces.py\", line 72, in read_bytes\n    with path.open(\"rb\") as handle:\n         ^^^^^^^^^^^^^^^\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py\", line 1013, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: embedded null byte\n"
+    },
+    {
+      "package": "game-simulation",
+      "probe": "large-integer",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "-I",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/source/game-simulation/scripts/check_replay_traces.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/graphics-operations/probe-artifacts/game-simulation/large-integer.json"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/game-simulation/scripts/check_replay_traces.py\", line 235, in <module>\n    sys.exit(cli(check))\n             ^^^^^^^^^^\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/game-simulation/scripts/check_replay_traces.py\", line 133, in cli\n    result = check(args.manifest)\n             ^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/game-simulation/scripts/check_replay_traces.py\", line 169, in check\n    base, data = document(path)\n                 ^^^^^^^^^^^^^^\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/game-simulation/scripts/check_replay_traces.py\", line 122, in document\n    data = read_json(path)\n           ^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/game-simulation/scripts/check_replay_traces.py\", line 94, in read_json\n    result = json.loads(read_bytes(path, MAX_JSON).decode(\"utf-8\"),\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/__init__.py\", line 359, in loads\n    return cls(**kw).decode(s)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/decoder.py\", line 338, in decode\n    obj, end = self.raw_decode(s, idx=_w(s, 0).end())\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/decoder.py\", line 354, in raw_decode\n    obj, end = self.scan_once(s, idx)\n               ^^^^^^^^^^^^^^^^^^^^^^\nValueError: Exceeds the limit (4300 digits) for integer string conversion: value has 5000 digits; use sys.set_int_max_str_digits() to increase the limit\n"
+    },
+    {
+      "package": "realtime-audio",
+      "probe": "partial-stereo-frame",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "-I",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/source/realtime-audio/scripts/check_pcm_timeline.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/graphics-operations/probe-artifacts/realtime-audio/partial-stereo-frame.json"
+      ],
+      "exit": 0,
+      "stdout": "{\n  \"status\": \"pass\",\n  \"scope\": \"PCM16 WAV and recorded single-clock frame accounting\",\n  \"delivered_frames\": 16,\n  \"gap_frames\": 4,\n  \"sample_peak_integer\": 7500,\n  \"rail_samples\": 0,\n  \"max_recorded_arrival_latency_ms\": 3.0,\n  \"unverified\": [\n    \"capture clock truth\",\n    \"real-time scheduling\",\n    \"resampling quality\",\n    \"speech quality\",\n    \"device playback\",\n    \"power\"\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "package": "realtime-audio",
+      "probe": "twelve-bits",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "-I",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/source/realtime-audio/scripts/check_pcm_timeline.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/graphics-operations/probe-artifacts/realtime-audio/twelve-bits.json"
+      ],
+      "exit": 0,
+      "stdout": "{\n  \"status\": \"pass\",\n  \"scope\": \"PCM16 WAV and recorded single-clock frame accounting\",\n  \"delivered_frames\": 16,\n  \"gap_frames\": 4,\n  \"sample_peak_integer\": 7500,\n  \"rail_samples\": 0,\n  \"max_recorded_arrival_latency_ms\": 3.0,\n  \"unverified\": [\n    \"capture clock truth\",\n    \"real-time scheduling\",\n    \"resampling quality\",\n    \"speech quality\",\n    \"device playback\",\n    \"power\"\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "package": "realtime-audio",
+      "probe": "oversized-fmt-chunk",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "-I",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/source/realtime-audio/scripts/check_pcm_timeline.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/graphics-operations/probe-artifacts/realtime-audio/oversized-fmt-chunk.json"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/realtime-audio/scripts/check_pcm_timeline.py\", line 216, in <module>\n    sys.exit(cli(check))\n             ^^^^^^^^^^\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/realtime-audio/scripts/check_pcm_timeline.py\", line 133, in cli\n    result = check(args.manifest)\n             ^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/realtime-audio/scripts/check_pcm_timeline.py\", line 162, in check\n    with wave.open(io.BytesIO(raw), \"rb\") as audio:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/wave.py\", line 649, in open\n    return Wave_read(f)\n           ^^^^^^^^^^^^\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/wave.py\", line 286, in __init__\n    self.initfp(f)\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/wave.py\", line 275, in initfp\n    chunk.skip()\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/wave.py\", line 205, in skip\n    self.file.seek(n, 1)\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/wave.py\", line 158, in seek\n    raise RuntimeError\nRuntimeError\n"
+    }
+  ]
+}

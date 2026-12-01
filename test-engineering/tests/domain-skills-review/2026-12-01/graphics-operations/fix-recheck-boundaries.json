@@ -1,0 +1,311 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "results": [
+    {
+      "package": "realtime-audio",
+      "probe": "fmt18-valid",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "-I",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/fixed-graphics/realtime-audio/scripts/check_pcm_timeline.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/graphics-operations/fix-boundary-inputs/fmt18-valid.json"
+      ],
+      "input_sha256": "956438249b10a58524b32ecb564b11ea5954298e653e11668d1c9c3ba10b0d80",
+      "expected_exit": 0,
+      "expected_status": "pass",
+      "exit": 0,
+      "stdout": "{\n  \"status\": \"pass\",\n  \"scope\": \"PCM16 WAV and recorded single-clock frame accounting\",\n  \"delivered_frames\": 16,\n  \"gap_frames\": 4,\n  \"sample_peak_integer\": 7500,\n  \"rail_samples\": 0,\n  \"max_recorded_arrival_latency_ms\": 3.0,\n  \"unverified\": [\n    \"capture clock truth\",\n    \"real-time scheduling\",\n    \"resampling quality\",\n    \"speech quality\",\n    \"device playback\",\n    \"power\"\n  ]\n}\n",
+      "stderr": "",
+      "matched": true
+    },
+    {
+      "package": "realtime-audio",
+      "probe": "padded-ancillary-before-and-after",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "-I",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/fixed-graphics/realtime-audio/scripts/check_pcm_timeline.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/graphics-operations/fix-boundary-inputs/padded-ancillary-before-and-after.json"
+      ],
+      "input_sha256": "a4b2acfe5ab43b5f13845c5d569d935f58e6917c19fbb566aff77f8270c1640c",
+      "expected_exit": 0,
+      "expected_status": "pass",
+      "exit": 0,
+      "stdout": "{\n  \"status\": \"pass\",\n  \"scope\": \"PCM16 WAV and recorded single-clock frame accounting\",\n  \"delivered_frames\": 16,\n  \"gap_frames\": 4,\n  \"sample_peak_integer\": 7500,\n  \"rail_samples\": 0,\n  \"max_recorded_arrival_latency_ms\": 3.0,\n  \"unverified\": [\n    \"capture clock truth\",\n    \"real-time scheduling\",\n    \"resampling quality\",\n    \"speech quality\",\n    \"device playback\",\n    \"power\"\n  ]\n}\n",
+      "stderr": "",
+      "matched": true
+    },
+    {
+      "package": "realtime-audio",
+      "probe": "zero-length-ancillary",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "-I",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/fixed-graphics/realtime-audio/scripts/check_pcm_timeline.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/graphics-operations/fix-boundary-inputs/zero-length-ancillary.json"
+      ],
+      "input_sha256": "13449d6c43130a13a4087a877ceac0bdc164f2d281a6bbfed97e51c267971b3f",
+      "expected_exit": 0,
+      "expected_status": "pass",
+      "exit": 0,
+      "stdout": "{\n  \"status\": \"pass\",\n  \"scope\": \"PCM16 WAV and recorded single-clock frame accounting\",\n  \"delivered_frames\": 16,\n  \"gap_frames\": 4,\n  \"sample_peak_integer\": 7500,\n  \"rail_samples\": 0,\n  \"max_recorded_arrival_latency_ms\": 3.0,\n  \"unverified\": [\n    \"capture clock truth\",\n    \"real-time scheduling\",\n    \"resampling quality\",\n    \"speech quality\",\n    \"device playback\",\n    \"power\"\n  ]\n}\n",
+      "stderr": "",
+      "matched": true
+    },
+    {
+      "package": "realtime-audio",
+      "probe": "duplicate-format",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "-I",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/fixed-graphics/realtime-audio/scripts/check_pcm_timeline.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/graphics-operations/fix-boundary-inputs/duplicate-format.json"
+      ],
+      "input_sha256": "b0b0d8869c36089994ef297fe7d206fd21c777ce3b6a7e17c8de1d1a78f334b4",
+      "expected_exit": 1,
+      "expected_status": "fail",
+      "exit": 1,
+      "stdout": "{\n  \"status\": \"fail\",\n  \"reason\": \"Invalid or duplicate WAV format chunk\"\n}\n",
+      "stderr": "",
+      "matched": true
+    },
+    {
+      "package": "realtime-audio",
+      "probe": "duplicate-data",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "-I",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/fixed-graphics/realtime-audio/scripts/check_pcm_timeline.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/graphics-operations/fix-boundary-inputs/duplicate-data.json"
+      ],
+      "input_sha256": "befb206e3f3415f2832f4702f5da05c7b21ef4d648dbe8f11cc1b22017fab2d8",
+      "expected_exit": 1,
+      "expected_status": "fail",
+      "exit": 1,
+      "stdout": "{\n  \"status\": \"fail\",\n  \"reason\": \"Missing format or duplicate WAV data chunk\"\n}\n",
+      "stderr": "",
+      "matched": true
+    },
+    {
+      "package": "realtime-audio",
+      "probe": "data-before-format",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "-I",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/fixed-graphics/realtime-audio/scripts/check_pcm_timeline.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/graphics-operations/fix-boundary-inputs/data-before-format.json"
+      ],
+      "input_sha256": "202fcc4135f5a3f5ee652273ccff3393ffd423d3cb8a73ade61401e6ab748b5d",
+      "expected_exit": 1,
+      "expected_status": "fail",
+      "exit": 1,
+      "stdout": "{\n  \"status\": \"fail\",\n  \"reason\": \"Missing format or duplicate WAV data chunk\"\n}\n",
+      "stderr": "",
+      "matched": true
+    },
+    {
+      "package": "realtime-audio",
+      "probe": "missing-format",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "-I",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/fixed-graphics/realtime-audio/scripts/check_pcm_timeline.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/graphics-operations/fix-boundary-inputs/missing-format.json"
+      ],
+      "input_sha256": "f04820c78720e284bd014e3991140873c946f95374f009b042804eebce8dc60f",
+      "expected_exit": 1,
+      "expected_status": "fail",
+      "exit": 1,
+      "stdout": "{\n  \"status\": \"fail\",\n  \"reason\": \"Missing format or duplicate WAV data chunk\"\n}\n",
+      "stderr": "",
+      "matched": true
+    },
+    {
+      "package": "realtime-audio",
+      "probe": "missing-data",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "-I",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/fixed-graphics/realtime-audio/scripts/check_pcm_timeline.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/graphics-operations/fix-boundary-inputs/missing-data.json"
+      ],
+      "input_sha256": "cbba0be1a16a0a841cf204ddfab7580e0fde1d840f87d1b405bdfe83a11eac56",
+      "expected_exit": 1,
+      "expected_status": "fail",
+      "exit": 1,
+      "stdout": "{\n  \"status\": \"fail\",\n  \"reason\": \"WAV format or data chunk is missing\"\n}\n",
+      "stderr": "",
+      "matched": true
+    },
+    {
+      "package": "realtime-audio",
+      "probe": "truncated-header-after-data",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "-I",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/fixed-graphics/realtime-audio/scripts/check_pcm_timeline.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/graphics-operations/fix-boundary-inputs/truncated-header-after-data.json"
+      ],
+      "input_sha256": "02dc0a68bcef58a02ed0517603cafd51dbbc71e22d1ba919ed2db64570a00517",
+      "expected_exit": 1,
+      "expected_status": "fail",
+      "exit": 1,
+      "stdout": "{\n  \"status\": \"fail\",\n  \"reason\": \"WAV chunk header is truncated\"\n}\n",
+      "stderr": "",
+      "matched": true
+    },
+    {
+      "package": "realtime-audio",
+      "probe": "truncated-unknown-payload",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "-I",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/fixed-graphics/realtime-audio/scripts/check_pcm_timeline.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/graphics-operations/fix-boundary-inputs/truncated-unknown-payload.json"
+      ],
+      "input_sha256": "7f9ae37a61e8c98098ae4a69d19d55f97d5e5d1b10061e5e1795256f3430b2ae",
+      "expected_exit": 1,
+      "expected_status": "fail",
+      "exit": 1,
+      "stdout": "{\n  \"status\": \"fail\",\n  \"reason\": \"WAV chunk payload is truncated\"\n}\n",
+      "stderr": "",
+      "matched": true
+    },
+    {
+      "package": "realtime-audio",
+      "probe": "missing-odd-padding",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "-I",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/fixed-graphics/realtime-audio/scripts/check_pcm_timeline.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/graphics-operations/fix-boundary-inputs/missing-odd-padding.json"
+      ],
+      "input_sha256": "43bedc598e63056f3c00b0be08a2dc0172fdb5964d6a23e4f39fb980c929c988",
+      "expected_exit": 1,
+      "expected_status": "fail",
+      "exit": 1,
+      "stdout": "{\n  \"status\": \"fail\",\n  \"reason\": \"WAV chunk padding is truncated\"\n}\n",
+      "stderr": "",
+      "matched": true
+    },
+    {
+      "package": "realtime-audio",
+      "probe": "undeclared-trailing-bytes",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "-I",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/fixed-graphics/realtime-audio/scripts/check_pcm_timeline.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/graphics-operations/fix-boundary-inputs/undeclared-trailing-bytes.json"
+      ],
+      "input_sha256": "9ddb566e06eb394a36648d6e3a1b7ab0a1984f40955ff86ce33e4129b613c430",
+      "expected_exit": 1,
+      "expected_status": "fail",
+      "exit": 1,
+      "stdout": "{\n  \"status\": \"fail\",\n  \"reason\": \"WAV RIFF length is truncated or has undeclared trailing bytes\"\n}\n",
+      "stderr": "",
+      "matched": true
+    },
+    {
+      "package": "realtime-audio",
+      "probe": "empty-audio",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "-I",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/fixed-graphics/realtime-audio/scripts/check_pcm_timeline.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/graphics-operations/fix-boundary-inputs/empty-audio.json"
+      ],
+      "input_sha256": "9a27479084411b09aa4b276d085c5b776ad284606970fc4239b5d8191a848c1e",
+      "expected_exit": 2,
+      "expected_status": "unavailable",
+      "exit": 2,
+      "stdout": "{\n  \"status\": \"unavailable\",\n  \"reason\": \"No delivered PCM frames available for signal assessment\"\n}\n",
+      "stderr": "",
+      "matched": true
+    },
+    {
+      "package": "realtime-audio",
+      "probe": "extensible-explicitly-unsupported",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "-I",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/fixed-graphics/realtime-audio/scripts/check_pcm_timeline.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/graphics-operations/fix-boundary-inputs/extensible-explicitly-unsupported.json"
+      ],
+      "input_sha256": "a01dc9c1aa75af3b82595230fc129be15fe65c33e18f3fb9ff735d62c7636ccd",
+      "expected_exit": 2,
+      "expected_status": "unavailable",
+      "exit": 2,
+      "stdout": "{\n  \"status\": \"unavailable\",\n  \"reason\": \"Only classic uncompressed 16-bit PCM WAV is supported\"\n}\n",
+      "stderr": "",
+      "matched": true
+    },
+    {
+      "package": "3d-asset-pipeline",
+      "probe": "nested-large-integer-inspection",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "-I",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/fixed-graphics/3d-asset-pipeline/scripts/check_asset_records.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/graphics-operations/fix-boundary-inputs/3d-asset-pipeline-inspection/manifest.json"
+      ],
+      "input_sha256": "46320e478638dd69338b455fe848393dd0018982f845d6e8808e3ecd49a7204e",
+      "expected_exit": 1,
+      "expected_status": "fail",
+      "exit": 1,
+      "stdout": "{\n  \"status\": \"fail\",\n  \"reason\": \"Malformed inspection JSON\"\n}\n",
+      "stderr": "",
+      "matched": true
+    },
+    {
+      "package": "game-simulation",
+      "probe": "nested-large-integer-inputs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "-I",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/fixed-graphics/game-simulation/scripts/check_replay_traces.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/graphics-operations/fix-boundary-inputs/game-simulation-inputs/manifest.json"
+      ],
+      "input_sha256": "121acda6c62b41696547188964dcdbe22a80f428f9a832b692592404a071db71",
+      "expected_exit": 1,
+      "expected_status": "fail",
+      "exit": 1,
+      "stdout": "{\n  \"status\": \"fail\",\n  \"reason\": \"Malformed replay/input JSON\"\n}\n",
+      "stderr": "",
+      "matched": true
+    },
+    {
+      "package": "game-simulation",
+      "probe": "nested-large-integer-run",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "-I",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/fixed-graphics/game-simulation/scripts/check_replay_traces.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/graphics-operations/fix-boundary-inputs/game-simulation-run/manifest.json"
+      ],
+      "input_sha256": "58556fe550e703f7c44debb136f0c81b695ee7d545561aadea084920a66fb8ef",
+      "expected_exit": 1,
+      "expected_status": "fail",
+      "exit": 1,
+      "stdout": "{\n  \"status\": \"fail\",\n  \"reason\": \"Malformed replay/input JSON\"\n}\n",
+      "stderr": "",
+      "matched": true
+    }
+  ]
+}

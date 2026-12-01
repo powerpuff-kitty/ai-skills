@@ -32,6 +32,12 @@ AI Skills provides procedures. The procedures do not supply model access, tools 
 permissions. A skill's frontmatter and instructions define its actual trigger,
 scope and completion conditions. Helpers are run only when the task calls for them.
 
+The [2026-12-01 implementation evidence](test-engineering/tests/domain-skills-review/2026-12-01/README.md)
+records 150 passing new helper tests, ten fresh explicit-skill review trials and
+three independent code reviews with corrected findings. Browser/device/live-provider
+coverage and complex-script PDF limits remain explicit; those results do not
+extend the historical native-host loading observation to all 75 skills.
+
 ## Skill catalog
 
 ### Agent setup and context

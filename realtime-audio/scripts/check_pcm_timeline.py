@@ -93,7 +93,7 @@ def read_json(path):
     try:
         result = json.loads(read_bytes(path, MAX_JSON).decode("utf-8"),
                             object_pairs_hook=pairs, parse_constant=reject_constant)
-    except (UnicodeError, json.JSONDecodeError) as exc:
+    except (UnicodeError, ValueError) as exc:
         raise InvalidEvidence("Malformed UTF-8 JSON") from exc
     return obj(result, "JSON document")
 
@@ -101,7 +101,7 @@ def read_json(path):
 def local_file(base, value):
     word(value, "artifact path")
     path = Path(value)
-    require(not path.is_absolute() and ".." not in path.parts and "\\" not in value,
+    require(not path.is_absolute() and ".." not in path.parts and "\\" not in value and "\x00" not in value,
             "Artifact paths must stay relative to the manifest")
     full = base / path
     no_symlink(full)
@@ -134,7 +134,7 @@ def cli(check):
     except UnavailableEvidence as exc:
         result = {"status": "unavailable", "reason": str(exc)}
         code = 2
-    except (InvalidEvidence, KeyError, TypeError, IndexError, RecursionError, OverflowError) as exc:
+    except (ValueError, KeyError, TypeError, IndexError, RecursionError, OverflowError) as exc:
         result = {"status": "fail", "reason": str(exc)}
         code = 1
     else:
@@ -142,9 +142,46 @@ def cli(check):
     print(json.dumps(result, indent=2, allow_nan=False))
     return code
 
-import io
 import struct
-import wave
+
+
+def pcm16_samples(raw, rate, channels):
+    """Validate complete classic RIFF/WAVE chunks before reading PCM16 samples."""
+    require(len(raw) >= 12 and raw[:4] == b"RIFF" and raw[8:12] == b"WAVE",
+            "Malformed or unsupported RIFF/WAVE header")
+    end = struct.unpack_from("<I", raw, 4)[0] + 8
+    require(end == len(raw), "WAV RIFF length is truncated or has undeclared trailing bytes")
+    offset = 12
+    format_seen = False
+    samples = None
+    while offset < end:
+        require(offset + 8 <= end, "WAV chunk header is truncated")
+        kind = raw[offset:offset + 4]
+        size = struct.unpack_from("<I", raw, offset + 4)[0]
+        start, stop = offset + 8, offset + 8 + size
+        require(stop <= end, "WAV chunk payload is truncated")
+        if kind == b"fmt ":
+            require(not format_seen and size >= 16, "Invalid or duplicate WAV format chunk")
+            tag, actual_channels, actual_rate, byte_rate, alignment, bits = struct.unpack_from("<HHIIHH", raw, start)
+            if tag != 1 or bits != 16 or size not in (16, 18):
+                raise UnavailableEvidence("Only classic uncompressed 16-bit PCM WAV is supported")
+            if size == 18 and struct.unpack_from("<H", raw, start + 16)[0] != 0:
+                raise UnavailableEvidence("WAV format extensions are unsupported")
+            require(actual_channels == channels and actual_rate == rate,
+                    "WAV format differs from the accepted contract")
+            require(alignment == channels * 2 and byte_rate == rate * alignment,
+                    "WAV block alignment or byte rate contradicts PCM16 format")
+            format_seen = True
+        elif kind == b"data":
+            require(format_seen and samples is None, "Missing format or duplicate WAV data chunk")
+            require(size % (channels * 2) == 0, "WAV data contains a partial frame")
+            samples = raw[start:stop]
+        offset = stop + (size % 2)
+        require(offset <= end, "WAV chunk padding is truncated")
+    require(format_seen and samples is not None, "WAV format or data chunk is missing")
+    if not samples:
+        raise UnavailableEvidence("No delivered PCM frames available for signal assessment")
+    return samples
 
 
 def check(path):
@@ -158,17 +195,8 @@ def check(path):
     origin = number(contract.get("origin_ms"), "clock origin")
     limit = number(contract.get("max_arrival_latency_ms"), "latency bound", 0)
     raw = artifact(base, data.get("wav"))
-    try:
-        with wave.open(io.BytesIO(raw), "rb") as audio:
-            if audio.getsampwidth() != 2 or audio.getcomptype() != "NONE":
-                raise UnavailableEvidence("Only uncompressed PCM16 WAV is supported")
-            require(audio.getframerate() == rate and audio.getnchannels() == channels,
-                    "WAV format differs from the accepted contract")
-            frames = audio.getnframes()
-            samples = audio.readframes(frames)
-    except (wave.Error, EOFError) as exc:
-        raise InvalidEvidence("Malformed WAV") from exc
-    require(len(samples) == frames * channels * 2, "WAV payload is truncated")
+    samples = pcm16_samples(raw, rate, channels)
+    frames = len(samples) // (channels * 2)
     blocks = array(data.get("blocks"), "blocks", 1)
     end = 0
     received_frames = 0

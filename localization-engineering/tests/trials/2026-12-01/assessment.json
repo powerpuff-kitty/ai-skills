@@ -1,0 +1,39 @@
+{
+  "format_version": 1,
+  "trial_id": "explicit-review-2026-12-01",
+  "skill": "localization-engineering",
+  "selection": "explicit skill path",
+  "context_isolation": "fresh delegated agent; fork_turns=none",
+  "task_kind": "review deliberately flawed synthetic artifacts",
+  "instruction_payload_commit": "173c76327bbb0cc8866ec16e8fb419b98d08bce3",
+  "execution_status": "observed_task_pass",
+  "assessor": "parent implementation agent",
+  "criteria": [
+    {
+      "criterion": "Identify changed protected route identifier and stale target review.",
+      "assessment": "observed in retained report"
+    },
+    {
+      "criterion": "Separate synthetic review metadata from linguistic or runtime approval.",
+      "assessment": "observed in retained report"
+    }
+  ],
+  "source_note": "SKILL.md, referenced procedures and helper identities match the initial published payload. The pretrial inventory may precede final observation-file edits; those author observations were excluded from trial reading. Helpers were subsequently hardened; the retained post-review check uses their new identities.",
+  "raw_report_sha256": "96f0f1c9b6ab1b77bca159b2b467cb92664a00706aff3d405a9abec607dcdf14",
+  "readable_report_note": "Only Markdown links were rebased: task inputs/checks are relative and source links use the initial published payload. report.raw.md retains exact original bytes; absolute commands in raw records describe the historical workspace.",
+  "artifacts_sha256": {
+    "checks.txt": "b377675d94b6932e7dfb127f8cabb3e29d151f95518ab1dd444606e595e5da7f",
+    "input/catalogue.json": "9319a1e74d2097aa36925a5349900a89282b15e4a785eca5127b699bd94999d0",
+    "post-review-check.json": "5399b5fcad88658b7d044402524367007cc14dd84c46933b5ebf068efe159d78",
+    "prompt.txt": "e41a5cc28ee3ed84be9128fd1bf5bc73fd0357aeb01ae418df1cc7f14cef9530",
+    "report.md": "96f0f1c9b6ab1b77bca159b2b467cb92664a00706aff3d405a9abec607dcdf14",
+    "report.raw.md": "96f0f1c9b6ab1b77bca159b2b467cb92664a00706aff3d405a9abec607dcdf14",
+    "skill-source-sha256.json": "0cec04e8292c32c639ae1c105cb0a2636479608ddebe69e48978d4aa128ce7e5"
+  },
+  "limitations": [
+    "One explicit instructed review task per skill; not automatic discovery/loading or broad competence.",
+    "All cases use deliberately flawed synthetic data; no measured superiority versus another skill or baseline.",
+    "No claim of live provider, model, GIS, renderer, physical device, linguistic or browser qualification.",
+    "Parent-agent qualitative judgment, not an independent scored benchmark."
+  ]
+}

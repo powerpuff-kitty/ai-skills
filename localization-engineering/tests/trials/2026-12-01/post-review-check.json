@@ -1,0 +1,23 @@
+{
+  "exit_code": 1,
+  "result": {
+    "status": "fail",
+    "scope": "supplied flat-message identity, interpolation and review bindings",
+    "messages": 2,
+    "recorded_reviews": 1,
+    "drafts": 3,
+    "errors": [
+      "routes.other/fr: protected token missing",
+      "routes.other/fr: stale review target/locale"
+    ],
+    "unverified": [
+      "linguistic quality",
+      "review authenticity",
+      "native message compilation",
+      "application coverage",
+      "SSR/browser/native runtime behavior"
+    ]
+  },
+  "stderr": "",
+  "helper_sha256": "c151e5d9df1d7861c5d562677a0ebaa1fa9d63ed765f9846236b126c6c2db0a9"
+}

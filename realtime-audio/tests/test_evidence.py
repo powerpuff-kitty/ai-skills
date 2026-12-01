@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 import shutil
 import subprocess
+import struct
 import sys
 import tempfile
 import unittest
@@ -128,6 +129,67 @@ class EvidenceTests(unittest.TestCase):
 
     def test_missing_wav_is_unavailable(self):
         (self.base / "capture.wav").unlink()
+        with self.assertRaises(checker.UnavailableEvidence):
+            checker.check(self.path)
+
+
+    def test_malformed_path_and_large_integer_keep_structured_cli_outcome(self):
+        self.data["wav"]["path"] = "invalid\x00.json"
+        self.save()
+        for malformed in (self.path.read_text(), '{"format_version":1,"x":' + "9" * 5000 + "}"):
+            with self.subTest(kind="nul path" if "invalid" in malformed else "large integer"):
+                self.path.write_text(malformed)
+                result = subprocess.run([sys.executable, "-B", "-I", str(SCRIPT), str(self.path)], capture_output=True, text=True)
+                self.assertEqual(1, result.returncode, result.stderr)
+                self.assertEqual("fail", json.loads(result.stdout)["status"])
+                self.assertNotIn("Traceback", result.stderr)
+
+
+    def replace_wav(self, raw):
+        (self.base / "capture.wav").write_bytes(raw)
+        self.data["wav"] = self.file_record("capture.wav")
+        self.save()
+
+    def test_rehashed_partial_stereo_frame_cannot_be_dropped(self):
+        raw = bytearray((self.base / "capture.wav").read_bytes() + b"\x11\x22")
+        struct.pack_into("<I", raw, 4, len(raw) - 8)
+        struct.pack_into("<I", raw, 40, len(raw) - 44)
+        self.replace_wav(raw)
+        with self.assertRaisesRegex(checker.InvalidEvidence, "partial frame"):
+            checker.check(self.path)
+
+    def test_declared_precision_must_be_pcm16(self):
+        raw = bytearray((self.base / "capture.wav").read_bytes())
+        struct.pack_into("<H", raw, 34, 12)
+        self.replace_wav(raw)
+        result = subprocess.run([sys.executable, "-B", "-I", str(SCRIPT), str(self.path)], capture_output=True, text=True)
+        self.assertEqual(2, result.returncode, result.stderr)
+        self.assertEqual("unavailable", json.loads(result.stdout)["status"])
+
+    def test_oversized_chunk_keeps_structured_failure(self):
+        raw = bytearray((self.base / "capture.wav").read_bytes())
+        struct.pack_into("<I", raw, 16, 0xFFFFFFFF)
+        self.replace_wav(raw)
+        result = subprocess.run([sys.executable, "-B", "-I", str(SCRIPT), str(self.path)], capture_output=True, text=True)
+        self.assertEqual(1, result.returncode, result.stderr)
+        self.assertEqual("fail", json.loads(result.stdout)["status"])
+        self.assertNotIn("Traceback", result.stderr)
+
+    def test_format_alignment_and_byte_rate_are_checked(self):
+        original = (self.base / "capture.wav").read_bytes()
+        for offset, packing, value in ((32, "<H", 2), (28, "<I", 8000)):
+            with self.subTest(offset=offset):
+                raw = bytearray(original)
+                struct.pack_into(packing, raw, offset, value)
+                self.replace_wav(raw)
+                with self.assertRaisesRegex(checker.InvalidEvidence, "alignment or byte rate"):
+                    checker.check(self.path)
+
+    def test_empty_audio_is_not_a_measured_zero_signal(self):
+        raw = bytearray((self.base / "capture.wav").read_bytes()[:44])
+        struct.pack_into("<I", raw, 4, 36)
+        struct.pack_into("<I", raw, 40, 0)
+        self.replace_wav(raw)
         with self.assertRaises(checker.UnavailableEvidence):
             checker.check(self.path)
 

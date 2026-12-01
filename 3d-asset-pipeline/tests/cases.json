@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "purpose": "Agent acceptance specifications; fixture checker execution is recorded separately and does not establish model adherence or live runtime behavior.",
+  "purpose": "Acceptance specifications, helper observations and explicit task trials are recorded separately.",
   "cases": [
     {
       "id": "context-proposal",
@@ -68,21 +68,54 @@
     "execution_status": "observed_pass",
     "observed_date": "2026-12-01",
     "runtime": "Python 3.12.14",
-    "tests_passed": 14,
+    "tests_passed": 15,
     "tests_failed": 0,
-    "scope": "Bounded synthetic artifact/trace checks and deliberately broken variants; no native host or model-adherence claim",
+    "scope": "Post-review parser/error-boundary regressions and bounded synthetic artifact checks",
     "source_sha256": {
-      "scripts/check_asset_records.py": "d9d35aab9d13fbe0938e9a7defa813aa24fa6c369c57f88058db5f233682698b",
+      "scripts/check_asset_records.py": "7e3121ab378f6fe7593419e1564a1781aab81a8c6846dbe29fd66e83609704bf",
       "tests/fixtures/candidate-inspection.json": "01af28d1bda1cd13b8e5576de9cf5dea614e12371e0cafa8d05761c773755c10",
       "tests/fixtures/candidate.obj": "6d03d8e311e383923fe8d50d2d37f480d5d18539695c584c31a83cf0c23f54be",
       "tests/fixtures/manifest.json": "39e4d8875ede338bc2c8145907f3bd7ff77e5d768afa88754493259cc3ea4e55",
       "tests/fixtures/source-inspection.json": "ece0a107683c0f68ad0f50cba92a98a8c3d3588453e764f44e4f04bb5b86fce2",
       "tests/fixtures/source.obj": "0c84975d001dc7bcc41b57e5c53a8b1991d1996adce112690c0ec839d847cb63",
-      "tests/test_evidence.py": "c4259cb508b9a1c5127ebd9bf092f9653f5f2882ed3ffe7712aac5fc83e1c31e"
+      "tests/test_evidence.py": "042a5483864ce7cb6937a0306d37aeef85055b9099275dfbdd16149770db96f8"
     },
     "limitations": [
-      "Agent cases above have not been executed.",
-      "No renderer, live capture, GPU/device or game-engine behavior is established by these helpers."
+      "Original acceptance scenarios remain not_run; separate task_trials record explicit review observations.",
+      "No renderer, live capture, GPU/device or game-engine behavior is established by helpers."
     ]
-  }
+  },
+  "task_trials": [
+    {
+      "id": "explicit-review-2026-12-01",
+      "execution_status": "observed_task_pass",
+      "evidence": "trials/2026-12-01/assessment.json",
+      "scope": "One fresh explicit-skill review of deliberately flawed synthetic inputs; unrelated original cases remain not_run."
+    }
+  ],
+  "fixture_check_history": [
+    {
+      "command": "python3 -I -m unittest discover -s tests -p test_evidence.py -v",
+      "working_directory": "3d-asset-pipeline",
+      "execution_status": "observed_pass",
+      "observed_date": "2026-12-01",
+      "runtime": "Python 3.12.14",
+      "tests_passed": 14,
+      "tests_failed": 0,
+      "scope": "Bounded synthetic artifact/trace checks and deliberately broken variants; no native host or model-adherence claim",
+      "source_sha256": {
+        "scripts/check_asset_records.py": "d9d35aab9d13fbe0938e9a7defa813aa24fa6c369c57f88058db5f233682698b",
+        "tests/fixtures/candidate-inspection.json": "01af28d1bda1cd13b8e5576de9cf5dea614e12371e0cafa8d05761c773755c10",
+        "tests/fixtures/candidate.obj": "6d03d8e311e383923fe8d50d2d37f480d5d18539695c584c31a83cf0c23f54be",
+        "tests/fixtures/manifest.json": "39e4d8875ede338bc2c8145907f3bd7ff77e5d768afa88754493259cc3ea4e55",
+        "tests/fixtures/source-inspection.json": "ece0a107683c0f68ad0f50cba92a98a8c3d3588453e764f44e4f04bb5b86fce2",
+        "tests/fixtures/source.obj": "0c84975d001dc7bcc41b57e5c53a8b1991d1996adce112690c0ec839d847cb63",
+        "tests/test_evidence.py": "c4259cb508b9a1c5127ebd9bf092f9653f5f2882ed3ffe7712aac5fc83e1c31e"
+      },
+      "limitations": [
+        "Agent cases above have not been executed.",
+        "No renderer, live capture, GPU/device or game-engine behavior is established by these helpers."
+      ]
+    }
+  ]
 }

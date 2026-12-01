@@ -1,0 +1,4 @@
+{
+  "status": "fail",
+  "reason": "semantic_ids changed in a preservation-only round trip"
+}

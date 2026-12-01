@@ -93,7 +93,7 @@ def read_json(path):
     try:
         result = json.loads(read_bytes(path, MAX_JSON).decode("utf-8"),
                             object_pairs_hook=pairs, parse_constant=reject_constant)
-    except (UnicodeError, json.JSONDecodeError) as exc:
+    except (UnicodeError, ValueError) as exc:
         raise InvalidEvidence("Malformed UTF-8 JSON") from exc
     return obj(result, "JSON document")
 
@@ -101,7 +101,7 @@ def read_json(path):
 def local_file(base, value):
     word(value, "artifact path")
     path = Path(value)
-    require(not path.is_absolute() and ".." not in path.parts and "\\" not in value,
+    require(not path.is_absolute() and ".." not in path.parts and "\\" not in value and "\x00" not in value,
             "Artifact paths must stay relative to the manifest")
     full = base / path
     no_symlink(full)
@@ -134,7 +134,7 @@ def cli(check):
     except UnavailableEvidence as exc:
         result = {"status": "unavailable", "reason": str(exc)}
         code = 2
-    except (InvalidEvidence, KeyError, TypeError, IndexError, RecursionError, OverflowError) as exc:
+    except (ValueError, KeyError, TypeError, IndexError, RecursionError, OverflowError) as exc:
         result = {"status": "fail", "reason": str(exc)}
         code = 1
     else:
@@ -177,7 +177,7 @@ def check(path):
         try:
             record = json.loads(inspection_bytes.decode("utf-8"), object_pairs_hook=pairs,
                                 parse_constant=reject_constant)
-        except (UnicodeError, json.JSONDecodeError) as exc:
+        except (UnicodeError, ValueError) as exc:
             raise InvalidEvidence("Malformed inspection JSON") from exc
         obj(record, "inspection")
         require(record.get("artifact_sha256") == hashlib.sha256(asset_bytes).hexdigest(),

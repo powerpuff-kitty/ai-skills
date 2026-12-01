@@ -1,0 +1,19 @@
+{
+  "LICENSE": "da8e7b98c9f5547396031dd15ffe7a820eb8c2b9e4d1b32c9eb69bbc0d2c5af4",
+  "SKILL.md": "fd9911f4e3b75c7268e2bc70e8f2646d7926c7078c294cf6d48444af9b65f446",
+  "agents/openai.yaml": "f596f2ce79159a80d1e91769e2dad7c633a5919c0dfc715c719db9420f1703a3",
+  "assets/domain-record.md": "287bccf21c9394737ba03d5eefa13e8c6b66f096f242330651ec20fdabf44ff9",
+  "references/checker.md": "806600150d8e5ef44d467f9181bf74d4ff2e09189176a12c7b0493c6f22dfcc5",
+  "references/method.md": "12327edce93fa9f65881de3004859c1ded52fc4c822297d1322396cbc9fc4c46",
+  "references/worked-examples.md": "c6928069fba76eab49676218c169bf5349102bde13ef8cebb94c1ac578cae5ea",
+  "scripts/check_dns_plan.py": "4364c06f4536db30718ceb4d9995fd88ef1d9e2fae1fa0af941be6d5ce6ee1e8",
+  "tests/cases.json": "d16c57976034e8ae43fa4acb4b1281b94f455afc4aca9f332bc339944bc17780",
+  "tests/fixtures/app-after.json": "fcd398a76141b2453cdc6ef7d7cc00944d309a17b2ad5ecf7bc850963cd34106",
+  "tests/fixtures/app-before.json": "183e7c17da288338531a010a404861b0e7b4c7476318af9f432dcaf79e97ed06",
+  "tests/fixtures/app-scope.json": "faebee4113618a258549803469a4d3dd8ada926db4c969add57a51b757eb6c38",
+  "tests/fixtures/mail-after.json": "f2ae3d6b0bdf75874a8fce2aba491c905374605cbfc2c1596a273323fbbf7e53",
+  "tests/fixtures/mail-before.json": "183e7c17da288338531a010a404861b0e7b4c7476318af9f432dcaf79e97ed06",
+  "tests/fixtures/mail-scope.json": "63137e2a338befa8cdb88f975d3294777872b7185ce01421198b112adb184600",
+  "tests/observations-2026-12-01.md": "aa50105396bfc2381f5f0a436b2255bbf3cfb037c2fad6753200f52c62b2cb46",
+  "tests/test_dns_plan.py": "27789ee0e3e5703ddf1125cbe3560fb7d1c28a153b59cc51fbd02b0db4972053"
+}

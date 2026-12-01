@@ -1,0 +1,13 @@
+{
+  "LICENSE": "da8e7b98c9f5547396031dd15ffe7a820eb8c2b9e4d1b32c9eb69bbc0d2c5af4",
+  "SKILL.md": "2bb27ba6975c197feb333702236b5f206c35aaedda154bc3e3a9d800766d410d",
+  "agents/openai.yaml": "21ad431511dd4d4aa4d539b8fb785d795ba1f37d8ad281e8e15a79873d2da783",
+  "assets/localization-record.md": "f0ca8c345593655121214655f46b9888e2f52ad52c7fe7521183a720629812f6",
+  "references/method.md": "7aa1d50e68535c674f3f97959a87c1f0af029b332167e46730b6a93374114675",
+  "references/worked-examples.md": "4a4464ad21aef58a07374f3d0f9449d52095b173f40e48cea9290d9889886835",
+  "scripts/check_catalogue.py": "d96d674f91917e45802c5d59bf395408b9c47e90219845a79a9a6c09d3c69e03",
+  "tests/cases.json": "9813f0a1ff77fa08e665161487a23b5c05104e0ed41a13e9dcdc7308165c80c6",
+  "tests/fixtures/catalogue.json": "23fb9ee49e99f07749d72e97a9b049398a03047378600954047ede92808c678c",
+  "tests/observations-2026-12-01.md": "8a556ea341dc378df50ccde5e127ffc88dedb7fd03a5b0169de32c67adf633c7",
+  "tests/test_catalogue.py": "39d71932e9c818d27bac8896a87b46bcdbdffee5efc402d0e4b1fd1bc23829a2"
+}

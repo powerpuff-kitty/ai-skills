@@ -35,3 +35,14 @@ by an input are truthful, or that a real project has satisfied all completion cr
 | `SKILL.md` | `fe34a46fb21257d69076a39b01d627c2a6afaf670f2d0729f5304c753782506a` |
 | `scripts/check_controls.py` | `61fe56dca8b9e3255169af10c2195772752790c0ab7bddfeb0fba78b1fdc463c` |
 | `tests/test_controls.py` | `dc0692d52786792a1d8540d753f9a0b3c746c8a02d7237939da5ffb81715d763` |
+
+## Independent-review correction
+
+The initial checker could round distinct exact integers above the consecutive
+binary64 range into a passing residual. It now rejects integer inputs outside
+±(2^53−1) before conversion and documents a local-frame/precision-preserving
+alternative. The added regression and all original tests pass: **14 total**.
+
+Current helper SHA-256: `ab4ce531ca0cebf1fdcbdf9292b608496b058381a44da6eaadda23d416b5ee7e`.
+Current test SHA-256: `ca29ee4657874d73ff2fe78ca2c2c75916250041baf85b0c4381ebb9c3428c16`.
+The earlier hashes/counts above describe the initial snapshot, not this correction.

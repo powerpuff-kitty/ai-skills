@@ -136,9 +136,11 @@ def evaluate(suite, runs):
             raise InputError("duplicate case id")
         if "input" not in case:
             raise InputError("case input is missing")
-        if case.get("kind") not in {"facts", "classification"}:
+        kind = text(case.get("kind"), "case kind")
+        if kind not in {"facts", "classification"}:
             raise InputError("unsupported case kind")
-        if case.get("expected_status") not in OUTCOMES:
+        expected_status = text(case.get("expected_status"), "expected_status")
+        if expected_status not in OUTCOMES:
             raise InputError("unsupported expected_status")
         if case["expected_status"] == "success":
             output = case.get("expected_output")
@@ -188,7 +190,7 @@ def evaluate(suite, runs):
             seen.add(key)
             if hash_value(observation.get("input_sha256"), "input_sha256") != inputs[key]:
                 raise InputError("observation is bound to a different input")
-            status = observation.get("status")
+            status = text(observation.get("status"), "observed status")
             if status not in OUTCOMES:
                 raise InputError("unsupported observed status")
             case = expected[key]
@@ -253,6 +255,8 @@ def main(argv=None):
     try:
         result = evaluate(read_json(args.suite), [read_json(path) for path in args.runs])
         code = {"pass": 0, "fail": 1, "unavailable": 2}[result["status"]]
+    except RecursionError:
+        result, code = {"status": "unavailable", "reason": "evidence nesting exceeds supported depth"}, 2
     except (ValueError, OSError, UnicodeError) as exc:
         result, code = {"status": "unavailable", "reason": str(exc)}, 2
     print(json.dumps(result, ensure_ascii=False, indent=2, allow_nan=False))

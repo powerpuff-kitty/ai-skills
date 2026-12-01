@@ -1,0 +1,20 @@
+test_accepted_fixture_keeps_unknown_metrics_unknown (test_evaluation.CaptureEvaluation.test_accepted_fixture_keeps_unknown_metrics_unknown) ... ok
+test_boolean_cannot_impersonate_numeric_fact (test_evaluation.CaptureEvaluation.test_boolean_cannot_impersonate_numeric_fact) ... ok
+test_boolean_or_nonfinite_measurements_are_invalid (test_evaluation.CaptureEvaluation.test_boolean_or_nonfinite_measurements_are_invalid) ... ok
+test_capture_reuse_across_renamed_runs_is_rejected (test_evaluation.CaptureEvaluation.test_capture_reuse_across_renamed_runs_is_rejected) ... ok
+test_cli_pass_failure_and_bad_evidence (test_evaluation.CaptureEvaluation.test_cli_pass_failure_and_bad_evidence) ... ok
+test_declared_resource_gate_can_fail (test_evaluation.CaptureEvaluation.test_declared_resource_gate_can_fail) ... ok
+test_duplicate_case_or_run_is_not_an_independent_trial (test_evaluation.CaptureEvaluation.test_duplicate_case_or_run_is_not_an_independent_trial) ... ok
+test_extra_fact_is_not_ignored (test_evaluation.CaptureEvaluation.test_extra_fact_is_not_ignored) ... ok
+test_missing_case_is_unavailable_not_better_score (test_evaluation.CaptureEvaluation.test_missing_case_is_unavailable_not_better_score) ... ok
+test_numeric_overflow_in_json_is_rejected (test_evaluation.CaptureEvaluation.test_numeric_overflow_in_json_is_rejected) ... ok
+test_quality_allowance_does_not_weaken_hard_resource_limit (test_evaluation.CaptureEvaluation.test_quality_allowance_does_not_weaken_hard_resource_limit) ... ok
+test_required_measurement_missing_blocks_acceptance (test_evaluation.CaptureEvaluation.test_required_measurement_missing_blocks_acceptance) ... ok
+test_stale_suite_and_configuration_are_rejected (test_evaluation.CaptureEvaluation.test_stale_suite_and_configuration_are_rejected) ... ok
+test_timeout_remains_in_denominator (test_evaluation.CaptureEvaluation.test_timeout_remains_in_denominator) ... ok
+test_valid_json_with_invented_fact_fails (test_evaluation.CaptureEvaluation.test_valid_json_with_invented_fact_fails) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.132s
+
+OK

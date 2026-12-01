@@ -113,8 +113,8 @@ inspection, reset and a synchronized table/CSV using synthetic monthly data.
 It is a reference implementation, not a required framework or a certified UI.
 
 Run the [state/data tests](../tests/test_interactive_example.cjs) with
-`node --test chart-design/tests/test_interactive_example.cjs` from the collection
-root. The [browser checks](../tests/test_interactive_example_browser.py) use optional
+`node --test chart-design/tests/test_interactive_example.cjs` from the directory
+containing the skill folder. The [browser checks](../tests/test_interactive_example_browser.py) use optional
 Python Playwright and an available Chromium executable; invoke the file with
 `python3`, optionally supplying `--browser-executable /path/to/chromium`.
 The runner returns 0 for passed exercised checks, 1 for failure and 2 when runtime

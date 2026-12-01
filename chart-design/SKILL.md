@@ -119,3 +119,5 @@ uncertainty and scale choices stay visible. Actual runtime, assistive-technology
 and host-loading coverage remain explicit. The [acceptance cases](tests/cases.json)
 define current expectations. The [initial trials](tests/observations-2026-12-01.md)
 predate this interactive contract and retain only their historical scope.
+The [interactive evidence](tests/observations-interactivity-2026-12-01.md) separates
+observed specification/state checks from unexecuted browser assertions.

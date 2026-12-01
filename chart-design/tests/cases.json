@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "purpose": "Acceptance specifications using synthetic data, not observed model outcomes",
+  "purpose": "Acceptance specifications using synthetic data; observed statuses refer only to linked trial evidence",
   "cases": [
     {
       "id": "weighted-rate",
@@ -9,7 +9,8 @@
         "Report A=50%, B=90%, combined=905/1010 (about 89.60%) and show denominators.",
         "Do not use the unweighted 70% group mean as the overall attempt-level rate."
       ],
-      "execution_status": "not_run"
+      "execution_status": "observed_pass",
+      "evidence": "observations-2026-12-01.md#weighted-rate"
     },
     {
       "id": "missing-month",
@@ -19,7 +20,8 @@
         "Use a suitable temporal chart and inspect the actual delivered size if rendering is available.",
         "Accessible values and units match the plotted values; report any unperformed checks."
       ],
-      "execution_status": "not_run"
+      "execution_status": "observed_pass",
+      "evidence": "observations-2026-12-01.md#missing-month"
     },
     {
       "id": "negative-pie",
@@ -28,7 +30,8 @@
         "Explain why conventional pie composition is invalid for signed contributions and propose a diverging bar or reconciled waterfall.",
         "Preserve the negative contribution and total 90; do not use absolute values or drop B."
       ],
-      "execution_status": "not_run"
+      "execution_status": "observed_pass",
+      "evidence": "observations-2026-12-01.md#negative-pie"
     },
     {
       "id": "numeric-identifiers",
@@ -46,7 +49,8 @@
         "Specify an area ratio of 1:4 and a radius ratio of 1:2, with a size legend.",
         "Check whether the chosen renderer accepts area or radius before applying a transformation."
       ],
-      "execution_status": "not_run"
+      "execution_status": "observed_pass",
+      "evidence": "observations-2026-12-01.md#bubble-area"
     },
     {
       "id": "unequal-histogram-bins",

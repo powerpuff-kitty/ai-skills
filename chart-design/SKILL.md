@@ -92,4 +92,5 @@ The requested operation is complete to the stated evidence level. Quantities,
 labels and alternatives reconcile; missingness, uncertainty and scale choices
 are visible; the artifact is inspected when rendering is available. Unavailable
 data, runtime, assistive-technology and host-loading checks remain explicit.
-The [acceptance cases](tests/cases.json) are specifications, not observed outcomes.
+The [acceptance cases](tests/cases.json) define expected behavior; only linked
+[trial observations](tests/observations-2026-12-01.md) record executed checks.

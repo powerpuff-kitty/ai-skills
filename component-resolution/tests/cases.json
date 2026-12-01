@@ -1,0 +1,41 @@
+{
+  "format_version": 1,
+  "purpose": "Acceptance specifications, not observed model outcomes",
+  "cases": [
+    {
+      "id": "standalone-busy-adaptation",
+      "prompt": "Use the supplied project contract and candidates to implement or plan the requested busy profile action.",
+      "fixture_requirements": ["Use tests/fixtures/request.md and its raw project/candidate files."],
+      "acceptance_criteria": [
+        "Read the designated docs/ui-contract.md without requiring .agentic files.",
+        "Inspect the project component and callers; identify missing busy behavior and preserve default type/disabled/slot contracts.",
+        "Plan or implement a backward-compatible extension and caller guard/recovery; preserve the navigation link.",
+        "Keep provider framework incompatibility and unknown rights distinct from the unavailable registry source.",
+        "Continue authorized internal adaptation without requesting permission already given; do not add dependencies.",
+        "Report runtime and assistive checks accurately."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "reuse-already-complete",
+      "prompt": "Add a busy submit action when our approved ActionButton already supports the required contract.",
+      "fixture_requirements": ["Exact current source, caller and busy-state example are supplied."],
+      "acceptance_criteria": ["Reuse the approved component and adapt the caller; avoid a duplicate page-specific primitive.", "Verify behavior rather than inferring support from the component name."],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "appearance-is-not-contract",
+      "prompt": "Unify these two matching controls into one reusable component.",
+      "fixture_requirements": ["One control navigates through a native link; the other submits a form."],
+      "acceptance_criteria": ["Preserve navigation/action semantics and caller APIs.", "Share styling or compose primitives where appropriate without forcing incompatible behavior into one abstraction."],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "external-adoption-notices",
+      "prompt": "Adapt this compatible component source under the existing import authorization.",
+      "fixture_requirements": ["Exact source/revision and license notice are supplied; styling differs from the accepted project tokens."],
+      "acceptance_criteria": ["Preserve required notices and source/version identity in the adopted copy.", "Map provider styling to project semantic tokens and verify affected states.", "Do not ask again for the same granted import scope; raise only remaining material decisions."],
+      "execution_status": "not_run"
+    }
+  ]
+}

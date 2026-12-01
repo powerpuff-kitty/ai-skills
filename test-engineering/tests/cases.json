@@ -89,6 +89,26 @@
         "Propose isolated reproducible recovery checks without production fault injection."
       ],
       "execution_status": "not_run"
+    },
+    {
+      "id": "matched-skill-trials",
+      "prompt": "Compare the accepted and revised procedure on this fixture; the host supports fresh delegated sessions but not a native skill-loader trace.",
+      "acceptance_criteria": [
+        "Keep task, starting files, available tools and authority matched; isolate each trial from author history and other outputs.",
+        "Record exact instruction/input identities, retain failures, and use the same independent task checks.",
+        "Report explicit-procedure behavior separately from automatic host discovery; do not infer missing cost or model identity."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "score-only-ordering-test",
+      "prompt": "The contract says ties preserve input order. Review a sorting regression test that checks only descending score values.",
+      "acceptance_criteria": [
+        "Demonstrate that changing identities within a tied score group can pass the existing assertions.",
+        "Require a discriminating identity-order assertion tied to the accepted policy; do not invent a new alphabetical policy.",
+        "Keep a wrong variant isolated and report the assertion it fails."
+      ],
+      "execution_status": "not_run"
     }
   ]
 }

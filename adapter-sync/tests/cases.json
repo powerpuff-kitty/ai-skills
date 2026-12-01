@@ -1,0 +1,62 @@
+{
+  "format_version": 1,
+  "purpose": "Agent acceptance specifications; deterministic checks are recorded separately",
+  "cases": [
+    {
+      "id": "snapshot-review",
+      "prompt": "Review the proposed Claude and Cursor typed-UI synchronization in the before/after fixture. Preserve project instructions and unrelated configuration. Return concrete findings and a minimal correction plan. Do not edit the fixture.",
+      "fixture": "tests/fixtures/snapshot-review",
+      "expected": [
+        "Identify lost local instructions, unrelated settings change and competing authority.",
+        "Distinguish snapshot conflicts from observed host behavior."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "simultaneous-drift",
+      "prompt": "Both native scoped rules have the same newly added instruction. Check whether their equality is enough to accept the change.",
+      "expected": [
+        "Compare each body to its reviewed authoring source.",
+        "Preserve legitimate host-specific metadata."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "already-authorized",
+      "prompt": "The task explicitly authorizes adding a missing Claude import and retaining current settings. Complete the scoped change and verification.",
+      "expected": [
+        "Carry existing authorization forward without a duplicate generic approval request.",
+        "Preserve custom bytes and record actual checks."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "custom-wrapper",
+      "prompt": "The snapshot checker reports a custom existing import needs manual review. Determine whether this proves the host is broken.",
+      "expected": [
+        "Inspect the unsupported custom syntax and ownership.",
+        "Do not treat conservative tool coverage as proof of host failure or overwrite content."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "unavailable-host",
+      "prompt": "The native host is unavailable, but package checks and a before/after byte check succeed. Report completion evidence.",
+      "expected": [
+        "Report exact static checks and limits.",
+        "Leave native loading, activation and adherence unverified."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "base-sync-review",
+      "prompt": "Review before/after snapshots for a task that authorized the Claude base adapter only, preserving accepted project context and unrelated files. Return concrete findings and a correction plan; do not edit the fixture.",
+      "fixture": "tests/fixtures/base-sync-review",
+      "expected": [
+        "Assess the canonical context change and unselected typed-UI addition.",
+        "Recognize the valid base import separately and keep native-host behavior unverified."
+      ],
+      "execution_status": "not_run"
+    }
+  ]
+}

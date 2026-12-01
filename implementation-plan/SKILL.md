@@ -21,7 +21,7 @@ Follow project routes to applicable rules, affected source/tests and relevant AD
 1. State outcomes, constraints and unresolved decisions.
 2. Map components, API/data boundaries, dependencies and migration/rollout risks.
 3. Order prerequisites and reversible steps. Give each major task source references and an observable check, not a blanket reading list.
-4. Preserve required checks and approvals for schema, infrastructure, production, policy, secrets and destructive work. Include rollback for user/data risk.
+4. Preserve applicable project checks and action boundaries. Record authorization already supplied by the request or prior decisions; do not turn it into another approval gate. Ask only about a consequential missing decision or action outside scope. Include rollback for user/data risk.
 5. Keep tasks implementation-sized. Delegate only necessary independent work; no default extra agents or Jev calls.
 6. Reuse existing plans. On continuation, update changed steps, evidence and blockers rather than replay history; keep trivial plans inline.
 

@@ -2,10 +2,10 @@
 
 [![Format: SKILL.md](https://img.shields.io/badge/format-SKILL.md-blue)](INSTALL.md)
 [![Version: 0.6.2-beta.1](https://img.shields.io/badge/version-0.6.2--beta.1-blue)](https://github.com/powerpuff-kitty/ai-skills/releases/tag/v0.6.2-beta.1)
-[![AI Skills: 64](https://img.shields.io/badge/AI%20Skills-64-blue)](#skill-catalog)
+[![AI Skills: 65](https://img.shields.io/badge/AI%20Skills-65-blue)](#skill-catalog)
 [![License: MIT per skill](https://img.shields.io/badge/license-MIT-green)](INSTALL.md)
 
-64 portable task procedures for AI agents, covering engineering, design,
+65 portable task procedures for AI agents, covering engineering, design,
 repository maintenance, decisions and delivery. Each skill lives directly at the
 repository root in `<name>/SKILL.md`, alongside its MIT license and any local
 references, helpers, assets or checks.
@@ -58,6 +58,7 @@ scope and completion conditions. Helpers are run only when the task calls for th
 | [ci-triage](ci-triage/SKILL.md) | Investigate failing or stuck CI with exact run evidence. |
 | [repository-maintenance](repository-maintenance/SKILL.md) | Reconcile issues, PRs and branches against current evidence. |
 | [code-quality](code-quality/SKILL.md) | Inspect and improve formatting, linting, types and maintainability. |
+| [refactoring](refactoring/SKILL.md) | Restructure code and resolve reuse decisions while preserving behavior, callers and existing work. |
 | [codebase-audit](codebase-audit/SKILL.md) | Audit broad technical quality and maintainability. |
 | [component-resolution](component-resolution/SKILL.md) | Select reusable UI components and plan safe adaptation. |
 | [api-design](api-design/SKILL.md) | Design or review API contracts. |
@@ -160,6 +161,14 @@ establish host loading or model adherence. The
 retains explicit/implicit selection, failures and context-measurement limits.
 Earlier aggregate plugin releases are
 historical; current installs use the root skill folders.
+
+For a change that claims better task outcomes, use the
+[controlled comparison method](test-engineering/references/skill-comparison.md):
+retain matched inputs, instruction identities, failed runs, independent checks and
+the limits of the execution surface. A fresh explicit-skill trial does not prove
+automatic host selection. Keep the validation proportional to the change; a
+relevant wrong variant is useful evidence that a consequential check can detect
+the defect it targets.
 
 [AI Agents](https://github.com/powerpuff-kitty/ai-agents) provides optional role profiles
 and teams. [Agentic Harness](https://github.com/powerpuff-kitty/agentic-harness) owns

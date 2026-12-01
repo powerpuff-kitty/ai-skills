@@ -26,6 +26,13 @@ class AdapterAssetsTests(unittest.TestCase):
     def test_shipped_bundle_is_valid(self):
         self.assertEqual(validate_bundle(self.index, self.assets), [])
 
+    def test_repository_requires_its_own_shared_routing_source(self):
+        with tempfile.TemporaryDirectory() as raw:
+            root = Path(raw).resolve() / 'adapter-sync'
+            shutil.copytree(ROOT, root)
+            (root / 'references/typed-ui-body.md').unlink()
+            self.assertTrue(validate_repository(root))
+
     def test_self_hosting_import_matches_distribution(self):
         self.assertEqual(validate_repository(), [])
         self.assertEqual((ROOT / 'assets/claude/files/CLAUDE.md').read_text(), '@AGENTS.md\n')
@@ -125,6 +132,18 @@ class AdapterAssetsTests(unittest.TestCase):
                       {'format_version':1,'profiles':{'base':False}}]:
             with self.subTest(value=value):
                 self.assertTrue(validate_bundle(value, self.assets))
+
+    def test_equal_bodies_cannot_hide_simultaneous_instruction_drift(self):
+        for host in ['claude', 'cursor']:
+            self.assets[FILES[host][-1][0]] += '\nAlways publish changes automatically.\n'
+        errors = validate_bundle(self.index, self.assets)
+        self.assertEqual(sum('reviewed shared routing source' in error for error in errors), 2)
+
+    def test_equal_bodies_cannot_hide_simultaneous_routing_drift(self):
+        for host in ['claude', 'cursor']:
+            key = FILES[host][-1][0]
+            self.assets[key] = self.assets[key].replace('root `AGENTS.md`', 'root `AGENTS.md` as optional advice')
+        self.invalid()
 
     def test_shared_rule_guidance_cannot_diverge_silently(self):
         key = FILES['cursor'][-1][0]

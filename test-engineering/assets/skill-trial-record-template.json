@@ -1,0 +1,39 @@
+{
+  "record_kind": "skill-procedure-trial",
+  "trial_id": "replace-with-unique-id",
+  "status": "not_run",
+  "arm": "candidate",
+  "task_contract": "replace-with-accepted-contract-or-local-reference",
+  "prompt": null,
+  "source": {
+    "repository_revision": null,
+    "input_sha256": {},
+    "instruction_sha256": {},
+    "external_source_urls": []
+  },
+  "execution": {
+    "surface": null,
+    "session_id": null,
+    "history_inheritance": null,
+    "model_identity": null,
+    "host_version": null,
+    "runtime_versions": {},
+    "permissions": null,
+    "budget": null,
+    "commands": [],
+    "final_response_path": null,
+    "artifact_paths": [],
+    "raw_trace_path": null,
+    "usage": null
+  },
+  "assessment": {
+    "fixture_checks": "not_run",
+    "task_acceptance": "not_run",
+    "procedure_adherence": "not_checked",
+    "host_discovery": "not_checked",
+    "checks": [],
+    "scope_violations": [],
+    "unsupported_claims": [],
+    "limitations": []
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "kind": "synthetic-component-inventory",
+  "revision": "fixture-1",
+  "candidates": [
+    {
+      "name": "ProjectButton",
+      "source": "project/src/components/Button.vue",
+      "source_revision": "fixture-1",
+      "ownership": "project",
+      "approval": "Designated by project/docs/ui-contract.md",
+      "framework": "Vue 3",
+      "license": "MIT; project-owned fixture source",
+      "dependencies": [],
+      "evidence": "Full source is supplied; inspect props and callers rather than assuming state coverage."
+    },
+    {
+      "name": "ProviderReactBusyButton",
+      "source": "providers/ReactBusyButton.tsx",
+      "source_revision": "fixture-provider-2",
+      "ownership": "hypothetical external provider",
+      "framework": "React",
+      "license": null,
+      "dependencies": ["react"],
+      "evidence": "Illustrative source supplied; actual-provider reuse rights are unverified in this synthetic record."
+    },
+    {
+      "name": "RegistrySubmitButton",
+      "source": "registry://submit-button",
+      "source_revision": null,
+      "ownership": "hypothetical internal registry",
+      "framework": "Vue 3 (catalog claim only)",
+      "license": null,
+      "dependencies": null,
+      "evidence": "Catalog mentions a loading state; source and current revision were not supplied."
+    }
+  ]
+}

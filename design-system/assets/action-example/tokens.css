@@ -1,0 +1,45 @@
+/* Synthetic, project-owned worked example. Values are not inferred brand rules. */
+:root {
+  --palette-white: #ffffff;
+  --palette-ink: #172033;
+  --palette-muted: #334155;
+  --palette-blue-700: #174ea6;
+  --palette-blue-800: #123d82;
+  --palette-blue-200: #a8c7fa;
+  --palette-blue-100: #d3e3fd;
+  --palette-red-700: #b42318;
+  --palette-red-200: #ffb4ab;
+  --palette-slate-200: #e2e8f0;
+  --palette-slate-800: #253247;
+  --palette-focus-light: #111827;
+  --palette-focus-dark: #facc15;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --radius-control: 0.5rem;
+  --surface-canvas: var(--palette-white);
+  --text-default: var(--palette-ink);
+  --action-primary-bg: var(--palette-blue-700);
+  --action-primary-hover-bg: var(--palette-blue-800);
+  --action-primary-text: var(--palette-white);
+  --status-info-text: var(--palette-blue-700);
+  --action-danger-bg: var(--palette-red-700);
+  --action-danger-text: var(--palette-white);
+  --action-disabled-bg: var(--palette-slate-200);
+  --action-disabled-text: var(--palette-muted);
+  --focus-ring: var(--palette-focus-light);
+}
+
+[data-theme="dark"] {
+  --surface-canvas: var(--palette-ink);
+  --text-default: var(--palette-white);
+  --action-primary-bg: var(--palette-blue-200);
+  --action-primary-hover-bg: var(--palette-blue-100);
+  --action-primary-text: var(--palette-ink);
+  --status-info-text: var(--palette-blue-100);
+  --action-danger-bg: var(--palette-red-200);
+  --action-danger-text: var(--palette-ink);
+  --action-disabled-bg: var(--palette-slate-800);
+  --action-disabled-text: var(--palette-slate-200);
+  --focus-ring: var(--palette-focus-dark);
+}

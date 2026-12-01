@@ -1,0 +1,4 @@
+interface:
+  display_name: "Refactoring"
+  short_description: "Preserve behavior while improving code structure"
+  default_prompt: "Use $refactoring to improve this code structure while preserving its callers and behavior."

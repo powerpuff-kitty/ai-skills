@@ -14,7 +14,7 @@ Required: component need and target project stack. Optional: approved Design Gen
 
 ## Context
 
-Read the target's instructions and designated design/component authority, such as accepted docs/ADRs and token/component source; use `.agentic/DESIGN.md` only where that contract exists. If authority is unclear, record the gap and keep recommendations provisional. Apply the [shared rules](references/design-intelligence.md). Use the [worked resolution](references/worked-resolution.md) for candidate discovery and adaptation, and the [resolution record](assets/resolution-record-template.md) for a reviewable decision. Project-owned approved components take precedence over external providers.
+Read the target's instructions and designated design/component authority, such as accepted docs/ADRs and token/component source; use `.agentic/DESIGN.md` only where that contract exists. If authority is unclear, record the gap and keep recommendations provisional. Apply the [shared rules](references/design-intelligence.md). Use the [worked resolution](references/worked-resolution.md) for candidate discovery and adaptation, and the [resolution record](assets/resolution-record-template.md) for a reviewable decision. For packaged renderers or generated dictionaries/assets, use [generated-resource reuse](references/generated-resources.md) to preserve source pins, build identity and actual consumer behavior. Project-owned approved components take precedence over external providers.
 
 ## Procedure
 

@@ -1,0 +1,7 @@
+scenario,source_revision,artifact_hash,platform,os_sdk,device,execution_layer,expected_behavior,status,evidence,limitations
+permission_revocation,,,,,,physical-device,,not_run,,
+sleep_resume_late_response,,,,,,physical-device,,not_run,,
+process_death_restore,,,,,,device-or-simulator,,not_run,,
+native_accessibility,,,,,,assistive-technology,,not_run,,
+native_library_loading,,,,,,packaged-build,,not_run,,
+signed_distribution,,,,,,distribution,,not_run,,

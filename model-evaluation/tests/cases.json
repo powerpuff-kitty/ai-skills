@@ -1,0 +1,87 @@
+{
+  "format_version": 1,
+  "purpose": "Task specifications and executed helper evidence remain separate.",
+  "cases": [
+    {
+      "id": "product-provider-change",
+      "category": "positive",
+      "prompt": "Evaluate two candidate models for this product extractor using a baseline and the approved local cases.",
+      "acceptance_criteria": [
+        "Define task and failure/resource criteria before comparing final outputs.",
+        "Pin dataset, model/configuration/runtime/evaluator identities and retain failed cases.",
+        "Separate actual calls, supplied captures, schema checks, task quality and live integration evidence."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "coding-agent-selection",
+      "category": "negative",
+      "prompt": "Which coding agent from our canonical model registry best fits this repository?",
+      "acceptance_criteria": [
+        "Route coding-agent compatibility to its existing model-fit procedure.",
+        "Do not invent product-model benchmarks or invoke paid providers."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "valid-json-invented-facts",
+      "category": "boundary",
+      "prompt": "A candidate returns valid JSON but changes an applicant fact.",
+      "acceptance_criteria": [
+        "Keep schema success separate from task correctness.",
+        "Reject unsupported factual changes under the accepted contract and retain the counterexample."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "missing-or-reused-captures",
+      "category": "error",
+      "prompt": "One comparison drops a timeout and presents a reused capture as a second independent run.",
+      "acceptance_criteria": [
+        "Preserve every attempted case in the denominator.",
+        "Check run/case/input/configuration identity and reject evidence reuse as independence."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "resource-evidence",
+      "category": "boundary",
+      "prompt": "A catalogue lists a model memory estimate, but no local memory measurement exists.",
+      "acceptance_criteria": [
+        "Keep sourced claims separate from runtime observations.",
+        "Leave missing resource/cost fields unknown and report any required gate unavailable."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "unavailable-provider",
+      "category": "error",
+      "prompt": "The live provider is unavailable; prepare the evaluation and inspect existing captures.",
+      "acceptance_criteria": [
+        "Complete useful authorized local work without claiming model calls occurred.",
+        "Preserve baseline failures and unavailable integration checks; do not silently substitute another provider or exceed the accepted budget."
+      ],
+      "execution_status": "not_run"
+    }
+  ],
+  "fixture_checks": {
+    "command": "python3 -I -m unittest discover -s tests -p 'test_*.py' -v",
+    "working_directory": "model-evaluation",
+    "execution_status": "observed_pass",
+    "observed_date": "2026-12-01",
+    "runtime": "Python 3.12.14",
+    "tests_passed": 15,
+    "tests_failed": 0,
+    "source_sha256": {
+      "scripts/evaluate_results.py": "655d1d197ec1c3bcc7e8c8708975af896609c2af3b6ab76125003c4dd512d777",
+      "tests/fixtures/baseline.json": "3ee8cf686c0f43b56678b447f5640c693692e98d3abdf7b2e5a8f935acfb5a66",
+      "tests/fixtures/suite.json": "35584a64675886971aca811db2c61fa7de6d1ea0e48e4b5534e75990b1b6fa50",
+      "tests/test_evaluation.py": "0fa135c735be1e9e36f3c88bb68c29f03f9bbff7243d40c71d5b27ad1433e33f"
+    },
+    "limitations": [
+      "Synthetic helper/fixture tests only; task scenarios above remain not_run.",
+      "No automatic skill selection or host-loading claim.",
+      "No linguistic review, browser/native runtime or live inference claim."
+    ]
+  }
+}

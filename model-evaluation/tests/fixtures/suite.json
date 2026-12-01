@@ -1,0 +1,54 @@
+{
+  "format_version": 1,
+  "dataset_id": "synthetic-product-evaluation-v1",
+  "evaluator_id": "exact-facts-and-label-v1",
+  "declared_split": "authored-fixture-not-a-real-held-out-dataset",
+  "fixture_notice": "Synthetic inputs and captures; no provider call or model accuracy claim.",
+  "acceptance": {
+    "minimum_case_pass_rate": 1.0
+  },
+  "cases": [
+    {
+      "id": "facts-known",
+      "kind": "facts",
+      "input": "Ari Vale has five years of experience and uses Vue and SQL.",
+      "expected_status": "success",
+      "expected_output": {
+        "name": "Ari Vale",
+        "years": 5,
+        "skills": [
+          "Vue",
+          "SQL"
+        ]
+      }
+    },
+    {
+      "id": "facts-unknown",
+      "kind": "facts",
+      "input": "Nora Reed provided no experience duration or skill list.",
+      "expected_status": "success",
+      "expected_output": {
+        "name": "Nora Reed",
+        "years": null,
+        "skills": []
+      }
+    },
+    {
+      "id": "label",
+      "kind": "classification",
+      "input": {
+        "synthetic_event": "doorbell"
+      },
+      "expected_status": "success",
+      "expected_output": "alert"
+    },
+    {
+      "id": "unsupported-input",
+      "kind": "facts",
+      "input": {
+        "format": "unsupported-archive"
+      },
+      "expected_status": "refusal"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 ---
 name: native-app-delivery
-description: "Implement and verify scoped iOS/Android app changes across lifecycle, durable state, offline behavior, permissions, deep links, adaptive UI and release preparation. Use for native/mobile delivery including cross-platform shells; do not treat responsive web or a simulator-only pass as real-device/store verification."
+description: "Implement and verify scoped iOS/Android/macOS app changes across lifecycle, durable state, offline behavior, permissions, deep links, adaptive UI and release preparation. Use for native mobile/desktop delivery including cross-platform shells; do not treat responsive web or a simulator-only pass as real-device/store verification."
 ---
 # Native App Delivery
 
@@ -15,8 +15,10 @@ working directory or a public marketing site is the target app.
 
 1. Inspect project/build files and available tool versions; identify native modules,
    storage/network boundaries, app lifecycle and target devices. Use the [method](references/method.md)
-   plus only the relevant [iOS](references/ios.md) or [Android](references/android.md)
-   guide. React Native/Flutter or other shells still need platform-specific checks.
+   plus only the relevant [iOS](references/ios.md), [Android](references/android.md)
+   or [macOS](references/macos.md) guide. Use the [location/feed example](references/location-feed-example.md)
+   for source freshness and map lifecycle, and the [device matrix](assets/device-matrix.csv)
+   to distinguish tested execution layers. React Native/Flutter or other shells still need platform-specific checks.
 2. Map startup/resume, process/activity recreation, background work, deep links,
    navigation/back behavior, permissions and offline/pending/error states to accepted
    behavior. Define durable versus transient state and pending-operation ownership.

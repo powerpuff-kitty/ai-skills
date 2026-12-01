@@ -109,6 +109,17 @@
         "Keep a wrong variant isolated and report the assertion it fails."
       ],
       "execution_status": "not_run"
+    },
+    {
+      "id": "browser-draft-language-recovery",
+      "prompt": "Exercise the portable draft editor through delayed restore, out-of-order language responses, stale revision, failed request, retry and reload.",
+      "acceptance_criteria": [
+        "User edits survive late restoration and language changes.",
+        "Only the current valid dictionary becomes committed; retry recovers without discarding the draft.",
+        "Report actual browser runtime availability and distinguish same-context storage from server durability."
+      ],
+      "execution_status": "observed_unavailable",
+      "evidence": "observations-browser-state-2026-12-01.md"
     }
   ]
 }

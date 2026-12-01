@@ -1,0 +1,71 @@
+{
+  "format_version": 1,
+  "source_locale": "en",
+  "target_locales": [
+    "fr",
+    "ar"
+  ],
+  "messages": [
+    {
+      "id": "routes.other",
+      "context": "Transit results summary",
+      "source": "{{count}} routes for R-17",
+      "source_sha256": "7cbe918f1b7d6e4c212d53d75c70d9df3f0c2c5341966a288acd8a7b7ae11650",
+      "protected_tokens": [
+        "R-17"
+      ],
+      "targets": [
+        {
+          "locale": "fr",
+          "text": "{{count}} trajets pour R-17",
+          "source_sha256": "7cbe918f1b7d6e4c212d53d75c70d9df3f0c2c5341966a288acd8a7b7ae11650",
+          "method": "authored",
+          "review": {
+            "status": "reviewed",
+            "reviewer": "synthetic-review-record",
+            "reviewed_at": "2026-12-01T10:00:00Z",
+            "source_sha256": "7cbe918f1b7d6e4c212d53d75c70d9df3f0c2c5341966a288acd8a7b7ae11650",
+            "target_sha256": "5b1df5a1704056f065d0aedebd02202227cf29538b7f4eaeb4ac1b9cd5b20917"
+          }
+        },
+        {
+          "locale": "ar",
+          "text": "{{count}} مسارات للخط R-17",
+          "source_sha256": "7cbe918f1b7d6e4c212d53d75c70d9df3f0c2c5341966a288acd8a7b7ae11650",
+          "method": "authored",
+          "review": {
+            "status": "draft"
+          }
+        }
+      ]
+    },
+    {
+      "id": "collection.save",
+      "context": "Save a named collection, not a financial saving",
+      "source": "Save collection",
+      "source_sha256": "c4e4e0a4d408473afdca9a659274ef0d890c2d27dfa7e8bd9345d4c588e74a7e",
+      "protected_tokens": [],
+      "targets": [
+        {
+          "locale": "fr",
+          "text": "Enregistrer la collection",
+          "source_sha256": "c4e4e0a4d408473afdca9a659274ef0d890c2d27dfa7e8bd9345d4c588e74a7e",
+          "method": "authored",
+          "review": {
+            "status": "draft"
+          }
+        },
+        {
+          "locale": "ar",
+          "text": "حفظ المجموعة",
+          "source_sha256": "c4e4e0a4d408473afdca9a659274ef0d890c2d27dfa7e8bd9345d4c588e74a7e",
+          "method": "authored",
+          "review": {
+            "status": "draft"
+          }
+        }
+      ]
+    }
+  ],
+  "fixture_notice": "Synthetic records; reviewer and translations are not evidence of human linguistic review."
+}

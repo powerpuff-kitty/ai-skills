@@ -14,7 +14,7 @@ Repository/scope; optional accepted ADR, diff, audience and format.
 
 ## Context
 
-Follow target custom routes. Read the changed document and only its supporting ADR/code/evidence. Refresh reused evidence after source or scope changes.
+Follow target custom routes. Read the changed document and only its supporting ADR/code/evidence. Refresh reused evidence after source or scope changes. Use [delivery evidence](references/delivery-evidence.md) when reconciling claimed completion, branches, generated artifacts, deployments or review status.
 
 ## Procedure
 

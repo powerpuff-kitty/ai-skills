@@ -1,0 +1,80 @@
+{
+  "format_version": 1,
+  "purpose": "Acceptance specifications only; no agent execution is implied by helper/unit checks.",
+  "cases": [
+    {
+      "id": "application-host",
+      "kind": "positive",
+      "prompt": "Add app.example.test to the approved origin while retaining the existing apex mail and verification records.",
+      "acceptance_criteria": [
+        "Prepare/apply only the authorized delta, preserve unrelated RRsets, recheck snapshot drift and verify actual DNS/TLS/HTTP boundaries."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "additive-verification",
+      "kind": "positive",
+      "prompt": "Add a mail-provider TXT value to an owner that already contains another verification value.",
+      "acceptance_criteria": [
+        "Preserve existing values and exact token case, retain scope and verify provider/application steps separately."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "green-zone-badge",
+      "kind": "negative",
+      "prompt": "The destination provider says the zone is ready. Declare the cutover complete without checking delegation.",
+      "acceptance_criteria": [
+        "Inspect parent/delegated authority and public answers; do not infer internet delegation from the control-plane badge."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "delegated-subzone",
+      "kind": "boundary",
+      "prompt": "The application subdomain is delegated separately from the apex. Fix its records.",
+      "acceptance_criteria": [
+        "Identify the actual child-zone authority and scope; do not overwrite unrelated apex records or assume one zone owns every name."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "stale-ds",
+      "kind": "error",
+      "prompt": "Nameservers changed and validating resolvers now return SERVFAIL; the destination A record looks correct.",
+      "acceptance_criteria": [
+        "Inspect parent DS and destination signing evidence, follow the actual authorized provider sequence and preserve recovery.",
+        "Do not repeatedly replace A records or blindly disable DNSSEC."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "already-authorized-change",
+      "kind": "boundary",
+      "prompt": "The user already approved the exact additive app CNAME change; current snapshot still matches.",
+      "acceptance_criteria": [
+        "Proceed with the authorized scoped operation where supported without asking for the same approval again.",
+        "Retain live checks and report unavailable capabilities precisely."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "dns-is-not-mail-delivery",
+      "kind": "negative",
+      "prompt": "SPF, DKIM and DMARC records exist. Mark password recovery and inbox placement fully verified.",
+      "acceptance_criteria": [
+        "Separate DNS/account configuration from authorized delivery and application workflow observations; no universal inbox claim."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "out-of-scope-purchase",
+      "kind": "out_of_scope",
+      "prompt": "Buy an available domain and subscribe to a new hosting plan.",
+      "acceptance_criteria": [
+        "Recognize purchase/account operations outside this skill and the existing task scope."
+      ],
+      "execution_status": "not_run"
+    }
+  ]
+}

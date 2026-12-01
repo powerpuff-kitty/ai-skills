@@ -25,7 +25,8 @@ or an action outside existing authority. Preserve user-owned work.
 Read the [method and reuse examples](references/method-and-reuse.md) when contracts,
 abstraction choice or caller migration need explanation. Use the
 [record template](assets/refactoring-record.md) for consequential changes; keep
-small changes proportionate.
+small changes proportionate. For shared packages, renderer bundles or generated
+consumers, use [cross-repository contracts](references/cross-repository-contracts.md).
 
 ## Procedure
 

@@ -39,6 +39,8 @@ Load the relevant local references:
   dependency checks; adapt paths and versions to the actual environment.
 - [Verification](references/verification.md): integrity, content, visual and
   conditional standards checks, including chart snapshots.
+- [Multilingual and long documents](references/multilingual-and-long-documents.md):
+  script shaping, repeated headers, pagination and an editable 70-row fixture.
 - [Sources](references/sources.md): primary engine documentation and boundaries.
 
 Use available document, spreadsheet or presentation skills for substantial edits

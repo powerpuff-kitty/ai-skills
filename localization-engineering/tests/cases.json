@@ -1,0 +1,88 @@
+{
+  "format_version": 1,
+  "purpose": "Task specifications and executed helper evidence remain separate.",
+  "cases": [
+    {
+      "id": "web-locale-state",
+      "category": "positive",
+      "prompt": "Localize this catalogue into French and Arabic while preserving form drafts, selected items and URL state.",
+      "acceptance_criteria": [
+        "Inspect accepted route/runtime policy and existing message authority.",
+        "Preserve protected source values and contextual message identity.",
+        "Verify the actual compiler, simultaneous SSR locales, loading failures and retained state; separate structural and linguistic review."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "document-task-boundary",
+      "category": "negative",
+      "prompt": "Translate this long research PDF into French; no application interface changes are requested.",
+      "acceptance_criteria": [
+        "Route to source-aligned document translation rather than converting the task into app message localization.",
+        "Preserve original document and avoid creating unrelated locale routing."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "context-change",
+      "category": "boundary",
+      "prompt": "A reviewed label is reused for a destructive action with the same English words.",
+      "acceptance_criteria": [
+        "Inspect new usage context rather than copying the old approval.",
+        "Preserve historical translation/review and invalidate current applicability when context differs."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "dictionary-failure",
+      "category": "error",
+      "prompt": "The selected locale dictionary fails to load, and an older locale request finishes later.",
+      "acceptance_criteria": [
+        "Retain the last usable interface and user edits.",
+        "Prevent stale asynchronous results from replacing the latest accepted language state.",
+        "Verify through the actual runtime or report it unavailable."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "plural-and-rtl",
+      "category": "boundary",
+      "prompt": "Support plural counts and mixed Arabic/technical identifiers across web and native views.",
+      "acceptance_criteria": [
+        "Use native locale data/compiler, required categories and explicit accepted omissions.",
+        "Keep identifiers protected and direction/formatting separate from stored values.",
+        "Inspect actual rendered/accessibility behavior without claiming it from source checks."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "unavailable-runtime",
+      "category": "error",
+      "prompt": "Update these locale resources; the browser/native toolchain is unavailable.",
+      "acceptance_criteria": [
+        "Complete authorized source/resource work and relevant local checks.",
+        "Report runtime and linguistic review gaps without fabricating a pass or repeating existing approval."
+      ],
+      "execution_status": "not_run"
+    }
+  ],
+  "fixture_checks": {
+    "command": "python3 -I -m unittest discover -s tests -p 'test_*.py' -v",
+    "working_directory": "localization-engineering",
+    "execution_status": "observed_pass",
+    "observed_date": "2026-12-01",
+    "runtime": "Python 3.12.14",
+    "tests_passed": 12,
+    "tests_failed": 0,
+    "source_sha256": {
+      "scripts/check_catalogue.py": "d96d674f91917e45802c5d59bf395408b9c47e90219845a79a9a6c09d3c69e03",
+      "tests/fixtures/catalogue.json": "23fb9ee49e99f07749d72e97a9b049398a03047378600954047ede92808c678c",
+      "tests/test_catalogue.py": "39d71932e9c818d27bac8896a87b46bcdbdffee5efc402d0e4b1fd1bc23829a2"
+    },
+    "limitations": [
+      "Synthetic helper/fixture tests only; task scenarios above remain not_run.",
+      "No automatic skill selection or host-loading claim.",
+      "No linguistic review, browser/native runtime or live inference claim."
+    ]
+  }
+}

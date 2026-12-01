@@ -1,0 +1,4 @@
+interface:
+  display_name: "Localization Engineering"
+  short_description: "Build and verify multilingual application behavior"
+  default_prompt: "Use $localization-engineering to implement reliable application localization."

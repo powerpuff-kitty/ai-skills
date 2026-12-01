@@ -1,0 +1,26 @@
+{
+  "format_version": 1,
+  "provider_id": "research-bulletin",
+  "captured_at": "2026-12-01T09:02:00Z",
+  "state": "complete",
+  "observations": [
+    {
+      "id": "a-1",
+      "revision": "1",
+      "event_time": "2026-01-01T10:00:00Z",
+      "title": "Example bulletin"
+    },
+    {
+      "id": "a-1",
+      "revision": "2",
+      "event_time": "2026-01-02T10:00:00Z",
+      "title": "Corrected example bulletin"
+    },
+    {
+      "id": "a-2",
+      "revision": "1",
+      "event_time": null,
+      "title": "Undated example bulletin"
+    }
+  ]
+}

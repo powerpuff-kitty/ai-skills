@@ -1,0 +1,4 @@
+interface:
+  display_name: "Model Evaluation"
+  short_description: "Qualify product models with reproducible task evidence"
+  default_prompt: "Use $model-evaluation to compare models for this product feature and its constraints."

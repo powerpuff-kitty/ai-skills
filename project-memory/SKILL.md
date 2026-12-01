@@ -7,7 +7,9 @@ description: "Retrieve, verify and curate task-relevant project memory with scop
 Use retained project knowledge without allowing stale or untrusted material to
 replace accepted project truth. Establish the task, mandatory instructions/current
 source, memory provider/artifacts, query scope, permitted local/remote processing
-and requested retrieval or curation action. No memory backend is required.
+and requested retrieval or curation action. No memory backend is required. Use [source reconciliation](references/source-reconciliation.md)
+when a prior completion report conflicts with current source, branches or artifacts;
+keep accepted user requirements separate from unverified implementation claims.
 
 1. Read required project truth first. Retrieve only for unresolved task questions;
    use explicit project/repository/path/time scope and relevance. Do not load an

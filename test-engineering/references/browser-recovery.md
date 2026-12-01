@@ -44,3 +44,30 @@ Primary browser reference: [Playwright visual comparisons](https://playwright.de
 these instructions do not install a runner or prescribe one for every project.
 The [synthetic evidence fixture](../tests/fixtures/browser-recovery.json) is a review
 exercise, not a browser trace, approved baseline or actual recovery measurement.
+
+## Runnable state and recovery example
+
+The [local example](../assets/browser-state-example/index.html) and
+[browser runner](../tests/test_browser_state.py) exercise a draft editor with late
+restoration, concurrent language requests, stale dictionary revisions, network
+failure, retry, keyboard save, reload and a narrow layout. Run from the installed
+skill folder with an available Python Playwright/Chromium runtime:
+
+```bash
+python3 tests/test_browser_state.py --artifacts /absolute/review/browser-state
+```
+
+The runner starts an isolated loopback server and intercepts only its synthetic
+draft/dictionary requests. It holds responses at named boundaries, completes them
+out of order and aborts a request. No production service or existing browser
+profile is used. It returns 0 for executed assertions passing, 1 for a failure,
+and 2 for unavailable tooling; it does not install a runtime. Keep exit 2 visible
+in CI and report it separately from passed checks.
+
+The page's initial HTML and delayed restoration approximate one state-merge risk;
+they do not exercise React/Vue/Svelte SSR hydration. The reload check establishes
+same-context browser storage, not a server transaction or survival after disk
+failure. The Arabic sample tests direction/state only, not linguistic quality.
+Adapt the fault boundary to the actual product, add its framework/runtime checks,
+and preserve acknowledged work before claiming that recovery is covered. See the
+[execution record](../tests/observations-browser-state-2026-12-01.md) for what ran.

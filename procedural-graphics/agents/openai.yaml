@@ -1,0 +1,4 @@
+interface:
+  display_name: "Procedural Graphics"
+  short_description: "Build reproducible renderers and faithful image exports"
+  default_prompt: "Use $procedural-graphics to implement a deterministic rendering and export workflow."

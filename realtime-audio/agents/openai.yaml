@@ -1,0 +1,4 @@
+interface:
+  display_name: "Realtime Audio"
+  short_description: "Verify audio timing, buffering and capture/playback behavior"
+  default_prompt: "Use $realtime-audio to implement and verify this bounded audio workflow."

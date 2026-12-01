@@ -1,0 +1,4 @@
+interface:
+  display_name: "3D Asset Pipeline"
+  short_description: "Prepare and verify geometry, materials and asset exchange"
+  default_prompt: "Use $3d-asset-pipeline to prepare and validate these 3D assets for their target renderer."

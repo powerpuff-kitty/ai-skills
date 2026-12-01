@@ -1,0 +1,4 @@
+interface:
+  display_name: "Source Ingestion"
+  short_description: "Acquire, normalize and replay attributable source data"
+  default_prompt: "Use $source-ingestion to implement a reproducible source-to-dataset pipeline."

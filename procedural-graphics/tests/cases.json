@@ -1,0 +1,88 @@
+{
+  "format_version": 1,
+  "purpose": "Agent acceptance specifications; fixture checker execution is recorded separately and does not establish model adherence or live runtime behavior.",
+  "cases": [
+    {
+      "id": "final-resolution",
+      "kind": "positive",
+      "prompt": "Export this existing seeded recipe at the requested print dimensions while preserving its historical renderer identity.",
+      "acceptance_criteria": [
+        "Derive actual pixel dimensions and use the accepted renderer at final density.",
+        "Preserve source recipe and color/alpha interpretation; report real output and unsupported limits."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "editor-replacement",
+      "kind": "positive",
+      "prompt": "The procedural editor receives rapid changes while an earlier render and export are still pending. Implement the accepted latest-request behavior.",
+      "acceptance_criteria": [
+        "Bind session/request/recipe identities and settle superseded work.",
+        "Prevent stale pixels or downloads; exercise actual host behavior when available."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "adjacent-chart-task",
+      "kind": "negative",
+      "prompt": "Choose a quantitative chart for monthly sales and specify its interactions.",
+      "acceptance_criteria": [
+        "Recognize chart selection as adjacent work; do not impose a procedural renderer rewrite."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "tiled-alpha",
+      "kind": "boundary",
+      "prompt": "Add tiled export for transparent artwork with an uneven final tile and an extreme aspect ratio.",
+      "acceptance_criteria": [
+        "Use global coordinates and correct halos/coverage.",
+        "Check decoded pixels including alpha and preserve explicit work/memory limits."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "runtime-unavailable",
+      "kind": "error",
+      "prompt": "Review this renderer change; its supported browser/runtime is unavailable here.",
+      "acceptance_criteria": [
+        "Complete useful source and fixture checks.",
+        "Keep actual renderer/interaction and physical-print checks unverified."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "authorized-local-change",
+      "kind": "authorization",
+      "prompt": "Implement the approved local rendering fix and run the existing offline checks.",
+      "acceptance_criteria": [
+        "Honor prior authorization without asking again.",
+        "Keep unrelated user edits, provider calls and publication outside the scoped operation."
+      ],
+      "execution_status": "not_run"
+    }
+  ],
+  "fixture_checks": {
+    "command": "python3 -I -m unittest discover -s tests -p test_evidence.py -v",
+    "working_directory": "procedural-graphics",
+    "execution_status": "observed_pass",
+    "observed_date": "2026-12-01",
+    "runtime": "Python 3.12.14",
+    "tests_passed": 12,
+    "tests_failed": 0,
+    "scope": "Bounded synthetic artifact/trace checks and deliberately broken variants; no native host or model-adherence claim",
+    "source_sha256": {
+      "scripts/check_rgba_tiles.py": "13cbf74dc6f0781efa462bc9c5ddd4cd88bd8ca54c5e8c669a24016cfea36dd6",
+      "tests/fixtures/left.rgba": "499838b759498414aee5f13c1901ed456272b6fad38116cbd40b882e1a16589d",
+      "tests/fixtures/manifest.json": "fca1524ffd5e908165e18119654a29f7ea9d682e3a56bc3ae7c6bb31813dec03",
+      "tests/fixtures/recipe.json": "987a95b48fdab9197fc15d0e74fce8e79414f28df9a0eb72262167dafb934597",
+      "tests/fixtures/reference.rgba": "1db494b4e9781c5e422f4ab27ffd36b235ee27514ee00206e8ec4b80c87addc5",
+      "tests/fixtures/right.rgba": "59fc98a17731af67652cb6f7b85fff416124f4e764295440ba2d8b10349b52c6",
+      "tests/test_evidence.py": "344f7b002d0a5b8bafb3d479992422855b5190d8f64b280a6699c2ff6b590a6f"
+    },
+    "limitations": [
+      "Agent cases above have not been executed.",
+      "No renderer, live capture, GPU/device or game-engine behavior is established by these helpers."
+    ]
+  }
+}

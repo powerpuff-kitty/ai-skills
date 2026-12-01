@@ -1,0 +1,87 @@
+{
+  "format_version": 1,
+  "purpose": "Agent acceptance specifications; fixture checker execution is recorded separately and does not establish model adherence or live runtime behavior.",
+  "cases": [
+    {
+      "id": "action-catchup",
+      "kind": "positive",
+      "prompt": "Fix repeated jump actions when a render stall causes several simulation catch-up steps.",
+      "acceptance_criteria": [
+        "Preserve edge-versus-held input semantics and bounded catch-up.",
+        "Exercise the engine/trace boundary and an independent expected gameplay outcome."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "strategy-checkpoint",
+      "kind": "positive",
+      "prompt": "Restore a strategy-game checkpoint while preserving deterministic turns and one durable unlock per account.",
+      "acceptance_criteria": [
+        "Separate restored simulation, RNG and transient presentation from durable effects.",
+        "Test actual persistence/idempotency boundaries when in scope."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "adjacent-asset-task",
+      "kind": "negative",
+      "prompt": "Convert a texture and mesh for an existing game without changing gameplay.",
+      "acceptance_criteria": [
+        "Use asset preparation scope; do not replace the game loop or rewrite simulation."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "matching-wrong-replays",
+      "kind": "boundary",
+      "prompt": "Two recordings have identical final state, but both violate the accepted ammo rule. Review the evidence.",
+      "acceptance_criteria": [
+        "Use independent accepted expectations as well as pairwise comparison.",
+        "Do not treat matching traces as complete gameplay correctness."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "pause-controller-loss",
+      "kind": "error",
+      "prompt": "A controller disconnect pauses a mission while fire is held and an edge action is buffered.",
+      "acceptance_criteria": [
+        "Implement accepted neutral-state/resume semantics and input ownership.",
+        "Retain the distinction between headless checks and physical controller testing."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "cross-platform-limit",
+      "kind": "boundary",
+      "prompt": "Headless traces match on one build; decide what can be claimed about all target devices.",
+      "acceptance_criteria": [
+        "Keep build/math/seed/input identities explicit.",
+        "Do not infer cross-platform determinism, touch comfort or sustained frame performance."
+      ],
+      "execution_status": "not_run"
+    }
+  ],
+  "fixture_checks": {
+    "command": "python3 -I -m unittest discover -s tests -p test_evidence.py -v",
+    "working_directory": "game-simulation",
+    "execution_status": "observed_pass",
+    "observed_date": "2026-12-01",
+    "runtime": "Python 3.12.14",
+    "tests_passed": 13,
+    "tests_failed": 0,
+    "scope": "Bounded synthetic artifact/trace checks and deliberately broken variants; no native host or model-adherence claim",
+    "source_sha256": {
+      "scripts/check_replay_traces.py": "257ba4533fffd4efd5d563fcd25433dc9affd4bd2623e4f58d995b493b81dfcf",
+      "tests/fixtures/input.json": "f8838c63300566650929d82bdfbdf26a66b1b1a53ffafa261f2d346c344aee8c",
+      "tests/fixtures/jitter.json": "dec6fcd05a6951d9c35b6ec422d94cf05567cec73c05f03b3a04e83e6a1957cc",
+      "tests/fixtures/manifest.json": "c480667693ee1df47b96c773c2447b570dac4b0190a2ab13d74fd962bc9a19bd",
+      "tests/fixtures/steady.json": "60376b564ac3a906c569339e7eca31e17b9296fe310190f9fa1a8720c88285a1",
+      "tests/test_evidence.py": "e56baca004b5fcfd387301ecbeef8f92ed78d69ef22989d6f10d4056eaf38407"
+    },
+    "limitations": [
+      "Agent cases above have not been executed.",
+      "No renderer, live capture, GPU/device or game-engine behavior is established by these helpers."
+    ]
+  }
+}

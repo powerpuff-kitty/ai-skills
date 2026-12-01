@@ -1,0 +1,92 @@
+{
+  "format_version": 1,
+  "purpose": "Task specifications and executed helper evidence remain separate.",
+  "cases": [
+    {
+      "id": "english-french-derivatives",
+      "category": "positive",
+      "prompt": "Translate the acquired source note into the already selected English and French targets and retain source evidence.",
+      "acceptance_criteria": [
+        "Preserve originals, actual selected languages, stable document/segment IDs and page anchors.",
+        "Produce separate target derivatives with method and exact source/extraction/glossary/review bindings.",
+        "Distinguish drafts and structural checks from linguistic review and saved export inspection."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "conversion-only",
+      "category": "negative",
+      "prompt": "Convert this approved English document to PDF without translating it.",
+      "acceptance_criteria": [
+        "Preserve the accepted language and content.",
+        "Use the source-appropriate PDF workflow rather than creating translations."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "source-insertion",
+      "category": "boundary",
+      "prompt": "A new source revision inserts one paragraph between two already translated paragraphs.",
+      "acceptance_criteria": [
+        "Preserve prior segment identity/content mapping and historical reviewed versions.",
+        "Identify the new segment and stale reviews; never align translations by array index alone."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "uncertain-extraction",
+      "category": "error",
+      "prompt": "OCR cannot distinguish a digit in a technical measurement.",
+      "acceptance_criteria": [
+        "Retain source/page evidence and uncertain text.",
+        "Complete unaffected work while flagging the unresolved number; fluent target prose does not resolve source uncertainty."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "stale-review",
+      "category": "boundary",
+      "prompt": "Target wording and a glossary term changed after review.",
+      "acceptance_criteria": [
+        "Bind reviews to exact source/extraction/target/glossary versions.",
+        "Retain the old reviewed derivative and require current evidence for changed material."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "historical-claim",
+      "category": "error",
+      "prompt": "Earlier notes say translations are complete but the current repository contains only scaffolding.",
+      "acceptance_criteria": [
+        "Reconcile actual source files, commits and artifacts before reporting completion.",
+        "Preserve user-selected targets; report unsubstantiated outputs as missing rather than treating an old empty config as a new decision."
+      ],
+      "execution_status": "not_run"
+    }
+  ],
+  "fixture_checks": {
+    "command": "python3 -I -m unittest discover -s tests -p 'test_*.py' -v",
+    "working_directory": "document-translation",
+    "execution_status": "observed_pass",
+    "observed_date": "2026-12-01",
+    "runtime": "Python 3.12.14",
+    "tests_passed": 12,
+    "tests_failed": 0,
+    "source_sha256": {
+      "scripts/check_alignment.py": "905cbd251d1dfc588b09cd0daff7e88b9905d368ded79cc58613434f74d2b54e",
+      "tests/fixtures/station-note/en.json": "9e8081777ced3b311ee1bbcb50b1b073b4b6c3256e46a1785d30b681fb71bcef",
+      "tests/fixtures/station-note/extraction.json": "0f8b8474b75802d6af89cb882d4d0e6d6cdb02e06ff5718bf65ae3fc27d6f6c5",
+      "tests/fixtures/station-note/fr.json": "7e1ae41b37bf5b8a322d82dee15a5f70cf5f8c9a8b7bf9ab2ca267bf70fa7fe1",
+      "tests/fixtures/station-note/glossary.json": "d15285c7f4e9399018530b3a8db8418acb810df8152bf1d2f066ebf8e6db03ed",
+      "tests/fixtures/station-note/manifest-en.json": "84c485f328d8de9b2de92b9b7a8c24a86be435702b789badaed5a14557fab066",
+      "tests/fixtures/station-note/manifest.json": "e611cda6244b0a17d6fa9c09cb9a0ec57adccaa97179ce50d23a31fda2286276",
+      "tests/fixtures/station-note/source.txt": "6b20906f50535c041f5c07680aa47bb1037fcfeb12fa47dbef674dccb5a27c63",
+      "tests/test_alignment.py": "bf6d81f7ef3b639f8c483800070f31d7cfb8855bfd6953f295e7790a4e3b7a66"
+    },
+    "limitations": [
+      "Synthetic helper/fixture tests only; task scenarios above remain not_run.",
+      "No automatic skill selection or host-loading claim.",
+      "No linguistic review, browser/native runtime or live inference claim."
+    ]
+  }
+}

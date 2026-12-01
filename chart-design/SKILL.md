@@ -41,6 +41,8 @@ Load only the references needed for the task:
   keyboard/touch equivalents, recovery and synchronized data views.
 - [Rendering and accessibility](references/rendering-and-accessibility.md): choose
   an available renderer, implement equivalent access and inspect actual output.
+- [Runtime matrix](references/runtime-matrix.md): concrete keyboard, pointer,
+  filter, export, empty/reset, resize and touch checks with an executable example.
 - [Sources](references/sources.md): provenance and primary documentation to consult
   when a method or version-specific behavior needs verification.
 

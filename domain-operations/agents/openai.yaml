@@ -1,0 +1,4 @@
+interface:
+  display_name: "Domain Operations"
+  short_description: "Diagnose and verify DNS, TLS and mail-domain changes"
+  default_prompt: "Use $domain-operations to inspect this domain setup and carry out the authorized changes."

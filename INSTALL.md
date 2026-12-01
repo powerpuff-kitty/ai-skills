@@ -13,7 +13,7 @@ Give this prompt to an agent with local filesystem and Git access:
 
 ```text
 Install all AI Skills from https://github.com/powerpuff-kitty/ai-skills at source revision
-e857e78ca02800852894762c439d4b345c2a9fde for OpenCode on this machine,
+9800e44bd3b7cb7b9c9fab06ed79e69462f53165 for OpenCode on this machine,
 using the effective global OpenCode skills directory.
 
 Inspect a temporary checkout and record its exact revision before installing.
@@ -95,14 +95,15 @@ current root-folder installs do not use those plugin manifests.
 ### Copyable update prompt
 
 Run this on each machine that owns an installation, using an agent with local
-filesystem and Git access. The pin contains the reviewed 64-skill source, including
-`chart-design` and `pdf-generation`. It does not publish a new release or update a
+filesystem and Git access. The pin contains the reviewed 65-skill source, including
+`refactoring`, `chart-design` and `pdf-generation`, plus the design/reuse and
+adapter verification improvements. It does not publish a new release or update a
 CLI's embedded snapshot. Replace the full SHA deliberately for a later update.
 
 ```text
 Update the AI Skills already imported on this machine from
 https://github.com/powerpuff-kitty/ai-skills to source revision
-e857e78ca02800852894762c439d4b345c2a9fde, and add chart-design and pdf-generation
+9800e44bd3b7cb7b9c9fab06ed79e69462f53165, and add refactoring, chart-design and pdf-generation
 in the same intended host/scope.
 
 Inspect the existing installation locations, host, ownership/manager and recorded
@@ -130,7 +131,7 @@ ah skills update does not fetch GitHub. Missing new skills need an explicit
 selection in a capable installer. Report an unavailable snapshot as a blocker
 for that installation while completing independent safe updates elsewhere.
 
-Verify installed file identities and the host's actual discovery of both new
+Verify installed file identities and the host's actual discovery of the selected new
 skills, using its supported reload/inventory mechanism where available. Record
 the exact source revision for each updated skill and report updated, added,
 unchanged and conflicted skills, locations, backups and checks. This request

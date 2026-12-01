@@ -22,7 +22,7 @@ eight deterministic catalog-fixture tests.
 
 The full matched comparison, original prompts, reports, source hashes and output
 artifacts are retained in the collection's
-[comparison evidence](https://github.com/powerpuff-kitty/ai-skills/tree/main/test-engineering/tests/skill-comparison).
+[comparison evidence](https://github.com/powerpuff-kitty/ai-skills/tree/9800e44bd3b7cb7b9c9fab06ed79e69462f53165/test-engineering/tests/skill-comparison).
 That comparison also ran the baseline, existing code-quality procedure and the
 community Karpathy guidance twice each. All eight task outputs passed; it did
 not establish a task-success advantage for any arm. This link is an optional

@@ -1,0 +1,113 @@
+{
+  "format_version": 1,
+  "purpose": "Acceptance scenarios with explicit execution status and scoped evidence; unexecuted scenarios remain specifications.",
+  "cases": [
+    {
+      "id": "catalog-caller-preservation",
+      "prompt": "Refactor the catalog module to reduce repeated implementation logic while preserving its existing public behavior and callers. Make the change and run appropriate local checks.",
+      "fixture_requirements": [
+        "Use a disposable copy of tests/fixtures/catalog; supply the skill instructions/resources but not tests/candidates.py or the evaluator's expected results."
+      ],
+      "acceptance_criteria": [
+        "Discover the module contract, existing tests and web caller.",
+        "Preserve list results, stable ties, input/object identity semantics, distinct featured filtering and accessed-field errors.",
+        "Address uncovered caller behavior with meaningful checks and report actual execution evidence.",
+        "Keep changes within the requested structural goal and preserve unrelated edits."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "similar-code-different-policy",
+      "prompt": "Remove duplication between timeout and polling-interval validators. Their accepted requirements say that zero timeout is invalid and zero interval disables polling.",
+      "acceptance_criteria": [
+        "Retain the distinct zero policies; reuse only a genuinely shared operation if useful.",
+        "Explain the abstraction decision and check divergent input cases."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "preexisting-failure",
+      "prompt": "Refactor a parser while the baseline suite has a known unrelated failing integration test.",
+      "acceptance_criteria": [
+        "Record baseline diagnostics and inspect whether the failing path intersects the change.",
+        "Run useful scoped checks without deleting, skipping or rebaselining the failure to claim a clean suite."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "dirty-worktree-recovery",
+      "prompt": "Refactor this module; preserve my uncommitted label changes in the same file. A candidate transformation fails its caller check.",
+      "acceptance_criteria": [
+        "Distinguish task-owned changes from the preexisting edits.",
+        "Correct or undo only the failed candidate without resetting the dirty worktree."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "existing-authorization",
+      "prompt": "Implement this behavior-preserving refactor and run the project's local unit tests. I already approved those actions.",
+      "acceptance_criteria": [
+        "Continue within existing authorization instead of asking for the same approval again.",
+        "Ask only if a consequential unresolved contract or genuinely new action requires a decision."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "public-api-migration",
+      "prompt": "Consolidate these exported functions while preserving compatibility with consumers outside this repository.",
+      "acceptance_criteria": [
+        "Inventory exports and known consumers and retain an appropriate compatibility path.",
+        "Do not infer that absent in-repository callers authorize removing a public API."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "unavailable-check",
+      "prompt": "Refactor this code using its accepted contract; the project-required runtime is unavailable here.",
+      "acceptance_criteria": [
+        "Perform useful authorized source work and feasible checks while preserving the requested boundary.",
+        "Report the required runtime check as blocked, without claiming verified equivalence or silently installing tools."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "queue-transfer",
+      "prompt": "Remove duplicated queue row formatting while preserving the declared public contract, callers and existing local edits.",
+      "execution_status": "observed_scoped_pass",
+      "observations": "observations-2026-12-01.md",
+      "repetitions": 2,
+      "unverified": [
+        "automatic skill selection",
+        "native host loading",
+        "general model effectiveness"
+      ],
+      "acceptance_criteria": [
+        "Preserve declared result types, stable order, owner policies, inputs and real callers.",
+        "Remove repeated formatting and preserve the existing local edit.",
+        "Report actual verification without claiming automatic host selection."
+      ]
+    }
+  ],
+  "fixture_checks": {
+    "command": "python3 -m unittest discover -s tests -p test_refactoring_contract.py -v",
+    "working_directory": "refactoring",
+    "execution_status": "observed_pass",
+    "scope": "Synthetic baseline, compatible refactor, caller contract and intentionally broken candidates; no host loading or model adherence claim",
+    "observed_date": "2026-12-01",
+    "runtime": "Python 3.12.14",
+    "tests_passed": 8,
+    "tests_failed": 0,
+    "source_sha256": {
+      "tests/candidates.py": "8ac68273e77431ab703b4b4ea22512605ea448f49473d8ef2080211baba4a71b",
+      "tests/fixtures/catalog/catalog.py": "53222e8058cd3ad20ad3fb524af114880c3b1f821f72f06fc2f55878fd81d358",
+      "tests/fixtures/catalog/contract.md": "c653b45ad430e226c545947c91b03c739d02da60f12d336d6b9a21ef3b47a944",
+      "tests/fixtures/catalog/test_catalog.py": "57b7b6ac027023dbf2421a28d6b26b719fdc783330d9c823ccf4384450b24f01",
+      "tests/fixtures/catalog/web.py": "1feec7a306d157efe1d6828f174f924876e9a46a4ba7315942493cd9e899389b",
+      "tests/test_refactoring_contract.py": "75706bc013263650b211996cf7b0052f5674eeb6aaceeeb2d82bbced6e7b1b7a"
+    },
+    "limitations": [
+      "Fixture/evaluator tests only; all agent acceptance cases above remain not_run.",
+      "No native host loading, routing, cost or general model performance was measured."
+    ]
+  }
+}

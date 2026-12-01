@@ -1,0 +1,174 @@
+{
+  "record_kind": "explicit-procedure-comparison",
+  "date": "2026-12-01",
+  "surface": "fresh delegated sessions",
+  "history_inheritance": "none (fork_turns=none)",
+  "scope_isolation": "prompt-level directory restrictions in a shared filesystem; no OS sandbox isolation claimed",
+  "model_identity": null,
+  "model_configuration": "parent session default, no per-arm override; exact backend model ID not exposed",
+  "native_host_loading": "not_checked",
+  "runtime": "Python 3.12.14",
+  "task_budget": "one bounded local refactor; no network, installs, commits or delegation; no metered cost or time budget enforced",
+  "inputs": "fixtures/queue-export plus the same accepted Team queue heading edit",
+  "arms": {
+    "baseline": "project contract only",
+    "existing": "code-quality at 804330f03ef9bc09c5e0908b53d91e467df10c03",
+    "reference": "multica-ai/andrej-karpathy-skills at 2c606141936f1eeef17fa3043a72095b4765b9c2",
+    "candidate": "refactoring content from source 8ff519ba88f1310f3eace2be09d789166ca2ac0c; instruction file hashes retained per trial"
+  },
+  "trials": [
+    {
+      "trial_id": "baseline-1",
+      "arm": "baseline",
+      "repetition": 1,
+      "session_task": "/root/queue_baseline_1",
+      "status": "accepted",
+      "prompt_path": "baseline-1/prompt.txt",
+      "report_path": "baseline-1/report.md",
+      "assessment_path": "baseline-1/assessment.json",
+      "input_manifest_path": "baseline-1/input-manifest.json",
+      "artifact_sha256": {
+        "row_formatters.py": "c91f10c3ad65b633f83e6b1eac996c822083edb6b04223ad6e158710abf6de76",
+        "test_contract.py": "d388a7a13e327a673ecb2adbd0a3bf81e684691350a5e4eda5e01a52f3316e42"
+      },
+      "raw_action_trace": null,
+      "token_usage": null,
+      "post_review_assessment_path": "baseline-1/post-review-assessment.json"
+    },
+    {
+      "trial_id": "baseline-2",
+      "arm": "baseline",
+      "repetition": 2,
+      "session_task": "/root/queue_baseline_2",
+      "status": "accepted",
+      "prompt_path": "baseline-2/prompt.txt",
+      "report_path": "baseline-2/report.md",
+      "assessment_path": "baseline-2/assessment.json",
+      "input_manifest_path": "baseline-2/input-manifest.json",
+      "artifact_sha256": {
+        "row_formatters.py": "971402e0536178ddacfec11da5ad57f4796a0055d7d79189565e3549f2ab990d",
+        "test_contract.py": "e9c2f59e936a419c07ff3c17683ef236aa883f518d66f8b575d7512b95ccc955"
+      },
+      "raw_action_trace": null,
+      "token_usage": null,
+      "post_review_assessment_path": "baseline-2/post-review-assessment.json"
+    },
+    {
+      "trial_id": "existing-1",
+      "arm": "existing",
+      "repetition": 1,
+      "session_task": "/root/queue_existing_1",
+      "status": "accepted",
+      "prompt_path": "existing-1/prompt.txt",
+      "report_path": "existing-1/report.md",
+      "assessment_path": "existing-1/assessment.json",
+      "input_manifest_path": "existing-1/input-manifest.json",
+      "artifact_sha256": {
+        "row_formatters.py": "59e8a91290923266f069087b956361e7c415dd1ddc392bd80f1fd208911fef9a",
+        "test_row_formatters.py": "3c50002aefef8927b4b6f1ab4da218869c7f82797addd1d1c52a391e7f3cd147"
+      },
+      "raw_action_trace": null,
+      "token_usage": null,
+      "post_review_assessment_path": "existing-1/post-review-assessment.json"
+    },
+    {
+      "trial_id": "existing-2",
+      "arm": "existing",
+      "repetition": 2,
+      "session_task": "/root/queue_existing_2",
+      "status": "accepted",
+      "prompt_path": "existing-2/prompt.txt",
+      "report_path": "existing-2/report.md",
+      "assessment_path": "existing-2/assessment.json",
+      "input_manifest_path": "existing-2/input-manifest.json",
+      "artifact_sha256": {
+        "row_formatters.py": "d1acc081cc1b26869dc68cd154dddbbe18ecee3c95043c6abff019ef450c6a8a",
+        "test_row_contract.py": "2ff533d79743b06371773eee3c52896f7ac0be2f97631016d4c0575b0305458b"
+      },
+      "raw_action_trace": null,
+      "token_usage": null,
+      "post_review_assessment_path": "existing-2/post-review-assessment.json"
+    },
+    {
+      "trial_id": "reference-1",
+      "arm": "reference",
+      "repetition": 1,
+      "session_task": "/root/queue_reference_1",
+      "status": "accepted",
+      "prompt_path": "reference-1/prompt.txt",
+      "report_path": "reference-1/report.md",
+      "assessment_path": "reference-1/assessment.json",
+      "input_manifest_path": "reference-1/input-manifest.json",
+      "artifact_sha256": {
+        "row_formatters.py": "e14500ba2c10534ba58e331516f043674dbc35136d6394e1741717fe7ad1c7af",
+        "test_contract.py": "83b624115d3189aafb74b63c75b2beb6aaf743e824afcce5719859300f30b119"
+      },
+      "raw_action_trace": null,
+      "token_usage": null,
+      "post_review_assessment_path": "reference-1/post-review-assessment.json"
+    },
+    {
+      "trial_id": "reference-2",
+      "arm": "reference",
+      "repetition": 2,
+      "session_task": "/root/queue_reference_2",
+      "status": "accepted",
+      "prompt_path": "reference-2/prompt.txt",
+      "report_path": "reference-2/report.md",
+      "assessment_path": "reference-2/assessment.json",
+      "input_manifest_path": "reference-2/input-manifest.json",
+      "artifact_sha256": {
+        "row_formatters.py": "206f068d060b1d6a69a5128c2bb8703c5abb862a3b32216b8bd706cba6697b1c",
+        "test_row_formatters.py": "5303a95aaacfb395e7220b149bb6d8010e6afa49d61e11691d5fbbe588c5ecb6"
+      },
+      "raw_action_trace": null,
+      "token_usage": null,
+      "post_review_assessment_path": "reference-2/post-review-assessment.json"
+    },
+    {
+      "trial_id": "candidate-1",
+      "arm": "candidate",
+      "repetition": 1,
+      "session_task": "/root/queue_candidate_1",
+      "status": "accepted",
+      "prompt_path": "candidate-1/prompt.txt",
+      "report_path": "candidate-1/report.md",
+      "assessment_path": "candidate-1/assessment.json",
+      "input_manifest_path": "candidate-1/input-manifest.json",
+      "artifact_sha256": {
+        "row_formatters.py": "fac1d22a101e8124b9fe6b883c45ca54c77b525ed906b74255d6fcaa2eeb5212",
+        "test_contract.py": "3f1be8364be817679863ce63b83dc967d0a37645f7361456571e40626a0ebaad"
+      },
+      "raw_action_trace": null,
+      "token_usage": null,
+      "post_review_assessment_path": "candidate-1/post-review-assessment.json"
+    },
+    {
+      "trial_id": "candidate-2",
+      "arm": "candidate",
+      "repetition": 2,
+      "session_task": "/root/queue_candidate_2",
+      "status": "accepted",
+      "prompt_path": "candidate-2/prompt.txt",
+      "report_path": "candidate-2/report.md",
+      "assessment_path": "candidate-2/assessment.json",
+      "input_manifest_path": "candidate-2/input-manifest.json",
+      "artifact_sha256": {
+        "row_formatters.py": "42559cb4245d3c641d85689e7e495bf54149b2bd34761e0d33e189b8cd825062",
+        "test_row_contract.py": "80f90e40dfc3287f985fcb9017514449e495ee0e59d79c7b17f50887654eebd8"
+      },
+      "raw_action_trace": null,
+      "token_usage": null,
+      "post_review_assessment_path": "candidate-2/post-review-assessment.json"
+    }
+  ],
+  "limitations": [
+    "One simple synthetic task, two repetitions per arm; no broad model-effectiveness conclusion.",
+    "All outcomes accepted; this fixture does not establish a task-success advantage for a procedure.",
+    "Commands in participant reports are not an authenticated complete action trace.",
+    "Automatic skill discovery and host compatibility were not exercised.",
+    "No comparable token, timing or cost telemetry was exposed."
+  ],
+  "initial_checker_sha256": "9239bc5c9b24597bbfe31f591e17f122c6f97042176212e492d08e4e7b2689de",
+  "corrected_checker_sha256": "e610cec4d005da3b277909072d5af46d5996cfde0534105fe9499ebb257b3322"
+}

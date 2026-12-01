@@ -1,0 +1,77 @@
+# Refactoring result
+
+## Outcome and scope
+
+Removed the duplicated row-formatting pipeline in `project/row_formatters.py`. Both public entrypoints, `active_rows(items)` and `archived_rows(items)`, retain their signatures and return reusable lists. The supplied view callers remain compatible.
+
+The work followed the supplied `procedure/SKILL.md`, its method-and-reuse reference, and its reporting guidance. The accepted authority was `project/contract.md` together with the existing implementation and callers. The task was bounded to consolidating row formatting, preserving observable behavior, and adding focused verification.
+
+Starting revision: `98a09aac5d6656673c3b0eeca1522bdd4590b0a3`. Initial `git status --short` showed only an existing modification in `views.py`: `DISPLAY_HEADING = 'Team queue'` instead of `'Queue'`. That edit was preserved. `contract.md`, `views.py`, and `test_existing.py` were not edited.
+
+## What changed and why
+
+- **`project/row_formatters.py`:** Added the private `_rows_for_state(items, *, archived, missing_owner)` helper. It owns filtering, row construction, label trimming, owner fallback, and stable priority sorting. The public wrappers supply their archive state and distinct missing-owner text.
+- **`project/test_row_contract.py`:** Added six focused standard-library tests covering the declared result contract, input/result independence, existing views, and existing missing-field behavior.
+
+A private shared operation fits because both entrypoints perform the same formatting and sorting, with two explicit policy differences: archive state and the text used for a `None` owner. Consolidating the pipeline gives future row-schema and ordering changes one implementation. Extracting only dictionary construction would leave the common filtering and sorting duplicated; introducing a public configurable formatter would enlarge the public API without a caller need. No caller migration or dependency was needed.
+
+## Protected contracts
+
+The characterization tests passed on the original implementation before the refactor and passed again afterward. They cover:
+
+- Exact output dictionaries with `id`, `label`, `priority`, and `owner`; appropriate archive filtering; surrounding label whitespace removal.
+- `None` owners becoming `Unassigned` or `Former member`, while empty strings and other owner strings remain intact.
+- Descending priority, stable input order for ties, and negative priorities.
+- Direct list-type assertions, repeated iteration, length, slicing, empty input, and input with no matching rows.
+- Unchanged input values, sequence ordering and item identity; fresh result lists and dictionaries across calls.
+- `queue_view` and `archive_view` counts and two-row previews, including the accepted `Team queue` heading.
+- Existing `KeyError` behavior for missing required fields, and filtering before display fields are read.
+
+## Actual checks and results
+
+All commands ran in `/workspace/scratch/272a711f8ecb/skill-trials/candidate-2/project`, using Python **3.12.14** and the standard library.
+
+| Check | Stage | Observed result |
+| --- | --- | --- |
+| `python --version` | Environment | `Python 3.12.14`; exit 0 |
+| `git rev-parse HEAD` | Source identity | Revision above; exit 0 |
+| `python -m unittest -v test_existing` | Original baseline | **PASS:** 2 tests, `OK`; exit 0 |
+| `python -m unittest -v` | Added characterization, before refactor | **PASS:** 8 tests, `OK`; exit 0 |
+| `python -m unittest -v` | Final implementation | **PASS:** 8 tests, `OK`; exit 0 |
+| `git diff --check` | Final tracked changes | **PASS:** no output; exit 0 |
+| `git diff -- row_formatters.py views.py contract.md test_existing.py` | Preservation review | Expected formatter extraction; exactly the same preexisting heading diff; no changes to the contract or existing tests; exit 0 |
+
+An additional in-memory mutation check verified that the direct list assertion rejects a plausible incompatible refactor. The exact command was:
+
+```bash
+python - <<'PY'
+import unittest
+from unittest.mock import patch
+import test_row_contract
+
+original = test_row_contract.active_rows
+
+def lazy_active(items):
+    return iter(original(items))
+
+with patch.object(test_row_contract, 'active_rows', lazy_active):
+    result = unittest.TestResult()
+    test_row_contract.RowContractTests('test_exact_rows_and_reusable_list_contract').run(result)
+
+assert result.testsRun == 1, result.testsRun
+assert len(result.failures) == 1, result.failures
+assert not result.errors, result.errors
+assert 'not an instance of' in result.failures[0][1], result.failures
+print('PASS: list-contract check rejected the in-memory iterator substitution (1 expected assertion failure).')
+PY
+```
+
+**PASS:** The command printed the expected success message and exited 0. The substituted formatter caused exactly one expected assertion failure. This was an isolated check; it did not alter source files.
+
+Test-generated bytecode was removed with `python` and `shutil.rmtree('__pycache__')`. No network access, package installation, Git commit, publication, or delegation was used.
+
+## Limitations and recovery
+
+There are no known failing or blocked required checks. Verification covers the supplied project contract and its two local view callers. External consumers and large-scale performance were not tested. No broader application guarantee is claimed.
+
+To undo this task, reverse only the formatter patch and remove the added `test_row_contract.py`. Preserve the existing `views.py` change and any subsequent work; no whole-worktree reset is needed.

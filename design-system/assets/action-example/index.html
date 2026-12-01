@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Action component state specimens</title>
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="components.css">
+</head>
+<body>
+  <main>
+    <section class="theme-panel" aria-labelledby="light-heading">
+      <h1 id="light-heading">Action component: light theme</h1>
+      <p>These are static state specimens. Use Tab to inspect focus when opened in a browser.</p>
+      <div class="actions">
+        <button class="action" type="button">Save profile</button>
+        <button class="action action--danger" type="button">Delete draft</button>
+        <button class="action" type="button" disabled>Save profile</button>
+        <button class="action" type="button" disabled aria-busy="true" aria-describedby="light-saving">Save profile</button>
+      </div>
+      <p id="light-saving" role="status">Saving profile…</p>
+      <p class="info">Information text has its own role even when its color matches a primary action.</p>
+    </section>
+    <section class="theme-panel" data-theme="dark" aria-labelledby="dark-heading">
+      <h2 id="dark-heading">Action component: dark theme</h2>
+      <div class="actions">
+        <button class="action" type="button">Save profile</button>
+        <button class="action action--danger" type="button">Delete draft</button>
+        <button class="action" type="button" disabled>Save profile</button>
+        <button class="action" type="button" disabled aria-busy="true" aria-describedby="dark-saving">Save profile</button>
+      </div>
+      <p id="dark-saving" role="status">Saving profile…</p>
+      <p class="info">Status text can evolve independently of the action color.</p>
+    </section>
+  </main>
+</body>
+</html>

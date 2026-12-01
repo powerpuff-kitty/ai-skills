@@ -1,0 +1,56 @@
+/* Consumers reference semantic roles, never palette values directly. */
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+}
+.theme-panel {
+  color: var(--text-default);
+  background: var(--surface-canvas);
+  padding: var(--space-4);
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  align-items: center;
+}
+.action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-block-size: 2.75rem;
+  padding: var(--space-3) var(--space-4);
+  border: 2px solid transparent;
+  border-radius: var(--radius-control);
+  font: inherit;
+  color: var(--action-primary-text);
+  background: var(--action-primary-bg);
+  cursor: pointer;
+}
+.action:not(:disabled):hover {
+  background: var(--action-primary-hover-bg);
+}
+.action:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 3px;
+}
+.action--danger {
+  color: var(--action-danger-text);
+  background: var(--action-danger-bg);
+}
+.action--danger:not(:disabled):hover {
+  background: var(--action-danger-bg);
+  text-decoration: underline;
+}
+.action:disabled {
+  color: var(--action-disabled-text);
+  background: var(--action-disabled-bg);
+  cursor: not-allowed;
+}
+.action[aria-busy="true"] {
+  cursor: progress;
+}
+.info {
+  color: var(--status-info-text);
+}

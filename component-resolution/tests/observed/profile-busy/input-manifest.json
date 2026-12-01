@@ -1,0 +1,14 @@
+{
+  "procedure/LICENSE": "da8e7b98c9f5547396031dd15ffe7a820eb8c2b9e4d1b32c9eb69bbc0d2c5af4",
+  "procedure/SKILL.md": "d180bccf8c936339d7962c9d098b1468917bcf0d9528fc8a4f903d0771bb877e",
+  "project/candidates.json": "52805b96216c69e9e199879e2566785c51e12fdb924b8efb1de74933de6f65ff",
+  "project/request.md": "7f72a64f1f1598ea1e60b31683932bdc73e39f8fd0543ca6cb98883ce67de4f9",
+  "procedure/assets/resolution-record-template.md": "21e85decf43321256d11d0e4ac6e6709c0956031337eca3b846519a3295aed41",
+  "procedure/references/worked-resolution.md": "15f92f615f8c3efc5e18af4c001917442a26c5f52b37b2b298dfbb965f50f4d1",
+  "procedure/references/design-intelligence.md": "5972737f709f8acecac615cc2737bfa198029248b4f5d93e4303473840ec2ae4",
+  "project/providers/ReactBusyButton.tsx": "d821cef21939707e3f0358f49d518e27fdcacee089bb6f2ce13b19a5af70b3e4",
+  "project/project/docs/ui-contract.md": "ee03974164a3aabfc97263a30e06e8062d94cf0e719fff39a7ac803ffac85ff5",
+  "project/project/src/ProfileForm.vue": "238ba099f143e0c74ca87e6c25b4ef269b54f774d1d928cd9589ffeb0cc0c18d",
+  "project/project/src/PreviewActions.vue": "db5171cbf43a7f0c9a31ba59ab44d290c8e99d8cfc21a8cb4f9413b33fbf8d46",
+  "project/project/src/components/Button.vue": "e2fd1b24fbafd0fd4f67cbb467ae419c55f0b4d2a1feabc4535d312188675c58"
+}

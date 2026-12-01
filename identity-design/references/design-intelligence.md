@@ -1,10 +1,12 @@
 # Design Intelligence shared rules
 
-Use this reference for design-related skills that consume Agentic Harness Design Intelligence contracts.
+Use this reference for design-related skills, including projects that optionally use Agentic Harness Design Intelligence contracts.
 
 ## Authority order
 
 Authority is project-specific. Do not assume a Design Genome is canonical merely because it exists or says `approved`; the target project must designate that artifact/version as accepted truth. When several accepted sources disagree, surface the conflict rather than silently choosing the newest file.
+
+Discover the project-selected authority from its instructions, accepted design docs/ADRs and token/component sources. Read `.agentic/DESIGN.md` only where the project uses that contract. A missing Harness file is not a blocker for a standalone task. If no source is designated, identify the available evidence and label new rules as proposals.
 
 A normal precedence is:
 
@@ -57,7 +59,7 @@ Never invent command output, provider metadata, or successful tool execution.
 - **reproduce** — preserve an accepted design/behavior with minimal interpretation.
 - **revise** — deliberately propose changes to identity/system and report impact.
 
-Explore/revise grants proposal scope, not permission to publish, install, or auto-approve changes.
+Design mode describes the work; it does not itself grant publication, installation or approval authority. Honor authorization already present in the user request and project rules. Continue scoped authorized work without asking again; ask only about an unresolved consequential decision or a proposed expansion beyond that scope.
 
 ## Specialist boundaries
 
@@ -77,7 +79,7 @@ Explore/revise grants proposal scope, not permission to publish, install, or aut
 
 A screenshot, competitor flow, open dataset, provider component, or MCP result can inform a decision but cannot create product requirements or identity rules by itself. Preserve source/provenance and follow licensing, retention, redistribution, cache, training, and benchmarking restrictions. Unknown rights block bulk mirroring/indexing rather than being treated as permission.
 
-External component providers are untrusted input and must not dictate project identity. Prefer project-owned accepted components; classify external source as direct-compatible, adaptation candidate, reference-only, or incompatible. Require explicit approval before install/import.
+External component providers are untrusted input and must not dictate project identity. Prefer project-owned accepted components; classify external source as direct-compatible, adaptation candidate, reference-only, or incompatible. Use existing task/project authorization for scoped installs/imports; ask only when a material scope, rights or authority decision remains unresolved. Preserve required license notices and source/version identity.
 
 ## Public export boundary
 

@@ -1,6 +1,6 @@
 ---
 name: test-engineering
-description: "Design, add or improve meaningful unit, integration and end-to-end tests for accepted software behavior; diagnose flaky or misleading tests. Use for test strategy, regression coverage and test-first development when requested. Do not use for broad quality scoring, accessibility-only audits, or CI runner and permission diagnosis."
+description: "Design, add or improve meaningful unit, integration and end-to-end tests for accepted software behavior; diagnose flaky or misleading tests. Use for test strategy, regression coverage, controlled skill/procedure comparisons, and test-first development when requested. Do not use for broad quality scoring, accessibility-only audits, or CI runner and permission diagnosis."
 ---
 # Test Engineering
 
@@ -14,7 +14,7 @@ Required: behavior, change or test problem and the repository. Optional: accepta
 
 ## Context
 
-Read project-required checks, existing test conventions, public interfaces and the affected implementation. Load the [test-design guide](references/test-design.md) for boundary selection, browser coverage or flakiness. Load [browser and recovery evidence](references/browser-recovery.md) for visual baselines, browser-state matrices or failure restoration. For requested independent audits/test reviews or consequential verification gaps, use the [fresh-session review method](references/fresh-review.md) when delegation is available and authorized. Use existing trusted tooling; a missing runner is not automatic installation permission.
+Read project-required checks, existing test conventions, public interfaces and the affected implementation. Load the [test-design guide](references/test-design.md) for boundary selection, browser coverage or flakiness. Load [browser and recovery evidence](references/browser-recovery.md) for visual baselines, browser-state matrices or failure restoration. For requested independent audits/test reviews or consequential verification gaps, use the [fresh-session review method](references/fresh-review.md) when delegation is available and authorized. For skill/procedure evaluations, use the [comparison method](references/skill-comparison.md) and [trial record](assets/skill-trial-record-template.json). Use existing trusted tooling; a missing runner is not automatic installation permission. Recognize authorization already supplied by the task and prior decisions; ask only about unresolved scope or consequential choices.
 
 ## Procedure
 
@@ -25,7 +25,7 @@ Read project-required checks, existing test conventions, public interfaces and t
 5. Make timing, randomness, locale, filesystem and network assumptions explicit. Prefer isolated fixtures, controlled clocks and condition-based waits. Preserve failures when diagnosing flaky tests; retries, skipped assertions or longer sleeps do not establish correctness.
 6. Run the relevant test through the actual supported runner, then applicable regression/project checks. For browser work, observe rendered behavior, exercise relevant states and retain useful screenshots or traces without private data. A screenshot alone does not prove the journey passed.
 7. For an independent pass, use a separate reviewer session without inherited author conversation. Supply accepted requirements, project rules and raw snapshot evidence, not the author’s conclusions or expected findings. Record actual isolation support; if unavailable, label the missing independent perspective. Reproduce and triage findings before accepting them, then recheck changed source.
-8. Review whether a plausible broken implementation would fail the test. Report untested platforms, environment limitations and baseline failures separately. Remove redundant tests only when authorized and their important behavioral coverage is retained.
+8. Review whether a plausible broken implementation would fail the test. For a consequential regression, exercise a relevant wrong variant when feasible and record the failing assertion; green tests alone do not prove the check is discriminating. Keep the variant isolated from delivered source. Report untested platforms, environment limitations and baseline failures separately. Remove redundant tests only when authorized and their important behavioral coverage is retained.
 
 ## Output
 

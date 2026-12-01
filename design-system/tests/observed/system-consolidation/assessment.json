@@ -1,0 +1,21 @@
+{
+  "surface": "fresh delegated session with explicit skill path",
+  "session_task": "/root/design_transfer",
+  "history_inheritance": "none (fork_turns=none)",
+  "status": "observed_source_pass",
+  "changed_files": [
+    "project/styles.css"
+  ],
+  "protected_inputs_unchanged": true,
+  "native_host_loading": "not_checked",
+  "browser": "unavailable: launcher lacked its executable",
+  "assistive_behavior": "not_checked",
+  "raw_action_trace": null,
+  "artifact_sha256": "08ea871ae5cd3496eac10d1711de8ecb5f760caf01dc3c3d030b93d2df3ddc90",
+  "report_record": {
+    "normalization": "terminal blank lines only",
+    "terminal_newlines_removed": 1,
+    "original_sha256": "3431a419874c6b984036b23c58ae03e8dfae2a900c781b9d1d49bf857896b11a",
+    "retained_sha256": "cc4aee6590640dfb9a607b076ba09877341e1ed1aa17b88a8d27678d99249b9f"
+  }
+}

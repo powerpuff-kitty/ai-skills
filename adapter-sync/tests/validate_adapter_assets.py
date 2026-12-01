@@ -16,6 +16,7 @@ FILES = {
     'codex': [],
 }
 PATTERNS = ['**/*.ts', '**/*.tsx', '**/*.vue']
+CANONICAL_BODY = ROOT / 'references/typed-ui-body.md'
 SOURCES = {
     'claude': 'https://code.claude.com/docs/en/memory',
     'cursor': 'https://cursor.com/docs/rules',
@@ -37,7 +38,7 @@ def frontmatter(text: str) -> tuple[dict, str]:
     return result, body
 
 
-def validate_bundle(index: object, assets: dict[str, str]) -> list[str]:
+def validate_bundle(index: object, assets: dict[str, str], canonical_body: str | None = None) -> list[str]:
     errors = []
     if not isinstance(index, dict) or type(index.get('format_version')) is not int or index.get('format_version') != 1:
         return ['adapters: invalid asset manifest version']
@@ -79,6 +80,11 @@ def validate_bundle(index: object, assets: dict[str, str]) -> list[str]:
         errors.append('adapters: missing or unexpected shipped asset')
     if assets.get('claude/files/CLAUDE.md') != '@AGENTS.md\n':
         errors.append('claude: root import must be active and project-relative, not fenced or copied truth')
+    try:
+        if canonical_body is None:
+            canonical_body = '\n' + CANONICAL_BODY.read_text(encoding='utf-8')
+    except (OSError, UnicodeError):
+        return errors + ['adapters: reviewed shared routing source unavailable']
     bodies = []
     for host in ['claude', 'cursor']:
         source = FILES[host][-1][0]
@@ -103,6 +109,8 @@ def validate_bundle(index: object, assets: dict[str, str]) -> list[str]:
                 errors.append(f'{host}: missing canonical routing or evidence boundary')
         if '@' in body or '```' in body:
             errors.append(f'{host}: scoped rules must not import unreviewed files or commands')
+        if body != canonical_body:
+            errors.append(f'{host}: scoped guidance differs from the reviewed shared routing source')
         bodies.append(body)
     if len(bodies) == 2 and bodies[0] != bodies[1]:
         errors.append('adapters: shared scoped guidance has diverged between hosts')
@@ -131,7 +139,10 @@ def validate_repository(root: Path = ROOT) -> list[str]:
         if actual != expected:
             return ['adapters: missing or unexpected shipped asset']
         index, assets = load_bundle(root)
-        errors = validate_bundle(index, assets)
+        canonical = root / 'references/typed-ui-body.md'
+        if canonical.is_symlink():
+            return ['adapters: linked shared routing source is not supported']
+        errors = validate_bundle(index, assets, '\n' + canonical.read_text(encoding='utf-8'))
         return errors
     except (OSError, UnicodeError, ValueError):
         return ['adapters: unreadable or malformed product assets (details omitted)']

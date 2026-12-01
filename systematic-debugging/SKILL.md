@@ -5,7 +5,9 @@ description: "Reproduce and diagnose a specific software defect, failing test or
 # Systematic Debugging
 
 Diagnose a specific failure from a bounded reproduction and verify an authorized
-correction. Investigation alone does not authorize edits.
+correction. Resolve scope from the current request, prior authorization and project
+rules; continue already authorized checks and fixes without asking again.
+An investigation-only request does not authorize edits.
 
 ## Inputs and context
 

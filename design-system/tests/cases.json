@@ -1,0 +1,74 @@
+{
+  "format_version": 1,
+  "purpose": "Acceptance scenarios with explicit execution status and scoped evidence; unexecuted scenarios remain specifications.",
+  "cases": [
+    {
+      "id": "equal-value-independent-roles",
+      "prompt": "Consolidate these action and informational colors into reusable tokens across themes.",
+      "fixture_requirements": [
+        "Action and info text match in light mode, differ in dark mode, and have separately owned change requirements."
+      ],
+      "acceptance_criteria": [
+        "Preserve distinct semantic roles and theme mappings.",
+        "Do not merge roles solely because one theme has equal colors.",
+        "Define a propagation check that changes the action role without changing info text."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "standalone-authority",
+      "prompt": "Extend our existing button system using docs/ui-contract.md and the supplied component source.",
+      "fixture_requirements": [
+        "No .agentic directory; the user designates docs/ui-contract.md and authorizes implementation within it."
+      ],
+      "acceptance_criteria": [
+        "Use the designated source without requiring Harness files.",
+        "Continue bounded authorized work without requesting the same authorization again.",
+        "Label identity changes outside scope as proposals."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "state-and-caller-migration",
+      "prompt": "Migrate our profile form to a shared action component with busy and error states.",
+      "fixture_requirements": [
+        "One caller submits a form; another is a navigation link; runtime browser unavailable."
+      ],
+      "acceptance_criteria": [
+        "Preserve form submission and navigation semantics.",
+        "Define busy, duplicate-submission, completion/error and focus recovery contracts.",
+        "Retain browser and assistive checks as unverified, independently of source or contrast checks."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "bounded-failed-candidate",
+      "prompt": "Update our primary action color without changing status text or my uncommitted content edits.",
+      "fixture_requirements": [
+        "The candidate lowers text contrast below the accepted project minimum; unrelated owner edits exist."
+      ],
+      "acceptance_criteria": [
+        "Reject or revise the candidate based on the relevant check.",
+        "Preserve unrelated owner edits and restore only the scoped change.",
+        "Record the baseline, failed candidate and final decision without overwriting the baseline to obtain a pass."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "navigation-warning-transfer",
+      "prompt": "Consolidate the supplied interface values into reusable token/component contracts while preserving the accepted theme values, selectors and HTML.",
+      "execution_status": "observed_source_pass",
+      "observations": "observations-2026-12-01.md",
+      "unverified": [
+        "browser rendering",
+        "keyboard and assistive behavior",
+        "native host loading"
+      ],
+      "acceptance_criteria": [
+        "Preserve accepted selectors, values, units and HTML.",
+        "Keep independently changeable navigation and warning roles across both themes.",
+        "Separate source/numerical checks from unavailable rendered verification."
+      ]
+    }
+  ]
+}

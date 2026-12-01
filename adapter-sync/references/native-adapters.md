@@ -21,4 +21,13 @@ original review date of 2026-09-12; it is not a fresh compatibility certificatio
 
 Run the skill-local asset checks with `python3 tests/validate_adapter_assets.py`
 and `python3 -m unittest discover -s tests` from this skill's directory. These checks
-validate shipped bytes and metadata, not live host behavior.
+validate shipped bytes and metadata, not live host behavior. The two typed-UI
+bodies must match [the reviewed authoring source](typed-ui-body.md), even if both
+copies have been edited identically. Host frontmatter intentionally differs.
+
+For project changes, use [the worked synchronization](worked-sync.md) and optional
+`scripts/check_adapter_sync.py`. It compares selected before/after bytes and
+preserved paths; it neither installs assets nor replaces semantic review. Preserve
+authorization already provided in the task. Existing content that cannot be
+reconciled within that scope remains a specific conflict, not a reason to block
+independent authorized changes.

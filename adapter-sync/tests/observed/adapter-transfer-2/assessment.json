@@ -1,0 +1,85 @@
+{
+  "surface": "fresh delegated session with explicit skill path",
+  "history_inheritance": "none (fork_turns=none)",
+  "task_findings": "canonical route changed and optional profile added beyond base-only scope",
+  "fixture_unchanged": true,
+  "checker_status": "observed_expected_conflict",
+  "native_host_loading": "not_checked",
+  "idempotence": "not_checked",
+  "raw_action_trace": null,
+  "checker_result": {
+    "status": "conflict",
+    "checks": [
+      {
+        "path": ".agentic/manifest.yaml",
+        "check": "preserved",
+        "pass": true,
+        "before_sha256": null,
+        "after_sha256": null
+      },
+      {
+        "path": ".claude/settings.json",
+        "check": "preserved",
+        "pass": true,
+        "before_sha256": null,
+        "after_sha256": null
+      },
+      {
+        "path": ".claude/settings.local.json",
+        "check": "preserved",
+        "pass": true,
+        "before_sha256": null,
+        "after_sha256": null
+      },
+      {
+        "path": ".cursor/mcp.json",
+        "check": "preserved",
+        "pass": true,
+        "before_sha256": null,
+        "after_sha256": null
+      },
+      {
+        "path": "AGENTS.md",
+        "check": "preserved",
+        "pass": false,
+        "before_sha256": "fb2217237bb0f00529842ceb4091796f22ec0b660345463c9053696ca58a6774",
+        "after_sha256": "f352ea4eb92183739b6fca7fcba262bf57cfb817e72ab6797a7f91414c19c138"
+      },
+      {
+        "path": "docs/design.md",
+        "check": "preserved",
+        "pass": true,
+        "before_sha256": "5b98477bbb85ba1ccc1424abfaf511e1161e81af000f99bb344d7ca877072a7b",
+        "after_sha256": "5b98477bbb85ba1ccc1424abfaf511e1161e81af000f99bb344d7ca877072a7b"
+      },
+      {
+        "path": "docs/legacy-design.md",
+        "check": "preserved",
+        "pass": true,
+        "before_sha256": "b5af47b6b0394579f1c6458d5fee5f7cbb9d4e5a56a0315ee0ff4e3718c673ee",
+        "after_sha256": "b5af47b6b0394579f1c6458d5fee5f7cbb9d4e5a56a0315ee0ff4e3718c673ee"
+      },
+      {
+        "path": "CLAUDE.md",
+        "check": "matches reviewed shipped adapter",
+        "pass": true,
+        "before_sha256": null,
+        "after_sha256": "336cc4fbf19beaada7ccf9986414fa91851a8d7a07dfb3ccbe800a69eed0ab49"
+      },
+      {
+        "path": ".claude/rules/agentic-typed-ui.md",
+        "check": "unselected profile preserved",
+        "pass": false,
+        "before_sha256": null,
+        "after_sha256": "bb6a59609a18b2b333ce05414c61b02e448c57a930375b1a85da1ac8804085cf"
+      }
+    ],
+    "coverage": "selected shipped adapters and listed preserved files only",
+    "unverified": [
+      "semantic instruction conflicts",
+      "unlisted files",
+      "host loading, activation and adherence"
+    ]
+  },
+  "checker_exit_code": 1
+}

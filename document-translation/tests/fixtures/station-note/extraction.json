@@ -1,0 +1,35 @@
+{
+  "format_version": 1,
+  "document_id": "synthetic-station-note",
+  "source_language": "ru",
+  "source_sha256": "6b20906f50535c041f5c07680aa47bb1037fcfeb12fa47dbef674dccb5a27c63",
+  "segments": [
+    {
+      "id": "opening",
+      "kind": "paragraph",
+      "text": "Станция открылась в 1984 году.",
+      "anchor": {
+        "page": 1,
+        "locator": "paragraph-1"
+      }
+    },
+    {
+      "id": "clearance",
+      "kind": "paragraph",
+      "text": "Ширина прохода составляет 8,0 мм.[1]",
+      "anchor": {
+        "page": 1,
+        "locator": "paragraph-2"
+      }
+    },
+    {
+      "id": "note-1",
+      "kind": "footnote",
+      "text": "[1] Учебный пример, не техническая рекомендация.",
+      "anchor": {
+        "page": 1,
+        "locator": "footnote-1"
+      }
+    }
+  ]
+}

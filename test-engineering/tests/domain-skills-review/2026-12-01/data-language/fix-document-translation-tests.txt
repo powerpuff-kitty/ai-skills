@@ -1,0 +1,8 @@
+test_cli_malformed_segment_kind_is_unavailable (__main__.AlignmentChecks.test_cli_malformed_segment_kind_is_unavailable) ... ok
+test_cli_excessive_nested_artifact_is_unavailable (__main__.AlignmentChecks.test_cli_excessive_nested_artifact_is_unavailable) ... ok
+test_independent_languages_and_drafts (__main__.AlignmentChecks.test_independent_languages_and_drafts) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.249s
+
+OK

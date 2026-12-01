@@ -1,0 +1,37 @@
+{
+  "node": {
+    "command": [
+      "node",
+      "--version"
+    ],
+    "exit_code": 0,
+    "stdout": "v24.22.3\n",
+    "stderr": ""
+  },
+  "libreoffice": {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/override/soffice",
+      "--version"
+    ],
+    "exit_code": 0,
+    "stdout": "LibreOfficeDev 26.8.0.0.alpha0 2c87e51eeaa2b413ff4ae097b2705eea1995d8e5\n\n",
+    "stderr": ""
+  },
+  "chromium-launcher": {
+    "command": [
+      "/usr/bin/chromium",
+      "--version"
+    ],
+    "exit_code": 127,
+    "stdout": "",
+    "stderr": "/usr/bin/chromium: 9: [: 5225701376: unexpected operator\n/usr/bin/chromium: 153: exec: /usr/lib/chromium/chromium: not found\n"
+  },
+  "python_packages": {
+    "python-docx": "1.2.0",
+    "playwright": "1.62.0",
+    "pypdf": "6.21.4"
+  },
+  "font:DejaVu Sans": "DejaVu Sans: /usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+  "font:Noto Sans CJK JP": "Noto Sans CJK JP: /usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc",
+  "font:Noto Naskh Arabic": "Noto Naskh Arabic: /usr/share/fonts/truetype/noto/NotoNaskhArabic-Regular.ttf"
+}

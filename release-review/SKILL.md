@@ -14,7 +14,7 @@ Required: target repository/candidate commit or artifact set. Optional: target v
 
 ## Context
 
-Read release policy/checklist, candidate diff, CI/test/security results, migration/rollback docs, changelog, version metadata, and affected architecture/API compatibility evidence.
+Read release policy/checklist, candidate diff, CI/test/security results, migration/rollback docs, changelog, version metadata, and affected architecture/API compatibility evidence. Use the [service readiness reference](references/service-readiness.md) for environment/configuration identity, real integration boundaries and multi-layer recovery.
 
 ## Procedure
 

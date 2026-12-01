@@ -1,0 +1,32 @@
+{
+  "format_version": 1,
+  "source_sha256": "ec7a3e6ccaed99cf9f3f125d27b2ce33451222600644de878e3ba60e3b26e847",
+  "source_state": "complete",
+  "processed_at": "2026-12-01T09:30:00Z",
+  "records": [
+    {
+      "source_id": "research-bulletin",
+      "record_id": "a-1",
+      "revision": "1",
+      "event_time": "2026-01-01T10:00:00Z",
+      "source_captured_at": "2026-12-01T09:02:00Z",
+      "enriched_at": "2026-12-01T09:30:00Z"
+    },
+    {
+      "source_id": "research-bulletin",
+      "record_id": "a-1",
+      "revision": "2",
+      "event_time": "2026-01-02T10:00:00Z",
+      "source_captured_at": "2026-12-01T09:02:00Z",
+      "enriched_at": "2026-12-01T09:30:00Z"
+    },
+    {
+      "source_id": "research-bulletin",
+      "record_id": "a-2",
+      "revision": "1",
+      "event_time": null,
+      "source_captured_at": "2026-12-01T09:02:00Z",
+      "enriched_at": "2026-12-01T09:30:00Z"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "performance-audit/assets/workload-cost-template.csv": {
+    "columns": 12,
+    "rows": 7,
+    "consistent_columns": true,
+    "header": [
+      "component",
+      "period",
+      "quantity",
+      "unit",
+      "input_status",
+      "rate",
+      "billing_unit",
+      "currency",
+      "rate_source",
+      "verified_at",
+      "assumptions",
+      "measured_after_change"
+    ]
+  },
+  "native-app-delivery/assets/device-matrix.csv": {
+    "columns": 11,
+    "rows": 6,
+    "consistent_columns": true,
+    "header": [
+      "scenario",
+      "source_revision",
+      "artifact_hash",
+      "platform",
+      "os_sdk",
+      "device",
+      "execution_layer",
+      "expected_behavior",
+      "status",
+      "evidence",
+      "limitations"
+    ]
+  },
+  "polling_example": {
+    "client_requests": 960000,
+    "provider_attempts": 1920,
+    "steady_retained_mib": 60
+  }
+}

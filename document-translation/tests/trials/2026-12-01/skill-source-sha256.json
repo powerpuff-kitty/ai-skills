@@ -1,0 +1,19 @@
+{
+  "LICENSE": "da8e7b98c9f5547396031dd15ffe7a820eb8c2b9e4d1b32c9eb69bbc0d2c5af4",
+  "SKILL.md": "fc0b4ea94fe60487b0dcbcf5e6a24b064578bdc049cdddf9f535cdf0d417c67a",
+  "agents/openai.yaml": "fdd2e97fd1c14022dbc58c87d67a25b40e2f03d6c59d1e7dfd7a8b3603617ff7",
+  "assets/translation-record.md": "6e814c629a8e7393d0fb1d28b8eb8418a38e0db9197d8b6a8d0af4e1bc1c5f67",
+  "references/method.md": "7c309f2364271c226d7e7905d784e628ff6aaae774545d2f7ecbc07ff0b99c81",
+  "references/worked-examples.md": "6fc39cd490ec7957b6fc2826f852d3f68f505c9ff6e17c8ba9221ad0a7820ed0",
+  "scripts/check_alignment.py": "905cbd251d1dfc588b09cd0daff7e88b9905d368ded79cc58613434f74d2b54e",
+  "tests/cases.json": "ff9d309650b72d849dec1dc23bef04795f7ec27e139b6d002622e206fe74208b",
+  "tests/fixtures/station-note/en.json": "9e8081777ced3b311ee1bbcb50b1b073b4b6c3256e46a1785d30b681fb71bcef",
+  "tests/fixtures/station-note/extraction.json": "0f8b8474b75802d6af89cb882d4d0e6d6cdb02e06ff5718bf65ae3fc27d6f6c5",
+  "tests/fixtures/station-note/fr.json": "7e1ae41b37bf5b8a322d82dee15a5f70cf5f8c9a8b7bf9ab2ca267bf70fa7fe1",
+  "tests/fixtures/station-note/glossary.json": "d15285c7f4e9399018530b3a8db8418acb810df8152bf1d2f066ebf8e6db03ed",
+  "tests/fixtures/station-note/manifest-en.json": "84c485f328d8de9b2de92b9b7a8c24a86be435702b789badaed5a14557fab066",
+  "tests/fixtures/station-note/manifest.json": "e611cda6244b0a17d6fa9c09cb9a0ec57adccaa97179ce50d23a31fda2286276",
+  "tests/fixtures/station-note/source.txt": "6b20906f50535c041f5c07680aa47bb1037fcfeb12fa47dbef674dccb5a27c63",
+  "tests/observations-2026-12-01.md": "904cb705d25da5a2ac061c4536f73ec14d62c716cb224d3992ec8ec59f8dfb51",
+  "tests/test_alignment.py": "bf6d81f7ef3b639f8c483800070f31d7cfb8855bfd6953f295e7790a4e3b7a66"
+}

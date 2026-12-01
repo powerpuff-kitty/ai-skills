@@ -1,0 +1,35 @@
+{
+  "format_version": 1,
+  "provider_id": "harbor-tracks",
+  "captured_at": "2026-12-01T09:02:00Z",
+  "state": "partial",
+  "observations": [
+    {
+      "id": "v-07",
+      "revision": "r4",
+      "event_time": "2026-01-10T09:00:00Z",
+      "position": [
+        12.5,
+        53.1
+      ]
+    },
+    {
+      "id": "v-08",
+      "revision": "r1",
+      "event_time": null,
+      "position": [
+        12.6,
+        53.2
+      ]
+    },
+    {
+      "id": "v-07",
+      "revision": "r4",
+      "event_time": "2026-01-10T09:00:00Z",
+      "position": [
+        12.5,
+        53.1
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "url": "https://github.com/powerpuff-kitty/hioru/blob/f4ef0b5710ab98ceae7f9cc28fca20070e374132/README.md",
+    "blob_sha": "cf6b69d2833ab4fde64cf275cdec5c3347fc6933"
+  },
+  {
+    "url": "https://github.com/powerpuff-kitty/traffic-api/blob/48813ba9914f22ff6379c8ea8d8d7c8588e9c763/docs/providers.md",
+    "blob_sha": "912b4237c4068239bf5c525266ffb0c5567282df"
+  },
+  {
+    "url": "https://github.com/powerpuff-kitty/closest-aircraft-app-ios/blob/c73b7db237e5894cda970932f6ad1d8794532a3f/README.md",
+    "blob_sha": "25f09079ac14cb5cd8818b858c0917e81d814e0d"
+  },
+  {
+    "url": "https://github.com/powerpuff-kitty/lahaku/blob/fe5de74b9069168c50ca590b8901b35e755a78b5/docs/runbooks/nuxt-v2-retirement.md",
+    "blob_sha": "7fe18bb54d142b49d7d50be450e1d8dcc5067c93"
+  },
+  {
+    "url": "https://github.com/powerpuff-kitty/les-artemisia/blob/7e834eeb7d60deeb893edb76fd16c1876c37d50a/.agentic/docs/operations/cloudflare-deployment.md",
+    "blob_sha": "fc405ea723a80c48eef04068024f78468ed9e1a3"
+  },
+  {
+    "url": "https://github.com/powerpuff-kitty/mobility-app-ios/blob/083e297664cefa071ad67d7c98966d9512110144/README.md",
+    "blob_sha": "dcb740f186c71fa24282aca2a97a4892dbec4b03"
+  },
+  {
+    "url": "https://github.com/powerpuff-kitty/patchmancer-engine/blob/main/README.md",
+    "blob_sha": "9a17d0c2c147a14bb0036a00e4a8bfe319d34d03"
+  },
+  {
+    "url": "https://developers.cloudflare.com/workers/versions-and-deployments/",
+    "reviewed": "2026-12-01",
+    "supports": "Versions, deployed traffic and storage state remain separate."
+  },
+  {
+    "url": "https://neon.com/docs/introduction/branching",
+    "reviewed": "2026-12-01",
+    "supports": "Branch data isolation; dedicated staging remains necessary."
+  },
+  {
+    "url": "https://developer.apple.com/documentation/security/notarizing-macos-software-before-distribution.md",
+    "reviewed": "2026-12-01",
+    "supports": "Signing and notarization are separate; inspect actual logs and artifact."
+  },
+  {
+    "url": "https://playwright.dev/python/docs/api/class-route",
+    "reviewed": "2026-12-01",
+    "supports": "Python route abort/fulfill APIs used in the fixture."
+  }
+]

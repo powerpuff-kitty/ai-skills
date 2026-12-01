@@ -1,0 +1,9 @@
+test_large_integer_coordinates_cannot_round_into_a_pass (__main__.ControlTests.test_large_integer_coordinates_cannot_round_into_a_pass) ... ok
+test_terrain_and_route_controls_pass (__main__.ControlTests.test_terrain_and_route_controls_pass) ... ok
+test_numbers_are_finite_and_not_boolean (__main__.ControlTests.test_numbers_are_finite_and_not_boolean) ... ok
+test_residual_overflow_is_a_conflict_with_finite_json (__main__.ControlTests.test_residual_overflow_is_a_conflict_with_finite_json) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.002s
+
+OK

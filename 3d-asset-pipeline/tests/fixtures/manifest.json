@@ -1,0 +1,35 @@
+{
+  "format_version": 1,
+  "contract": {
+    "frame": {
+      "unit": "metre",
+      "up_axis": "Y",
+      "handedness": "right",
+      "origin_id": "synthetic-local-origin"
+    },
+    "control_tolerance_m": 1e-06,
+    "max_vertices": 100,
+    "max_decoded_texture_bytes": 1024,
+    "export_scope": "geometry"
+  },
+  "source": {
+    "artifact": {
+      "path": "source.obj",
+      "sha256": "0c84975d001dc7bcc41b57e5c53a8b1991d1996adce112690c0ec839d847cb63"
+    },
+    "inspection": {
+      "path": "source-inspection.json",
+      "sha256": "ece0a107683c0f68ad0f50cba92a98a8c3d3588453e764f44e4f04bb5b86fce2"
+    }
+  },
+  "candidate": {
+    "artifact": {
+      "path": "candidate.obj",
+      "sha256": "6d03d8e311e383923fe8d50d2d37f480d5d18539695c584c31a83cf0c23f54be"
+    },
+    "inspection": {
+      "path": "candidate-inspection.json",
+      "sha256": "01af28d1bda1cd13b8e5576de9cf5dea614e12371e0cafa8d05761c773755c10"
+    }
+  }
+}

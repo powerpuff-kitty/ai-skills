@@ -159,7 +159,8 @@
         "Inspect representative rendered text in each script/weight, not extraction alone.",
         "Use a second renderer when a glyph/subsetting discrepancy is suspected."
       ],
-      "status": "not_run"
+      "status": "observed_partial",
+      "evidence": "observations-multilingual-2026-12-01.md"
     }
   ]
 }

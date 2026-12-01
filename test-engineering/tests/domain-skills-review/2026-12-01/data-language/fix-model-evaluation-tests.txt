@@ -1,0 +1,11 @@
+test_cli_malformed_case_kind_is_unavailable (__main__.CaptureEvaluation.test_cli_malformed_case_kind_is_unavailable) ... ok
+test_cli_malformed_expected_status_is_unavailable (__main__.CaptureEvaluation.test_cli_malformed_expected_status_is_unavailable) ... ok
+test_cli_malformed_observed_status_is_unavailable (__main__.CaptureEvaluation.test_cli_malformed_observed_status_is_unavailable) ... ok
+test_cli_excessive_json_nesting_is_unavailable (__main__.CaptureEvaluation.test_cli_excessive_json_nesting_is_unavailable) ... ok
+test_accepted_fixture_keeps_unknown_metrics_unknown (__main__.CaptureEvaluation.test_accepted_fixture_keeps_unknown_metrics_unknown) ... ok
+test_cli_pass_failure_and_bad_evidence (__main__.CaptureEvaluation.test_cli_pass_failure_and_bad_evidence) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.699s
+
+OK

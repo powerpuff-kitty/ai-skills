@@ -1,0 +1,40 @@
+{
+  "format_version": 1,
+  "document_id": "synthetic-station-note",
+  "source_language": "ru",
+  "target_language": "en",
+  "segments": [
+    {
+      "id": "opening",
+      "source_text_sha256": "b9da10d578110640d29f39f7b7a7eb4723e4edc7a1ae520a3bf6b324237a3c77",
+      "text": "The station opened in 1984.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "synthetic-review-record",
+        "reviewed_at": "2026-12-01T10:00:00Z",
+        "source_sha256": "6b20906f50535c041f5c07680aa47bb1037fcfeb12fa47dbef674dccb5a27c63",
+        "extraction_sha256": "0f8b8474b75802d6af89cb882d4d0e6d6cdb02e06ff5718bf65ae3fc27d6f6c5",
+        "source_text_sha256": "b9da10d578110640d29f39f7b7a7eb4723e4edc7a1ae520a3bf6b324237a3c77",
+        "target_text_sha256": "60300e2b080c5ffed38212f0a59a0517299f9ebc388eb751c712e2547211cc3f",
+        "glossary_sha256": "d15285c7f4e9399018530b3a8db8418acb810df8152bf1d2f066ebf8e6db03ed",
+        "target_language": "en"
+      }
+    },
+    {
+      "id": "clearance",
+      "source_text_sha256": "83d67b0c15015b47f98689eae6a40c4d0898af90415f11a583e000ad73bc3af8",
+      "text": "The passage width is 8.0 mm.[1]",
+      "review": {
+        "status": "draft"
+      }
+    },
+    {
+      "id": "note-1",
+      "source_text_sha256": "ec63104fdc2fef872bd4a7bc9e9d543c1f588e4b3f704ca283415cb7379fac1e",
+      "text": "[1] Educational example, not a technical recommendation.",
+      "review": {
+        "status": "draft"
+      }
+    }
+  ]
+}

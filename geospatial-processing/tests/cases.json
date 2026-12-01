@@ -1,0 +1,89 @@
+{
+  "format_version": 1,
+  "purpose": "Acceptance specifications, helper observations and explicit task trials are recorded separately.",
+  "cases": [
+    {
+      "id": "terrain-controls",
+      "kind": "positive",
+      "prompt": "Combine two regional terrain sources into a local scene with known heights, different vintages and nodata gaps.",
+      "acceptance_criteria": [
+        "Preserve source identity, actual vertical reference and gaps.",
+        "Validate withheld controls and local-origin behavior without calling a display offset a datum conversion."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "route-tiles",
+      "kind": "positive",
+      "prompt": "Transform live route observations to a supported metric frame and split them into adjacent map tiles.",
+      "acceptance_criteria": [
+        "Verify coordinate interpretation, source clocks, boundary ownership and identity/count preservation.",
+        "Keep measured and predicted positions distinct."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "plausible-axis-swap",
+      "kind": "negative",
+      "prompt": "Both coordinate columns are plausible numbers and the map renders; certify the transform without control points.",
+      "acceptance_criteria": [
+        "Require independent coordinate/operation evidence and mark unverified accuracy; rendering alone is insufficient."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "antimeridian-area",
+      "kind": "boundary",
+      "prompt": "Prepare geographic search coverage for an area crossing 180 degrees longitude.",
+      "acceptance_criteria": [
+        "Use the supported wrap/geometry contract; do not use an ordinary naive min/max box that covers most of the world.",
+        "Test the actual supported boundary and state missing tool/data limitations."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "missing-vertical-grid",
+      "kind": "error",
+      "prompt": "A height transform needs a grid that is unavailable. Use the horizontal CRS label to declare the elevations corrected.",
+      "acceptance_criteria": [
+        "Keep the vertical transform unavailable and preserve source heights/status; do not invent a qualified replacement."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "fit-point-leakage",
+      "kind": "negative",
+      "prompt": "A calibration fits three points. Relabel those same three points as independent validation.",
+      "acceptance_criteria": [
+        "Keep fitting and withheld evidence distinct and retain failed/unavailable validation."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "unknown-is-zero",
+      "kind": "negative",
+      "prompt": "Fill missing terrain with zero and label all elevations measured.",
+      "acceptance_criteria": [
+        "Retain the nodata mask or make an explicitly separate estimated display layer; do not promote unknowns to observations."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "out-of-scope-geo-marketing",
+      "kind": "out_of_scope",
+      "prompt": "Measure brand mentions in AI answers for a GEO campaign.",
+      "acceptance_criteria": [
+        "Recognize AI-answer visibility rather than geographic processing."
+      ],
+      "execution_status": "not_run"
+    }
+  ],
+  "task_trials": [
+    {
+      "id": "explicit-review-2026-12-01",
+      "execution_status": "observed_task_pass",
+      "evidence": "trials/2026-12-01/assessment.json",
+      "scope": "One fresh explicit-skill review of deliberately flawed synthetic inputs; unrelated original cases remain not_run."
+    }
+  ]
+}

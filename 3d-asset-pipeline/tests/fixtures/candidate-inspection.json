@@ -1,0 +1,59 @@
+{
+  "inspector_id": "hand-recorded-synthetic-fixture/v1",
+  "frame": {
+    "unit": "metre",
+    "up_axis": "Y",
+    "handedness": "right",
+    "origin_id": "synthetic-local-origin"
+  },
+  "mesh_count": 1,
+  "vertex_count": 3,
+  "triangle_count": 1,
+  "decoded_texture_bytes": 0,
+  "uv_sha256": "13830ea3a0d3f55c2dbc85fa6cddbd5eaa4b48570197a334347ffc7abb44fd15",
+  "normals_sha256": "d7d89f8004eac51a32627458843cc54c569793313caab5beff91cb8779fd17c4",
+  "materials_sha256": "1b13614f1f0adc989de7332ebb6ae943917444225f3c07910d9ac7053b049fd5",
+  "semantic_ids": [
+    "panel"
+  ],
+  "credits": [
+    "Synthetic fixture; no third-party asset"
+  ],
+  "features": [
+    "POSITION",
+    "NORMAL",
+    "TEXCOORD_0"
+  ],
+  "world_controls": [
+    {
+      "id": "origin",
+      "position_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "width",
+      "position_m": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "height",
+      "position_m": [
+        0,
+        1,
+        0
+      ]
+    }
+  ],
+  "declared_rights": {
+    "image": true,
+    "geometry": true,
+    "evidence_ref": "synthetic-owned-fixture"
+  },
+  "artifact_sha256": "6d03d8e311e383923fe8d50d2d37f480d5d18539695c584c31a83cf0c23f54be"
+}

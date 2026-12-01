@@ -1,0 +1,17 @@
+{
+  "LICENSE": "da8e7b98c9f5547396031dd15ffe7a820eb8c2b9e4d1b32c9eb69bbc0d2c5af4",
+  "SKILL.md": "fe34a46fb21257d69076a39b01d627c2a6afaf670f2d0729f5304c753782506a",
+  "agents/openai.yaml": "076d3e2c125abab49752abda272fdd4500f9c6a2f0394a93332d53ce80ae0fc1",
+  "assets/spatial-record.md": "0ce01212266bcb03a0af41d004283618628fa4615c4cbcfa6c4f7967f22e05aa",
+  "references/checker.md": "0f260bc8a946b0ce34e52936d49e51c838a239ec68394fcc6bbc6081b0a3a7e1",
+  "references/method.md": "3db37686646e953375ecefd393339d492344122871a9e87f338c32a92d436e96",
+  "references/worked-examples.md": "c8020c022f3c15e6bb8dfca55e77a81058934362004932a3c238a4e01bc1b86b",
+  "scripts/check_controls.py": "61fe56dca8b9e3255169af10c2195772752790c0ab7bddfeb0fba78b1fdc463c",
+  "tests/cases.json": "7dfe1dd00733fc7e11d1847a61fcf0afd49dadaaeb52ade94ede76db63986b28",
+  "tests/fixtures/route-candidate.json": "8daf92ee3f7276db3fc3424e7aa5838ae25468a61fdd70fc2554f13698a36743",
+  "tests/fixtures/route-controls.json": "610112b79f68e6e0212d61a8a9683b3e2f90cfa4e59fecafba0d1b5e2c6ca17f",
+  "tests/fixtures/terrain-candidate.json": "7af7afd99dbaa810b7f45dbd49222ff83d49c74a8036a2916ce40a15e5efc258",
+  "tests/fixtures/terrain-controls.json": "da366c93b46857f1f8dee76e335a312ca0af5efd9b8880588a60e713a248cbca",
+  "tests/observations-2026-12-01.md": "bb3bc9e9762c6b5fd05a39deb7e8f32a07325cb8b39b7ff84dd0ed2d6d63eedb",
+  "tests/test_controls.py": "dc0692d52786792a1d8540d753f9a0b3c746c8a02d7237939da5ffb81715d763"
+}

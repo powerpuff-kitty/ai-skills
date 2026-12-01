@@ -1,0 +1,127 @@
+{
+  "snapshot": "b25015d82af98ccb1d11dc4da6821f9cac004f7f",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "cases": [
+    {
+      "name": "localization-method-array",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-B",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/source/localization-engineering/scripts/check_catalogue.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/data-language/repro-cases/localization-method-array.json"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/localization-engineering/scripts/check_catalogue.py\", line 194, in <module>\n    sys.exit(main())\n             ^^^^^^\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/localization-engineering/scripts/check_catalogue.py\", line 185, in main\n    result = check(read_json(args.catalogue))\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/localization-engineering/scripts/check_catalogue.py\", line 148, in check\n    if target.get(\"method\") not in {\"authored\", \"machine-assisted\", \"imported\"}:\n       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTypeError: unhashable type: 'list'\n"
+    },
+    {
+      "name": "translation-kind-array",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-B",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/source/document-translation/scripts/check_alignment.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/data-language/repro-cases/translation-kind-array/manifest.json"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/document-translation/scripts/check_alignment.py\", line 226, in <module>\n    sys.exit(main())\n             ^^^^^^\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/document-translation/scripts/check_alignment.py\", line 217, in main\n    result = check(args.manifest)\n             ^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/document-translation/scripts/check_alignment.py\", line 163, in check\n    if segment.get(\"kind\") not in {\"heading\", \"paragraph\", \"table\", \"caption\", \"footnote\", \"list\"}:\n       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTypeError: unhashable type: 'list'\n"
+    },
+    {
+      "name": "model-observed-status-array",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-B",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/source/model-evaluation/scripts/evaluate_results.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/source/model-evaluation/tests/fixtures/suite.json",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/data-language/repro-cases/model-observed-status-array.json"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/model-evaluation/scripts/evaluate_results.py\", line 263, in <module>\n    sys.exit(main())\n             ^^^^^^\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/model-evaluation/scripts/evaluate_results.py\", line 254, in main\n    result = evaluate(read_json(args.suite), [read_json(path) for path in args.runs])\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/272a711f8ecb/domain-skills-review/source/model-evaluation/scripts/evaluate_results.py\", line 192, in evaluate\n    if status not in OUTCOMES:\n       ^^^^^^^^^^^^^^^^^^^^^^\nTypeError: unhashable type: 'list'\n"
+    },
+    {
+      "name": "localization-engineering-deep-json",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-B",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/source/localization-engineering/scripts/check_catalogue.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/data-language/repro-cases/deep-json.json"
+      ],
+      "exit_code": 2,
+      "stdout": "{\n  \"status\": \"unavailable\",\n  \"reason\": \"source_locale must be a nonempty string\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "name": "document-translation-deep-json",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-B",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/source/document-translation/scripts/check_alignment.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/data-language/repro-cases/deep-json.json"
+      ],
+      "exit_code": 2,
+      "stdout": "{\n  \"status\": \"unavailable\",\n  \"reason\": \"document_id must be a nonempty string\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "name": "model-evaluation-deep-json",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-B",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/source/model-evaluation/scripts/evaluate_results.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/data-language/repro-cases/deep-json.json",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/source/model-evaluation/tests/fixtures/baseline.json"
+      ],
+      "exit_code": 2,
+      "stdout": "{\n  \"status\": \"unavailable\",\n  \"reason\": \"dataset_id must be a nonempty string\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "name": "spatial-large-integer-residual",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-B",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/source/geospatial-processing/scripts/check_controls.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/data-language/repro-cases/spatial-controls.json",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/data-language/repro-cases/spatial-candidate.json"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"candidate_sha256\": \"e6ed446812399c1b90ed2df0005ff21df2c78b1dc8399fdb29ff261f43471fd7\", \"control_source\": \"synthetic-independent-control-set-v1\", \"controls_sha256\": \"fb7437cc93ace3a53c4707ccdfddb02134739d8ca6962ba2bca850872c6b20ed\", \"failures\": [], \"points\": [{\"axis_errors\": [0.0, 0.0], \"id\": \"p\", \"status\": \"pass\"}], \"scope\": \"Supplied control IDs and per-axis residuals in one declared frame only; no CRS transformation, control independence, full coverage or survey certification.\", \"status\": \"pass\"}\n",
+      "stderr": ""
+    }
+  ],
+  "local_links": [
+    {
+      "package": "source-ingestion",
+      "local_links_checked": 9,
+      "errors": []
+    },
+    {
+      "package": "geospatial-processing",
+      "local_links_checked": 9,
+      "errors": []
+    },
+    {
+      "package": "localization-engineering",
+      "local_links_checked": 7,
+      "errors": []
+    },
+    {
+      "package": "document-translation",
+      "local_links_checked": 7,
+      "errors": []
+    },
+    {
+      "package": "model-evaluation",
+      "local_links_checked": 7,
+      "errors": []
+    }
+  ]
+}

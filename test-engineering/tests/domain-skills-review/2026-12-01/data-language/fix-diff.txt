@@ -1,0 +1,251 @@
+--- original/document-translation/scripts/check_alignment.py
++++ fixed/document-translation/scripts/check_alignment.py
+@@ -160,7 +160,8 @@
+             errors.append(key + ": duplicate source segment id")
+         source_ids.append(key)
+         source_text = text(segment.get("text"), "source text")
+-        if segment.get("kind") not in {"heading", "paragraph", "table", "caption", "footnote", "list"}:
++        kind = text(segment.get("kind"), "source segment kind")
++        if kind not in {"heading", "paragraph", "table", "caption", "footnote", "list"}:
+             raise InputError("unsupported source segment kind")
+         anchor = obj(segment.get("anchor"), "segment anchor")
+         if "page" not in anchor and "locator" not in anchor:
+@@ -216,6 +217,8 @@
+     try:
+         result = check(args.manifest)
+         code = 0 if result["status"] == "pass" else 1
++    except RecursionError:
++        result, code = {"status": "unavailable", "reason": "evidence nesting exceeds supported depth"}, 2
+     except (ValueError, OSError, UnicodeError) as exc:
+         result, code = {"status": "unavailable", "reason": str(exc)}, 2
+     print(json.dumps(result, ensure_ascii=False, indent=2, allow_nan=False))
+
+--- original/document-translation/tests/test_alignment.py
++++ fixed/document-translation/tests/test_alignment.py
+@@ -110,6 +110,34 @@
+         with self.assertRaises(CHECK.InputError):
+             CHECK.check(self.manifest_path)
+ 
++    def test_cli_malformed_segment_kind_is_unavailable(self):
++        extraction = self.read("extraction")
++        script = ROOT / "scripts/check_alignment.py"
++        for value in ([], {}, True, None, 7, "unsupported"):
++            with self.subTest(value=value):
++                extraction["segments"][0]["kind"] = value
++                self.write_json("extraction", extraction)
++                with self.assertRaises(CHECK.InputError):
++                    CHECK.check(self.manifest_path)
++                result = subprocess.run([sys.executable, "-I", str(script), str(self.manifest_path)], text=True, capture_output=True)
++                self.assertEqual(result.returncode, 2, result.stderr)
++                output = json.loads(result.stdout)
++                self.assertEqual(output["status"], "unavailable")
++                self.assertIn("kind", output["reason"])
++                self.assertNotIn("Traceback", result.stderr)
++
++    def test_cli_excessive_nested_artifact_is_unavailable(self):
++        path = self.base / self.manifest["extraction"]["path"]
++        path.write_text('{"format_version":1,"unused":' + "[" * 10000 + "0" + "]" * 10000 + "}", encoding="utf-8")
++        self.manifest["extraction"]["sha256"] = hashlib.sha256(path.read_bytes()).hexdigest()
++        self.manifest_path.write_text(json.dumps(self.manifest), encoding="utf-8")
++        result = subprocess.run([sys.executable, "-I", str(ROOT / "scripts/check_alignment.py"), str(self.manifest_path)], text=True, capture_output=True)
++        self.assertEqual(result.returncode, 2, result.stderr)
++        output = json.loads(result.stdout)
++        self.assertEqual(output["status"], "unavailable")
++        self.assertIn("nesting", output["reason"])
++        self.assertNotIn("Traceback", result.stderr)
++
+     def test_cli_missing_artifact_is_not_a_success(self):
+         (self.base / "source.txt").unlink()
+         result = subprocess.run([sys.executable, "-I", str(ROOT / "scripts/check_alignment.py"), str(self.manifest_path)], text=True, capture_output=True)
+
+--- original/geospatial-processing/references/checker.md
++++ fixed/geospatial-processing/references/checker.md
+@@ -30,7 +30,10 @@
+ array or explicit null for a declared nodata sample. Candidate points have the same
+ ID set and `coordinates`, also numeric or null. Retain null/observed status exactly.
+ At least one actual numeric control is required; nodata-only or empty inputs cannot
+-establish coordinate accuracy. Booleans are not coordinates or tolerances. NaN,
++establish coordinate accuracy. Integer inputs outside ±(2^53−1) are rejected
++before conversion so distinct exact integers cannot round into a false pass.
++Choose a suitable local frame or a precision-preserving tool for larger integers.
++Booleans are not coordinates or tolerances. NaN,
+ infinity, duplicate IDs and dimension mismatches are unavailable input.
+ 
+ Inputs are UTF-8 JSON, at most 1 MiB per file and 10,000 points. Duplicate object
+
+--- original/geospatial-processing/scripts/check_controls.py
++++ fixed/geospatial-processing/scripts/check_controls.py
+@@ -49,6 +49,8 @@
+ def number(value, field):
+     if type(value) not in (int, float):
+         raise ValueError(field + " must be numeric, not boolean")
++    if type(value) is int and abs(value) > 2**53 - 1:
++        raise ValueError(field + " integer is outside the exact floating-point comparison range")
+     try:
+         value = float(value)
+     except OverflowError as error:
+
+--- original/geospatial-processing/tests/test_controls.py
++++ fixed/geospatial-processing/tests/test_controls.py
+@@ -20,6 +20,13 @@
+ 
+ 
+ class ControlTests(unittest.TestCase):
++    def test_large_integer_coordinates_cannot_round_into_a_pass(self):
++        controls, candidate = fixture("route")
++        controls["points"][0]["expected"][0] = 9007199254740992
++        candidate["points"][0]["coordinates"][0] = 9007199254740993
++        with self.assertRaisesRegex(ValueError, "exact floating-point"):
++            HELPER.assess(controls, candidate)
++
+     def test_terrain_and_route_controls_pass(self):
+         for stem in ("terrain", "route"):
+             with self.subTest(stem=stem):
+
+--- original/localization-engineering/scripts/check_catalogue.py
++++ fixed/localization-engineering/scripts/check_catalogue.py
+@@ -145,7 +145,8 @@
+                 errors.append(label + ": interpolation parameters differ")
+             if any(x not in translated for x in protected):
+                 errors.append(label + ": protected token missing")
+-            if target.get("method") not in {"authored", "machine-assisted", "imported"}:
++            method = text(target.get("method"), "translation method")
++            if method not in {"authored", "machine-assisted", "imported"}:
+                 raise InputError("unsupported translation method")
+             review = object_value(target.get("review"), "review")
+             if review.get("status") == "draft":
+@@ -184,6 +185,8 @@
+     try:
+         result = check(read_json(args.catalogue))
+         code = 0 if result["status"] == "pass" else 1
++    except RecursionError:
++        result, code = {"status": "unavailable", "reason": "evidence nesting exceeds supported depth"}, 2
+     except (ValueError, OSError, UnicodeError) as exc:
+         result, code = {"status": "unavailable", "reason": str(exc)}, 2
+     print(json.dumps(result, ensure_ascii=False, indent=2, allow_nan=False))
+
+--- original/localization-engineering/tests/test_catalogue.py
++++ fixed/localization-engineering/tests/test_catalogue.py
+@@ -78,6 +78,34 @@
+         with self.assertRaises(CHECK.InputError):
+             CHECK.check(self.data)
+ 
++    def test_cli_malformed_translation_method_is_unavailable(self):
++        script = ROOT / "scripts/check_catalogue.py"
++        with tempfile.TemporaryDirectory() as tmp:
++            path = Path(tmp) / "catalogue.json"
++            for value in ([], {}, True, None, 7, "unsupported"):
++                with self.subTest(value=value):
++                    self.data["messages"][0]["targets"][0]["method"] = value
++                    with self.assertRaises(CHECK.InputError):
++                        CHECK.check(self.data)
++                    path.write_text(json.dumps(self.data), encoding="utf-8")
++                    result = subprocess.run([sys.executable, "-I", str(script), str(path)], capture_output=True, text=True)
++                    self.assertEqual(result.returncode, 2, result.stderr)
++                    output = json.loads(result.stdout)
++                    self.assertEqual(output["status"], "unavailable")
++                    self.assertIn("method", output["reason"])
++                    self.assertNotIn("Traceback", result.stderr)
++
++    def test_cli_excessive_json_nesting_is_unavailable(self):
++        with tempfile.TemporaryDirectory() as tmp:
++            path = Path(tmp) / "nested.json"
++            path.write_text('{"format_version":1,"unused":' + "[" * 10000 + "0" + "]" * 10000 + "}", encoding="utf-8")
++            result = subprocess.run([sys.executable, "-I", str(ROOT / "scripts/check_catalogue.py"), str(path)], capture_output=True, text=True)
++            self.assertEqual(result.returncode, 2, result.stderr)
++            output = json.loads(result.stdout)
++            self.assertEqual(output["status"], "unavailable")
++            self.assertIn("nesting", output["reason"])
++            self.assertNotIn("Traceback", result.stderr)
++
+     def test_cli_statuses_and_duplicate_json_key(self):
+         script = ROOT / "scripts/check_catalogue.py"
+         valid = subprocess.run([sys.executable, "-I", str(script), str(FIXTURE)], capture_output=True, text=True)
+
+--- original/model-evaluation/scripts/evaluate_results.py
++++ fixed/model-evaluation/scripts/evaluate_results.py
+@@ -136,9 +136,11 @@
+             raise InputError("duplicate case id")
+         if "input" not in case:
+             raise InputError("case input is missing")
+-        if case.get("kind") not in {"facts", "classification"}:
++        kind = text(case.get("kind"), "case kind")
++        if kind not in {"facts", "classification"}:
+             raise InputError("unsupported case kind")
+-        if case.get("expected_status") not in OUTCOMES:
++        expected_status = text(case.get("expected_status"), "expected_status")
++        if expected_status not in OUTCOMES:
+             raise InputError("unsupported expected_status")
+         if case["expected_status"] == "success":
+             output = case.get("expected_output")
+@@ -188,7 +190,7 @@
+             seen.add(key)
+             if hash_value(observation.get("input_sha256"), "input_sha256") != inputs[key]:
+                 raise InputError("observation is bound to a different input")
+-            status = observation.get("status")
++            status = text(observation.get("status"), "observed status")
+             if status not in OUTCOMES:
+                 raise InputError("unsupported observed status")
+             case = expected[key]
+@@ -253,6 +255,8 @@
+     try:
+         result = evaluate(read_json(args.suite), [read_json(path) for path in args.runs])
+         code = {"pass": 0, "fail": 1, "unavailable": 2}[result["status"]]
++    except RecursionError:
++        result, code = {"status": "unavailable", "reason": "evidence nesting exceeds supported depth"}, 2
+     except (ValueError, OSError, UnicodeError) as exc:
+         result, code = {"status": "unavailable", "reason": str(exc)}, 2
+     print(json.dumps(result, ensure_ascii=False, indent=2, allow_nan=False))
+
+--- original/model-evaluation/tests/test_evaluation.py
++++ fixed/model-evaluation/tests/test_evaluation.py
+@@ -121,6 +121,49 @@
+             with self.assertRaises(CHECK.InputError):
+                 CHECK.read_json(path)
+ 
++    def assert_cli_invalid_enum(self, location, field):
++        script = ROOT / "scripts/evaluate_results.py"
++        with tempfile.TemporaryDirectory() as tmp:
++            suite_path, run_path = Path(tmp) / "suite.json", Path(tmp) / "run.json"
++            for value in ([], {}, True, None, 7, "unsupported"):
++                with self.subTest(location=location, field=field, value=value):
++                    suite, run = copy.deepcopy(self.suite), copy.deepcopy(self.run)
++                    target = suite["cases"][0] if location == "suite" else run["observations"][0]
++                    target[field] = value
++                    run["suite_sha256"] = CHECK.digest(suite)
++                    with self.assertRaises(CHECK.InputError):
++                        CHECK.evaluate(suite, [run])
++                    suite_path.write_text(json.dumps(suite), encoding="utf-8")
++                    run_path.write_text(json.dumps(run), encoding="utf-8")
++                    result = subprocess.run([sys.executable, "-I", str(script), str(suite_path), str(run_path)], capture_output=True, text=True)
++                    self.assertEqual(result.returncode, 2, result.stderr)
++                    output = json.loads(result.stdout)
++                    self.assertEqual(output["status"], "unavailable")
++                    self.assertIn(field, output["reason"])
++                    self.assertNotIn("Traceback", result.stderr)
++
++    def test_cli_malformed_case_kind_is_unavailable(self):
++        self.assert_cli_invalid_enum("suite", "kind")
++
++    def test_cli_malformed_expected_status_is_unavailable(self):
++        self.assert_cli_invalid_enum("suite", "expected_status")
++
++    def test_cli_malformed_observed_status_is_unavailable(self):
++        self.assert_cli_invalid_enum("run", "status")
++
++    def test_cli_excessive_json_nesting_is_unavailable(self):
++        with tempfile.TemporaryDirectory() as tmp:
++            path = Path(tmp) / "nested.json"
++            path.write_text('{"format_version":1,"unused":' + "[" * 10000 + "0" + "]" * 10000 + "}", encoding="utf-8")
++            for suite_path, run_path in ((path, FIXTURE / "baseline.json"), (FIXTURE / "suite.json", path)):
++                with self.subTest(suite=suite_path.name, run=run_path.name):
++                    result = subprocess.run([sys.executable, "-I", str(ROOT / "scripts/evaluate_results.py"), str(suite_path), str(run_path)], capture_output=True, text=True)
++                    self.assertEqual(result.returncode, 2, result.stderr)
++                    output = json.loads(result.stdout)
++                    self.assertEqual(output["status"], "unavailable")
++                    self.assertIn("nesting", output["reason"])
++                    self.assertNotIn("Traceback", result.stderr)
++
+     def test_cli_pass_failure_and_bad_evidence(self):
+         script = ROOT / "scripts/evaluate_results.py"
+         valid = subprocess.run([sys.executable, "-I", str(script), str(FIXTURE / "suite.json"), str(FIXTURE / "baseline.json")], capture_output=True, text=True)

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Simulation"
+  short_description: "Implement deterministic timing, input and gameplay state"
+  default_prompt: "Use $game-simulation to implement and verify the accepted gameplay behavior."

@@ -13,7 +13,7 @@ Give this prompt to an agent with local filesystem and Git access:
 
 ```text
 Install all AI Skills from https://github.com/powerpuff-kitty/ai-skills at source revision
-9800e44bd3b7cb7b9c9fab06ed79e69462f53165 for OpenCode on this machine,
+2e651dedb9f745e16b309178d389bdb662d11de1 for OpenCode on this machine,
 using the effective global OpenCode skills directory.
 
 Inspect a temporary checkout and record its exact revision before installing.
@@ -95,16 +95,22 @@ current root-folder installs do not use those plugin manifests.
 ### Copyable update prompt
 
 Run this on each machine that owns an installation, using an agent with local
-filesystem and Git access. The pin contains the reviewed 65-skill source, including
-`refactoring`, `chart-design` and `pdf-generation`, plus the design/reuse and
-adapter verification improvements. It does not publish a new release or update a
-CLI's embedded snapshot. Replace the full SHA deliberately for a later update.
+filesystem and Git access. The pin contains the reviewed 75-skill source: ten new
+packages plus strengthened testing, native delivery, release, performance,
+refactoring/reuse, project-memory/documentation, interactive chart and PDF
+procedures. The [implementation evidence](test-engineering/tests/domain-skills-review/2026-12-01/README.md)
+records actual helper checks, task trials, independent reviews and remaining
+browser, native-host and complex-script limits. It does not publish a new release
+or update a CLI's embedded snapshot. Replace the full SHA deliberately for a later
+update.
 
 ```text
 Update the AI Skills already imported on this machine from
 https://github.com/powerpuff-kitty/ai-skills to source revision
-9800e44bd3b7cb7b9c9fab06ed79e69462f53165, and add refactoring, chart-design and pdf-generation
-in the same intended host/scope.
+2e651dedb9f745e16b309178d389bdb662d11de1, and add these ten new skills in the same intended
+host/scope: source-ingestion, geospatial-processing, localization-engineering,
+model-evaluation, procedural-graphics, 3d-asset-pipeline, document-translation,
+realtime-audio, game-simulation and domain-operations.
 
 Inspect the existing installation locations, host, ownership/manager and recorded
 source revision first. Preserve the current project/global scope and inspect
@@ -197,8 +203,18 @@ the new names in its embedded snapshot, add them explicitly to the same target:
 
 ```sh
 ah skills list
-ah skills install --target /path/to/project/.opencode/skills --skill chart-design --skill pdf-generation --dry-run
-ah skills install --target /path/to/project/.opencode/skills --skill chart-design --skill pdf-generation
+ah skills install --target /path/to/project/.opencode/skills \
+  --skill source-ingestion --skill geospatial-processing \
+  --skill localization-engineering --skill model-evaluation \
+  --skill procedural-graphics --skill 3d-asset-pipeline \
+  --skill document-translation --skill realtime-audio \
+  --skill game-simulation --skill domain-operations --dry-run
+ah skills install --target /path/to/project/.opencode/skills \
+  --skill source-ingestion --skill geospatial-processing \
+  --skill localization-engineering --skill model-evaluation \
+  --skill procedural-graphics --skill 3d-asset-pipeline \
+  --skill document-translation --skill realtime-audio \
+  --skill game-simulation --skill domain-operations
 ah skills status --target /path/to/project/.opencode/skills
 ```
 

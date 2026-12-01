@@ -1,0 +1,9 @@
+{
+  "exit_code": 1,
+  "result": {
+    "status": "fail",
+    "reason": "semantic_ids changed in a preservation-only round trip"
+  },
+  "stderr": "",
+  "helper_sha256": "7e3121ab378f6fe7593419e1564a1781aab81a8c6846dbe29fd66e83609704bf"
+}

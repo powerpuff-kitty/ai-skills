@@ -1,0 +1,242 @@
+COMMAND: /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 /workspace/scratch/272a711f8ecb/ai-skills/procedural-graphics/scripts/check_rgba_tiles.py /workspace/scratch/272a711f8ecb/domain-skills-trials/procedural-graphics/input/manifest.json
+EXIT CODE: 1
+STDOUT:
+{
+  "status": "fail",
+  "reason": "Decoded pixels differ, including alpha or tile boundaries"
+}
+
+STDERR:
+
+BYTE INSPECTION:
+{
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "inspection": "Independent row-major assembly and exact byte comparison; coordinates are zero-based.",
+  "file_measurements": {
+    "left.rgba": {
+      "bytes": 24,
+      "sha256": "499838b759498414aee5f13c1901ed456272b6fad38116cbd40b882e1a16589d"
+    },
+    "manifest.json": {
+      "bytes": 1509,
+      "sha256": "c3224a8b7b4e324c27b7465be834b8e745c18a461634175a571dc60e95a11462"
+    },
+    "recipe.json": {
+      "bytes": 73,
+      "sha256": "987a95b48fdab9197fc15d0e74fce8e79414f28df9a0eb72262167dafb934597"
+    },
+    "reference.rgba": {
+      "bytes": 48,
+      "sha256": "1db494b4e9781c5e422f4ab27ffd36b235ee27514ee00206e8ec4b80c87addc5"
+    },
+    "right.rgba": {
+      "bytes": 24,
+      "sha256": "d874c1b068a1a2882f85b280c5d60e40b6739d71c0b468949807a93b42ee8825"
+    }
+  },
+  "coverage_counts": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "coverage_exactly_once": true,
+  "reference_rows_rgba": [
+    [
+      [
+        0,
+        0,
+        0,
+        64
+      ],
+      [
+        40,
+        0,
+        20,
+        114
+      ],
+      [
+        80,
+        0,
+        40,
+        164
+      ],
+      [
+        120,
+        0,
+        60,
+        214
+      ]
+    ],
+    [
+      [
+        0,
+        60,
+        20,
+        64
+      ],
+      [
+        40,
+        60,
+        40,
+        114
+      ],
+      [
+        80,
+        60,
+        60,
+        164
+      ],
+      [
+        120,
+        60,
+        80,
+        214
+      ]
+    ],
+    [
+      [
+        0,
+        120,
+        40,
+        64
+      ],
+      [
+        40,
+        120,
+        60,
+        114
+      ],
+      [
+        80,
+        120,
+        80,
+        164
+      ],
+      [
+        120,
+        120,
+        100,
+        214
+      ]
+    ]
+  ],
+  "assembled_rows_rgba": [
+    [
+      [
+        0,
+        0,
+        0,
+        64
+      ],
+      [
+        40,
+        0,
+        20,
+        114
+      ],
+      [
+        80,
+        0,
+        40,
+        0
+      ],
+      [
+        120,
+        0,
+        60,
+        214
+      ]
+    ],
+    [
+      [
+        0,
+        60,
+        20,
+        64
+      ],
+      [
+        40,
+        60,
+        40,
+        114
+      ],
+      [
+        80,
+        60,
+        60,
+        164
+      ],
+      [
+        120,
+        60,
+        80,
+        214
+      ]
+    ],
+    [
+      [
+        0,
+        120,
+        40,
+        64
+      ],
+      [
+        40,
+        120,
+        60,
+        114
+      ],
+      [
+        80,
+        120,
+        80,
+        164
+      ],
+      [
+        120,
+        120,
+        100,
+        214
+      ]
+    ]
+  ],
+  "differing_bytes": 1,
+  "differing_pixels": 1,
+  "differences": [
+    {
+      "x": 2,
+      "y": 0,
+      "reference_rgba": [
+        80,
+        0,
+        40,
+        164
+      ],
+      "assembled_rgba": [
+        80,
+        0,
+        40,
+        0
+      ],
+      "differing_channels": [
+        "A"
+      ]
+    }
+  ],
+  "assembled_sha256": "8180998439dd1ae04987dde09dd7b2af3267ff10493cfa67170a3649cc093b1e",
+  "reference_sha256": "1db494b4e9781c5e422f4ab27ffd36b235ee27514ee00206e8ec4b80c87addc5",
+  "maximum_absolute_channel_difference": 164,
+  "performed_visual_inspection": false,
+  "performed_renderer_execution": false,
+  "performed_container_decode": false
+}

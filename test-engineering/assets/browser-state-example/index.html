@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Browser recovery example</title>
+<style>
+body{font:18px/1.5 system-ui,sans-serif;margin:0;background:#f6f7fa;color:#19243a}main{max-width:42rem;margin:auto;padding:1.5rem}label{display:block;margin-block:1rem .25rem}textarea,select,button{font:inherit;max-width:100%;padding:.55rem;border:1px solid #536078;border-radius:.25rem;box-sizing:border-box}textarea{width:100%;min-height:8rem}button{background:#173e70;color:white;margin-block:.6rem;cursor:pointer}button:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #a34a00;outline-offset:3px}[role=status]{min-height:1.5em}h1{line-height:1.2}small{display:block}button[hidden]{display:none}
+</style>
+<main>
+  <h1 id="heading">Draft recovery</h1>
+  <p>This synthetic fixture keeps an editable draft while language requests complete, fail or arrive out of order.</p>
+  <label for="locale">Language</label>
+  <select id="locale"><option value="en">English</option><option value="fr">Français</option><option value="ar">العربية</option></select>
+  <p id="language-status" role="status">English ready</p>
+  <button id="retry" hidden>Retry language</button>
+  <label id="draft-label" for="draft">Your draft</label>
+  <textarea id="draft"></textarea>
+  <button id="save">Save draft locally</button>
+  <p id="draft-status" role="status">Restoring saved draft…</p>
+  <small>Data stays in this browser's storage. These sample strings are not a linguistic review.</small>
+</main>
+<script src="app.js"></script>
+</html>

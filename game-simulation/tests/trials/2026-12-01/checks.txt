@@ -1,0 +1,126 @@
+$ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -I /workspace/scratch/272a711f8ecb/ai-skills/game-simulation/scripts/check_replay_traces.py /workspace/scratch/272a711f8ecb/domain-skills-trials/game-simulation/input/manifest.json
+{
+  "status": "fail",
+  "reason": "Final state differs from independent accepted expectation"
+}
+exit_code: 1
+
+Independent artifact reconciliation:
+{
+  "method": "Read-only independent reconciliation of supplied artifacts; no simulation executed",
+  "artifact_hashes": [
+    {
+      "path": "input.json",
+      "actual_sha256": "f8838c63300566650929d82bdfbdf26a66b1b1a53ffafa261f2d346c344aee8c",
+      "recorded_sha256_matches": true
+    },
+    {
+      "path": "steady.json",
+      "actual_sha256": "e47ccbab0072a05fec426287bee16a4ac9d1e978236dc6d9bfa8edfdf15564f9",
+      "recorded_sha256_matches": true
+    },
+    {
+      "path": "jitter.json",
+      "actual_sha256": "9ff27af834c9f85fd77176bd036ba6f07e9ea62c228f3190ea7ce3cdaa5e965e",
+      "recorded_sha256_matches": true
+    }
+  ],
+  "contract": {
+    "simulation_hz": 60,
+    "seed": 42,
+    "build_id": "hand-recorded-synthetic-v1",
+    "accepted_final_state": {
+      "x": 2,
+      "ammo": 2,
+      "alive": true
+    },
+    "durable_reward_keys": [
+      "first-finish"
+    ]
+  },
+  "accepted_edges": {
+    "jump-1": 0,
+    "fire-1": 2
+  },
+  "runs": [
+    {
+      "run_id": "steady",
+      "render_cadence_label": "16/16/16ms",
+      "declared_environment_matches_contract": true,
+      "input_sha256_matches_manifest": true,
+      "global_steps": [
+        0,
+        1,
+        2
+      ],
+      "consecutive_global_steps_from_zero": true,
+      "observed_edges": [
+        {
+          "id": "jump-1",
+          "step": 0
+        },
+        {
+          "id": "fire-1",
+          "step": 2
+        }
+      ],
+      "accepted_edges_consumed_exactly_once_at_accepted_step": true,
+      "durable_reward_counts": {
+        "first-finish": 1
+      },
+      "durable_reward_contract_matches": true,
+      "recorded_final_state": {
+        "x": 3,
+        "ammo": 2,
+        "alive": true
+      },
+      "accepted_final_state_matches": false,
+      "final_state_differences": {
+        "x": {
+          "accepted": 2,
+          "recorded": 3
+        }
+      }
+    },
+    {
+      "run_id": "jitter",
+      "render_cadence_label": "8/40ms",
+      "declared_environment_matches_contract": true,
+      "input_sha256_matches_manifest": true,
+      "global_steps": [
+        0,
+        1,
+        2
+      ],
+      "consecutive_global_steps_from_zero": true,
+      "observed_edges": [
+        {
+          "id": "jump-1",
+          "step": 0
+        },
+        {
+          "id": "fire-1",
+          "step": 2
+        }
+      ],
+      "accepted_edges_consumed_exactly_once_at_accepted_step": true,
+      "durable_reward_counts": {
+        "first-finish": 1
+      },
+      "durable_reward_contract_matches": true,
+      "recorded_final_state": {
+        "x": 3,
+        "ammo": 2,
+        "alive": true
+      },
+      "accepted_final_state_matches": false,
+      "final_state_differences": {
+        "x": {
+          "accepted": 2,
+          "recorded": 3
+        }
+      }
+    }
+  ],
+  "exact_canonical_state_sequences_match": true
+}

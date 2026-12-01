@@ -1,0 +1,29 @@
+{
+  "format_version": 1,
+  "frame": "route-local-v1",
+  "axis_order": [
+    "east",
+    "north"
+  ],
+  "units": [
+    "m",
+    "m"
+  ],
+  "vertical_reference": null,
+  "points": [
+    {
+      "id": "west",
+      "coordinates": [
+        25.1,
+        300
+      ]
+    },
+    {
+      "id": "east",
+      "coordinates": [
+        75,
+        349.9
+      ]
+    }
+  ]
+}

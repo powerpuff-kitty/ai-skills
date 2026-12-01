@@ -14,7 +14,7 @@ Required: target repository and intended version/release scope. Optional: releas
 
 ## Context
 
-Read release/versioning docs, manifest/package versions, CI/release workflow, relevant changelog/ADRs, and project permissions. Do not read unrelated product docs unless release notes require them.
+Read release/versioning docs, manifest/package versions, CI/release workflow, relevant changelog/ADRs, and project permissions. Do not read unrelated product docs unless release notes require them. For service/database releases, use the [cloud cutover method](references/cloud-cutover.md) and [cutover record](assets/cutover-record.md) to bind artifacts, configuration, migration ordering and compatible recovery. Carry forward authorization already granted in this task.
 
 ## Procedure
 

@@ -1,0 +1,289 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "snapshot": "/workspace/scratch/272a711f8ecb/domain-skills-review/fixed-graphics",
+  "source_manifest_sha256": "516312cff47eea2d9c074f72fdd51fc848b7312f18751528a1df4f4eeee7b87e",
+  "source_files_verified": 54,
+  "source_sha256": {
+    "3d-asset-pipeline/LICENSE": "da8e7b98c9f5547396031dd15ffe7a820eb8c2b9e4d1b32c9eb69bbc0d2c5af4",
+    "3d-asset-pipeline/SKILL.md": "1c560ab44405a8b01af4cdd3526e652674432292228fd1768d1603a3015a04e1",
+    "3d-asset-pipeline/agents/openai.yaml": "0646b0506d07beccfc5f82d8b436435c84751f290db30c83ff025d958a63e93d",
+    "3d-asset-pipeline/assets/asset-record.md": "c2661acd505c396d50bd52e62695dc8ed4c2b64cb62924ef88e6851c01571bbd",
+    "3d-asset-pipeline/references/preparation-and-exchange.md": "532d39b0385ee1f388259fdb38754a7778ef6771ad051f2ce692379453b76dd0",
+    "3d-asset-pipeline/references/worked-cases.md": "987d9b044bcde131cfd5a1c1e3642d73bf1b0ee16aec97503b45858b3147e8ed",
+    "3d-asset-pipeline/scripts/check_asset_records.py": "7e3121ab378f6fe7593419e1564a1781aab81a8c6846dbe29fd66e83609704bf",
+    "3d-asset-pipeline/tests/cases.json": "077b232ea854f4a8f9a154fd81c248015983f34f74e7335c61441c2af8cbce47",
+    "3d-asset-pipeline/tests/fixtures/candidate-inspection.json": "01af28d1bda1cd13b8e5576de9cf5dea614e12371e0cafa8d05761c773755c10",
+    "3d-asset-pipeline/tests/fixtures/candidate.obj": "6d03d8e311e383923fe8d50d2d37f480d5d18539695c584c31a83cf0c23f54be",
+    "3d-asset-pipeline/tests/fixtures/manifest.json": "39e4d8875ede338bc2c8145907f3bd7ff77e5d768afa88754493259cc3ea4e55",
+    "3d-asset-pipeline/tests/fixtures/source-inspection.json": "ece0a107683c0f68ad0f50cba92a98a8c3d3588453e764f44e4f04bb5b86fce2",
+    "3d-asset-pipeline/tests/fixtures/source.obj": "0c84975d001dc7bcc41b57e5c53a8b1991d1996adce112690c0ec839d847cb63",
+    "3d-asset-pipeline/tests/test_evidence.py": "042a5483864ce7cb6937a0306d37aeef85055b9099275dfbdd16149770db96f8",
+    "game-simulation/LICENSE": "da8e7b98c9f5547396031dd15ffe7a820eb8c2b9e4d1b32c9eb69bbc0d2c5af4",
+    "game-simulation/SKILL.md": "065c0e5538563ca988796b28397e0444f5379517e70c198325234b50f09a2bff",
+    "game-simulation/agents/openai.yaml": "f4c9fa11af0c2069891a69515161a9fd85aa8c2345080b79b2a8f1b860479523",
+    "game-simulation/assets/simulation-record.md": "2eaf64b09185942fb7d1a73c2b4ed71f6e6933157f3949d68ffe033797350a0a",
+    "game-simulation/references/simulation-and-recovery.md": "7b9eac6c4870392df9cf869fec0c4e0b7eb5d530d0397cae116cd1ef703d0e57",
+    "game-simulation/references/worked-cases.md": "41205d62beb51ec58915d09a3abda54687c8d9227ed68ffce727c840cc6de281",
+    "game-simulation/scripts/check_replay_traces.py": "fe6d527400dcc8ecfcdac4a3ac5f1620f7d797663069faeb163e179dbddc304f",
+    "game-simulation/tests/cases.json": "1988b5e5590708e3ba242770470174a8c0ccc451ab543ab6d0ce26bc46b57cc9",
+    "game-simulation/tests/fixtures/input.json": "f8838c63300566650929d82bdfbdf26a66b1b1a53ffafa261f2d346c344aee8c",
+    "game-simulation/tests/fixtures/jitter.json": "dec6fcd05a6951d9c35b6ec422d94cf05567cec73c05f03b3a04e83e6a1957cc",
+    "game-simulation/tests/fixtures/manifest.json": "c480667693ee1df47b96c773c2447b570dac4b0190a2ab13d74fd962bc9a19bd",
+    "game-simulation/tests/fixtures/steady.json": "60376b564ac3a906c569339e7eca31e17b9296fe310190f9fa1a8720c88285a1",
+    "game-simulation/tests/test_evidence.py": "6f5eff498df0814bd2f13233281c7b6f0e47b0235df2ec794288327f793fd6e2",
+    "procedural-graphics/LICENSE": "da8e7b98c9f5547396031dd15ffe7a820eb8c2b9e4d1b32c9eb69bbc0d2c5af4",
+    "procedural-graphics/SKILL.md": "bdec201bc412d38d7dcc9d80488d3cbd0e03e71a5f44ef16e70f57f625116518",
+    "procedural-graphics/agents/openai.yaml": "39a59f8d1e3456221542ad490661901c71815e6b511b914ebff41030677ff530",
+    "procedural-graphics/assets/render-record.md": "ecf63cc40beaff06a193a6117be62059ce64cfbc7c2182d5fcf6ac62daff97e9",
+    "procedural-graphics/references/host-lifecycle.md": "869fb9af76e8c46e075827c4e942d3b0f9cae48e54556f4d22fd0b37159d1989",
+    "procedural-graphics/references/rendering-and-export.md": "9e3dbe75595793798310cb0cfe2e4c9800d4f98e01e459fe96d88917d9bd7f52",
+    "procedural-graphics/references/worked-cases.md": "b3e5cda8bf70d1a11ebf150d73db8a8dde333f01e4e0f6008734bfd53ef649b6",
+    "procedural-graphics/scripts/check_rgba_tiles.py": "4f4e1e487c8197af685e55a771bb417ef9806ced5f5d6657c710de17853aa33b",
+    "procedural-graphics/tests/cases.json": "9f6d869fcf92646843dacce7a9907e8825355003158eff1d4d4fee8af8636d1c",
+    "procedural-graphics/tests/fixtures/left.rgba": "499838b759498414aee5f13c1901ed456272b6fad38116cbd40b882e1a16589d",
+    "procedural-graphics/tests/fixtures/manifest.json": "fca1524ffd5e908165e18119654a29f7ea9d682e3a56bc3ae7c6bb31813dec03",
+    "procedural-graphics/tests/fixtures/recipe.json": "987a95b48fdab9197fc15d0e74fce8e79414f28df9a0eb72262167dafb934597",
+    "procedural-graphics/tests/fixtures/reference.rgba": "1db494b4e9781c5e422f4ab27ffd36b235ee27514ee00206e8ec4b80c87addc5",
+    "procedural-graphics/tests/fixtures/right.rgba": "59fc98a17731af67652cb6f7b85fff416124f4e764295440ba2d8b10349b52c6",
+    "procedural-graphics/tests/test_evidence.py": "09fa99b4dfb2187b3ad711cb5ae2d514359fd5a54930da3921db0397959a6f3d",
+    "realtime-audio/LICENSE": "da8e7b98c9f5547396031dd15ffe7a820eb8c2b9e4d1b32c9eb69bbc0d2c5af4",
+    "realtime-audio/SKILL.md": "f0af065a90aef0abe6f1697d8f2de79424420f1a859465210ee44aee03cf21dd",
+    "realtime-audio/agents/openai.yaml": "ef697f28131ceab1cea3bbc1a653fb1b63dcc9d3bb3b8b0d3aeaf99d2dd66cb9",
+    "realtime-audio/assets/audio-record.md": "83fe1476a85af79ff1cab784af8c1b559a4fbae44be83c53a88fe81cc711e93b",
+    "realtime-audio/references/formats-clocks-buffers.md": "e1a6b331fbaa656fff7f1b943b80bbb0087b2516af9c0ffcb033eb0e30abed3c",
+    "realtime-audio/references/lifecycle-and-speech.md": "5b3bc22b15915699a8cdf81697f7ee01fb5774629df560bc682f077933a941ef",
+    "realtime-audio/references/worked-cases.md": "61bb51c4e254647d584c256b5c5e14da196f746834761ea7e74796760422a283",
+    "realtime-audio/scripts/check_pcm_timeline.py": "958e3edeae97fc7e91b6134646e4fec9b6b6b3a36a4dad771e65a53d634542d2",
+    "realtime-audio/tests/cases.json": "fc71070f16c81aebeab8841049b51ee93c98a6bb3f63bd7fa1e874f6f92d9167",
+    "realtime-audio/tests/fixtures/capture.wav": "df5764fd0e893692aa0a5d314db1bd4ca4370e6ec628b3329a3cc52a972e0648",
+    "realtime-audio/tests/fixtures/manifest.json": "9444887fd1244f0d74a748adfc36b81500ab6886e95d6d508124c3556e124bd2",
+    "realtime-audio/tests/test_evidence.py": "268b6be1aedfb2d53f2148be051ae573afc2784061abab36888526a86847db06"
+  },
+  "results": [
+    {
+      "package": "procedural-graphics",
+      "probe": "unaltered-baseline",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "-I",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/fixed-graphics/procedural-graphics/scripts/check_rgba_tiles.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/graphics-operations/probe-artifacts/procedural-graphics/manifest.json"
+      ],
+      "input_sha256": "fca1524ffd5e908165e18119654a29f7ea9d682e3a56bc3ae7c6bb31813dec03",
+      "exit": 0,
+      "stdout": "{\n  \"status\": \"pass\",\n  \"scope\": \"Recorded RGBA8 byte parity and identity\",\n  \"width\": 4,\n  \"height\": 3,\n  \"tiles\": 2,\n  \"rgba_sha256\": \"1db494b4e9781c5e422f4ab27ffd36b235ee27514ee00206e8ec4b80c87addc5\",\n  \"unverified\": [\n    \"actual renderer execution\",\n    \"visual/colorimetric quality\",\n    \"host lifecycle\",\n    \"peak memory\"\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "package": "procedural-graphics",
+      "probe": "nul-path",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "-I",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/fixed-graphics/procedural-graphics/scripts/check_rgba_tiles.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/graphics-operations/probe-artifacts/procedural-graphics/nul-path.json"
+      ],
+      "input_sha256": "93d4b31b1b5ec047bbba4935b16a458b5448d6d88ec7f79b662540e45bbc0ea9",
+      "exit": 1,
+      "stdout": "{\n  \"status\": \"fail\",\n  \"reason\": \"Artifact paths must stay relative to the manifest\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "package": "procedural-graphics",
+      "probe": "large-integer",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "-I",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/fixed-graphics/procedural-graphics/scripts/check_rgba_tiles.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/graphics-operations/probe-artifacts/procedural-graphics/large-integer.json"
+      ],
+      "input_sha256": "207c33029ab9a71085a0a8d8ea62a19b3d09c4f1f1b02ca71b6dcb091d5644c0",
+      "exit": 1,
+      "stdout": "{\n  \"status\": \"fail\",\n  \"reason\": \"Malformed UTF-8 JSON\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "package": "3d-asset-pipeline",
+      "probe": "unaltered-baseline",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "-I",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/fixed-graphics/3d-asset-pipeline/scripts/check_asset_records.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/graphics-operations/probe-artifacts/3d-asset-pipeline/manifest.json"
+      ],
+      "input_sha256": "39e4d8875ede338bc2c8145907f3bd7ff77e5d768afa88754493259cc3ea4e55",
+      "exit": 0,
+      "stdout": "{\n  \"status\": \"pass\",\n  \"scope\": \"Artifact-bound inspection-record consistency\",\n  \"controls\": 3,\n  \"max_control_error_m\": 0.0,\n  \"unverified\": [\n    \"record extraction correctness\",\n    \"format validity\",\n    \"rendered appearance\",\n    \"legal rights\",\n    \"live resource disposal\",\n    \"GPU memory\"\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "package": "3d-asset-pipeline",
+      "probe": "nul-path",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "-I",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/fixed-graphics/3d-asset-pipeline/scripts/check_asset_records.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/graphics-operations/probe-artifacts/3d-asset-pipeline/nul-path.json"
+      ],
+      "input_sha256": "4e42b94926f61a4844375e9e0e5edc5f8a981adc951a93dd283f83605321ab1c",
+      "exit": 1,
+      "stdout": "{\n  \"status\": \"fail\",\n  \"reason\": \"Artifact paths must stay relative to the manifest\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "package": "3d-asset-pipeline",
+      "probe": "large-integer",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "-I",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/fixed-graphics/3d-asset-pipeline/scripts/check_asset_records.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/graphics-operations/probe-artifacts/3d-asset-pipeline/large-integer.json"
+      ],
+      "input_sha256": "207c33029ab9a71085a0a8d8ea62a19b3d09c4f1f1b02ca71b6dcb091d5644c0",
+      "exit": 1,
+      "stdout": "{\n  \"status\": \"fail\",\n  \"reason\": \"Malformed UTF-8 JSON\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "package": "realtime-audio",
+      "probe": "unaltered-baseline",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "-I",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/fixed-graphics/realtime-audio/scripts/check_pcm_timeline.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/graphics-operations/probe-artifacts/realtime-audio/manifest.json"
+      ],
+      "input_sha256": "9444887fd1244f0d74a748adfc36b81500ab6886e95d6d508124c3556e124bd2",
+      "exit": 0,
+      "stdout": "{\n  \"status\": \"pass\",\n  \"scope\": \"PCM16 WAV and recorded single-clock frame accounting\",\n  \"delivered_frames\": 16,\n  \"gap_frames\": 4,\n  \"sample_peak_integer\": 7500,\n  \"rail_samples\": 0,\n  \"max_recorded_arrival_latency_ms\": 3.0,\n  \"unverified\": [\n    \"capture clock truth\",\n    \"real-time scheduling\",\n    \"resampling quality\",\n    \"speech quality\",\n    \"device playback\",\n    \"power\"\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "package": "realtime-audio",
+      "probe": "nul-path",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "-I",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/fixed-graphics/realtime-audio/scripts/check_pcm_timeline.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/graphics-operations/probe-artifacts/realtime-audio/nul-path.json"
+      ],
+      "input_sha256": "bcc28a8584bbf91956a846c1d3efc2f71ebcc53db3ee7fb015c38d0f1ab90b99",
+      "exit": 1,
+      "stdout": "{\n  \"status\": \"fail\",\n  \"reason\": \"Artifact paths must stay relative to the manifest\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "package": "realtime-audio",
+      "probe": "large-integer",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "-I",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/fixed-graphics/realtime-audio/scripts/check_pcm_timeline.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/graphics-operations/probe-artifacts/realtime-audio/large-integer.json"
+      ],
+      "input_sha256": "207c33029ab9a71085a0a8d8ea62a19b3d09c4f1f1b02ca71b6dcb091d5644c0",
+      "exit": 1,
+      "stdout": "{\n  \"status\": \"fail\",\n  \"reason\": \"Malformed UTF-8 JSON\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "package": "game-simulation",
+      "probe": "unaltered-baseline",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "-I",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/fixed-graphics/game-simulation/scripts/check_replay_traces.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/graphics-operations/probe-artifacts/game-simulation/manifest.json"
+      ],
+      "input_sha256": "c480667693ee1df47b96c773c2447b570dac4b0190a2ab13d74fd962bc9a19bd",
+      "exit": 0,
+      "stdout": "{\n  \"status\": \"pass\",\n  \"scope\": \"Recorded replay equality and explicit event/final-state expectations\",\n  \"runs\": 2,\n  \"steps_per_run\": 3,\n  \"edges_per_run\": 2,\n  \"unverified\": [\n    \"engine execution\",\n    \"physics correctness beyond supplied expectations\",\n    \"cross-platform determinism\",\n    \"touch/controller comfort\",\n    \"device frame time\"\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "package": "game-simulation",
+      "probe": "nul-path",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "-I",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/fixed-graphics/game-simulation/scripts/check_replay_traces.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/graphics-operations/probe-artifacts/game-simulation/nul-path.json"
+      ],
+      "input_sha256": "56d936e4a7e0d4900d8b1166ae54aaefe284a297b44d37e56b265595ff0f8f3a",
+      "exit": 1,
+      "stdout": "{\n  \"status\": \"fail\",\n  \"reason\": \"Artifact paths must stay relative to the manifest\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "package": "game-simulation",
+      "probe": "large-integer",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "-I",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/fixed-graphics/game-simulation/scripts/check_replay_traces.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/graphics-operations/probe-artifacts/game-simulation/large-integer.json"
+      ],
+      "input_sha256": "207c33029ab9a71085a0a8d8ea62a19b3d09c4f1f1b02ca71b6dcb091d5644c0",
+      "exit": 1,
+      "stdout": "{\n  \"status\": \"fail\",\n  \"reason\": \"Malformed UTF-8 JSON\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "package": "realtime-audio",
+      "probe": "partial-stereo-frame",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "-I",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/fixed-graphics/realtime-audio/scripts/check_pcm_timeline.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/graphics-operations/probe-artifacts/realtime-audio/partial-stereo-frame.json"
+      ],
+      "input_sha256": "e0ce2f72625db270bbd0a388bc3c94696a2bc53f9d0182894dfbac34bf4bd7d7",
+      "exit": 1,
+      "stdout": "{\n  \"status\": \"fail\",\n  \"reason\": \"WAV data contains a partial frame\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "package": "realtime-audio",
+      "probe": "twelve-bits",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "-I",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/fixed-graphics/realtime-audio/scripts/check_pcm_timeline.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/graphics-operations/probe-artifacts/realtime-audio/twelve-bits.json"
+      ],
+      "input_sha256": "29e74bf727743a1a8f6e6614b9bddcdde58c3f5b48dfa3fbf59b33fba511e1e0",
+      "exit": 2,
+      "stdout": "{\n  \"status\": \"unavailable\",\n  \"reason\": \"Only classic uncompressed 16-bit PCM WAV is supported\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "package": "realtime-audio",
+      "probe": "oversized-fmt-chunk",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "-I",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/fixed-graphics/realtime-audio/scripts/check_pcm_timeline.py",
+        "/workspace/scratch/272a711f8ecb/domain-skills-review/graphics-operations/probe-artifacts/realtime-audio/oversized-fmt-chunk.json"
+      ],
+      "input_sha256": "0b3a4ce5bfe9dd92a1f161834410eabcf8cde3d822b401ae5092c276a7f42cd9",
+      "exit": 1,
+      "stdout": "{\n  \"status\": \"fail\",\n  \"reason\": \"WAV chunk payload is truncated\"\n}\n",
+      "stderr": ""
+    }
+  ]
+}

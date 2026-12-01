@@ -1,6 +1,6 @@
 ---
 name: performance-audit
-description: "Measure performance bottlenecks and scoped reliability/recovery claims in application, API, database, build, or runtime paths using profiling, tracing, benchmarks, metrics, and repository evidence. Use when latency, throughput, resource use, query cost, bundle/build speed, performance regressions, availability indicators or recovery measurements are requested. Use incident-review for retrospective incident analysis."
+description: "Measure performance bottlenecks and scoped reliability/recovery claims in application, API, database, build, or runtime paths using profiling, tracing, benchmarks, metrics, and repository evidence. Use when latency, throughput, resource use, query cost, bundle/build speed, performance regressions, workload-based operating costs, availability indicators or recovery measurements are requested. Use incident-review for retrospective incident analysis."
 ---
 # Performance Audit
 
@@ -19,6 +19,9 @@ Read performance/operations architecture relevant to the measured path, source c
 For requested reliability, restoration or recovery measurements, load the
 [recovery evidence guide](references/recovery-evidence.md). Keep telemetry coverage,
 actual failure tests and owner objectives distinct from a general latency benchmark.
+For infrastructure cost questions, use the [workload/cost method](references/workload-cost.md)
+and [worksheet](assets/workload-cost-template.csv); keep measured use, assumptions,
+dated provider rates and unpriced components separate.
 
 ## Procedure
 

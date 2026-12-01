@@ -1,0 +1,8 @@
+component,period,quantity,unit,input_status,rate,billing_unit,currency,rate_source,verified_at,assumptions,measured_after_change
+client_requests,,,,unknown,,,,,,,
+provider_requests,,,,unknown,,,,,,,
+runtime_compute,,,,unknown,,,,,,,
+database_activity,,,,unknown,,,,,,,
+retained_storage,,,,unknown,,,,,,,
+egress_and_operations,,,,unknown,,,,,,,
+preview_and_recovery,,,,unknown,,,,,,,

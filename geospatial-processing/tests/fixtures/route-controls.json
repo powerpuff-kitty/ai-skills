@@ -1,0 +1,37 @@
+{
+  "format_version": 1,
+  "frame": "route-local-v1",
+  "axis_order": [
+    "east",
+    "north"
+  ],
+  "units": [
+    "m",
+    "m"
+  ],
+  "vertical_reference": null,
+  "control_source": "synthetic-independent-control-set-v1",
+  "fit_ids": [
+    "fit-only-1"
+  ],
+  "axis_tolerances": [
+    0.25,
+    0.25
+  ],
+  "points": [
+    {
+      "id": "west",
+      "expected": [
+        25,
+        300
+      ]
+    },
+    {
+      "id": "east",
+      "expected": [
+        75,
+        350
+      ]
+    }
+  ]
+}

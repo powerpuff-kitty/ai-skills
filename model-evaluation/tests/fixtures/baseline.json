@@ -1,0 +1,64 @@
+{
+  "format_version": 1,
+  "run_id": "synthetic-baseline-1",
+  "fixture_notice": "Manually authored captures; no measured latency or billed provider usage.",
+  "suite_sha256": "8dafab11b93c2b53ffa751cc8190062ef6816a3ebd82662637a30675bce01d71",
+  "configuration": {
+    "provider": "synthetic",
+    "model_id": "authored-fixture",
+    "revision": "fixture-v1",
+    "runtime": "no inference runtime invoked",
+    "prompt_sha256": "bed9d106a95f2a59d183d9c806a79caab7cbf8c237cb81718c66c0d227e74da5",
+    "preprocessing_sha256": "fe74bcba3b0d5cab23990ed7b9e0424797aab21ac3c16c311a2e6e270c4a9ee8"
+  },
+  "configuration_sha256": "ef6399d9228412a3383884c1561a10d63c4d3de4ea7f86dda201c5b95e728a2c",
+  "observations": [
+    {
+      "observation_id": "synthetic-facts-known",
+      "case_id": "facts-known",
+      "input_sha256": "55f4c0aa3998ab9511640ae7a062ec5bdf573b167001f55d85f139ee4f3c9fd3",
+      "status": "success",
+      "output": {
+        "name": "Ari Vale",
+        "years": 5,
+        "skills": [
+          "Vue",
+          "SQL"
+        ]
+      },
+      "latency_ms": null,
+      "cost_usd": null
+    },
+    {
+      "observation_id": "synthetic-facts-unknown",
+      "case_id": "facts-unknown",
+      "input_sha256": "c2a70fc4f67f9374063c8de05702d63cd10c79b1304b858406ba562b014a11a2",
+      "status": "success",
+      "output": {
+        "name": "Nora Reed",
+        "years": null,
+        "skills": []
+      },
+      "latency_ms": null,
+      "cost_usd": null
+    },
+    {
+      "observation_id": "synthetic-label",
+      "case_id": "label",
+      "input_sha256": "a0f56199536b75005fded4b8115bba6d8cbd479a29ae1e6a59f41dbbb3e50420",
+      "status": "success",
+      "output": "alert",
+      "latency_ms": null,
+      "cost_usd": null
+    },
+    {
+      "observation_id": "synthetic-unsupported-input",
+      "case_id": "unsupported-input",
+      "input_sha256": "fb5591bfb38011da0c6e83db915a09f1465a5bf772dbfb0aea20ef624bb5afd8",
+      "status": "refusal",
+      "output": null,
+      "latency_ms": null,
+      "cost_usd": null
+    }
+  ]
+}

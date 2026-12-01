@@ -1,0 +1,46 @@
+{
+  "run_id": "steady",
+  "render_cadence": "16/16/16ms",
+  "input_sha256": "f8838c63300566650929d82bdfbdf26a66b1b1a53ffafa261f2d346c344aee8c",
+  "simulation_hz": 60,
+  "seed": 42,
+  "build_id": "hand-recorded-synthetic-v1",
+  "steps": [
+    {
+      "step": 0,
+      "state": {
+        "x": 0,
+        "ammo": 3,
+        "alive": true
+      },
+      "consumed_edges": [
+        "jump-1"
+      ],
+      "durable_rewards": []
+    },
+    {
+      "step": 1,
+      "state": {
+        "x": 1,
+        "ammo": 3,
+        "alive": true
+      },
+      "consumed_edges": [],
+      "durable_rewards": []
+    },
+    {
+      "step": 2,
+      "state": {
+        "x": 3,
+        "ammo": 2,
+        "alive": true
+      },
+      "consumed_edges": [
+        "fire-1"
+      ],
+      "durable_rewards": [
+        "first-finish"
+      ]
+    }
+  ]
+}

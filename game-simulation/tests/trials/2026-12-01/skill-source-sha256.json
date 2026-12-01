@@ -1,0 +1,15 @@
+{
+  "LICENSE": "da8e7b98c9f5547396031dd15ffe7a820eb8c2b9e4d1b32c9eb69bbc0d2c5af4",
+  "SKILL.md": "065c0e5538563ca988796b28397e0444f5379517e70c198325234b50f09a2bff",
+  "agents/openai.yaml": "f4c9fa11af0c2069891a69515161a9fd85aa8c2345080b79b2a8f1b860479523",
+  "assets/simulation-record.md": "2eaf64b09185942fb7d1a73c2b4ed71f6e6933157f3949d68ffe033797350a0a",
+  "references/simulation-and-recovery.md": "7b9eac6c4870392df9cf869fec0c4e0b7eb5d530d0397cae116cd1ef703d0e57",
+  "references/worked-cases.md": "41205d62beb51ec58915d09a3abda54687c8d9227ed68ffce727c840cc6de281",
+  "scripts/check_replay_traces.py": "257ba4533fffd4efd5d563fcd25433dc9affd4bd2623e4f58d995b493b81dfcf",
+  "tests/cases.json": "1988b5e5590708e3ba242770470174a8c0ccc451ab543ab6d0ce26bc46b57cc9",
+  "tests/fixtures/input.json": "f8838c63300566650929d82bdfbdf26a66b1b1a53ffafa261f2d346c344aee8c",
+  "tests/fixtures/jitter.json": "dec6fcd05a6951d9c35b6ec422d94cf05567cec73c05f03b3a04e83e6a1957cc",
+  "tests/fixtures/manifest.json": "c480667693ee1df47b96c773c2447b570dac4b0190a2ab13d74fd962bc9a19bd",
+  "tests/fixtures/steady.json": "60376b564ac3a906c569339e7eca31e17b9296fe310190f9fa1a8720c88285a1",
+  "tests/test_evidence.py": "e56baca004b5fcfd387301ecbeef8f92ed78d69ef22989d6f10d4056eaf38407"
+}

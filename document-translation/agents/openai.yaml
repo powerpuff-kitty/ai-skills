@@ -1,0 +1,4 @@
+interface:
+  display_name: "Document Translation"
+  short_description: "Translate aligned documents with source and review history"
+  default_prompt: "Use $document-translation to produce source-aligned translations with explicit review status."

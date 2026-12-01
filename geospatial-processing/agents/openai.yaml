@@ -1,0 +1,4 @@
+interface:
+  display_name: "Geospatial Processing"
+  short_description: "Validate coordinates, terrain and geographic coverage"
+  default_prompt: "Use $geospatial-processing to process spatial data with explicit accuracy and coverage."

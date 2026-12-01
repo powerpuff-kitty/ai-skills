@@ -1,0 +1,17 @@
+{
+  "LICENSE": "da8e7b98c9f5547396031dd15ffe7a820eb8c2b9e4d1b32c9eb69bbc0d2c5af4",
+  "SKILL.md": "bdec201bc412d38d7dcc9d80488d3cbd0e03e71a5f44ef16e70f57f625116518",
+  "agents/openai.yaml": "39a59f8d1e3456221542ad490661901c71815e6b511b914ebff41030677ff530",
+  "assets/render-record.md": "ecf63cc40beaff06a193a6117be62059ce64cfbc7c2182d5fcf6ac62daff97e9",
+  "references/host-lifecycle.md": "869fb9af76e8c46e075827c4e942d3b0f9cae48e54556f4d22fd0b37159d1989",
+  "references/rendering-and-export.md": "9e3dbe75595793798310cb0cfe2e4c9800d4f98e01e459fe96d88917d9bd7f52",
+  "references/worked-cases.md": "b3e5cda8bf70d1a11ebf150d73db8a8dde333f01e4e0f6008734bfd53ef649b6",
+  "scripts/check_rgba_tiles.py": "13cbf74dc6f0781efa462bc9c5ddd4cd88bd8ca54c5e8c669a24016cfea36dd6",
+  "tests/cases.json": "9f6d869fcf92646843dacce7a9907e8825355003158eff1d4d4fee8af8636d1c",
+  "tests/fixtures/left.rgba": "499838b759498414aee5f13c1901ed456272b6fad38116cbd40b882e1a16589d",
+  "tests/fixtures/manifest.json": "fca1524ffd5e908165e18119654a29f7ea9d682e3a56bc3ae7c6bb31813dec03",
+  "tests/fixtures/recipe.json": "987a95b48fdab9197fc15d0e74fce8e79414f28df9a0eb72262167dafb934597",
+  "tests/fixtures/reference.rgba": "1db494b4e9781c5e422f4ab27ffd36b235ee27514ee00206e8ec4b80c87addc5",
+  "tests/fixtures/right.rgba": "59fc98a17731af67652cb6f7b85fff416124f4e764295440ba2d8b10349b52c6",
+  "tests/test_evidence.py": "344f7b002d0a5b8bafb3d479992422855b5190d8f64b280a6699c2ff6b590a6f"
+}

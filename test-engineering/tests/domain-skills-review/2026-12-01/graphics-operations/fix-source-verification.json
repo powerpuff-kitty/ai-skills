@@ -1,0 +1,27 @@
+{
+  "verified_files": 54,
+  "hash_manifest_sha256": "516312cff47eea2d9c074f72fdd51fc848b7312f18751528a1df4f4eeee7b87e",
+  "unchanged_after_recheck": true,
+  "changed_from_original": [
+    "3d-asset-pipeline/scripts/check_asset_records.py",
+    "3d-asset-pipeline/tests/test_evidence.py",
+    "game-simulation/scripts/check_replay_traces.py",
+    "game-simulation/tests/test_evidence.py",
+    "procedural-graphics/scripts/check_rgba_tiles.py",
+    "procedural-graphics/tests/test_evidence.py",
+    "realtime-audio/references/formats-clocks-buffers.md",
+    "realtime-audio/scripts/check_pcm_timeline.py",
+    "realtime-audio/tests/test_evidence.py"
+  ],
+  "important_sha256": {
+    "3d-asset-pipeline/scripts/check_asset_records.py": "7e3121ab378f6fe7593419e1564a1781aab81a8c6846dbe29fd66e83609704bf",
+    "3d-asset-pipeline/tests/test_evidence.py": "042a5483864ce7cb6937a0306d37aeef85055b9099275dfbdd16149770db96f8",
+    "game-simulation/scripts/check_replay_traces.py": "fe6d527400dcc8ecfcdac4a3ac5f1620f7d797663069faeb163e179dbddc304f",
+    "game-simulation/tests/test_evidence.py": "6f5eff498df0814bd2f13233281c7b6f0e47b0235df2ec794288327f793fd6e2",
+    "procedural-graphics/scripts/check_rgba_tiles.py": "4f4e1e487c8197af685e55a771bb417ef9806ced5f5d6657c710de17853aa33b",
+    "procedural-graphics/tests/test_evidence.py": "09fa99b4dfb2187b3ad711cb5ae2d514359fd5a54930da3921db0397959a6f3d",
+    "realtime-audio/references/formats-clocks-buffers.md": "e1a6b331fbaa656fff7f1b943b80bbb0087b2516af9c0ffcb033eb0e30abed3c",
+    "realtime-audio/scripts/check_pcm_timeline.py": "958e3edeae97fc7e91b6134646e4fec9b6b6b3a36a4dad771e65a53d634542d2",
+    "realtime-audio/tests/test_evidence.py": "268b6be1aedfb2d53f2148be051ae573afc2784061abab36888526a86847db06"
+  }
+}

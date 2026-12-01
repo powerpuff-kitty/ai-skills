@@ -1,0 +1,41 @@
+{
+  "exit_code": 1,
+  "result": {
+    "candidate_sha256": "d1f8fcddf664b06623efdec4882cf926881c0040083e35ee00f53944f02a3747",
+    "control_source": "synthetic-independent-control-set-v1",
+    "controls_sha256": "da366c93b46857f1f8dee76e335a312ca0af5efd9b8880588a60e713a248cbca",
+    "failures": [
+      "control exceeds accepted per-axis tolerance: p-2",
+      "nodata or measured-point status changed: hole"
+    ],
+    "points": [
+      {
+        "axis_errors": [
+          0.019999999999999574,
+          0.019999999999999574,
+          0.009999999999999787
+        ],
+        "id": "p-1",
+        "status": "pass"
+      },
+      {
+        "axis_errors": [
+          0.0,
+          0.0,
+          30.0
+        ],
+        "id": "p-2",
+        "status": "conflict"
+      },
+      {
+        "axis_errors": null,
+        "id": "hole",
+        "status": "conflict"
+      }
+    ],
+    "scope": "Supplied control IDs and per-axis residuals in one declared frame only; no CRS transformation, control independence, full coverage or survey certification.",
+    "status": "conflict"
+  },
+  "stderr": "",
+  "helper_sha256": "ab4ce531ca0cebf1fdcbdf9292b608496b058381a44da6eaadda23d416b5ee7e"
+}

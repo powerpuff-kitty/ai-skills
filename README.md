@@ -2,10 +2,10 @@
 
 [![Format: SKILL.md](https://img.shields.io/badge/format-SKILL.md-blue)](INSTALL.md)
 [![Version: 0.6.2-beta.1](https://img.shields.io/badge/version-0.6.2--beta.1-blue)](https://github.com/powerpuff-kitty/ai-skills/releases/tag/v0.6.2-beta.1)
-[![AI Skills: 65](https://img.shields.io/badge/AI%20Skills-65-blue)](#skill-catalog)
+[![AI Skills: 75](https://img.shields.io/badge/AI%20Skills-75-blue)](#skill-catalog)
 [![License: MIT per skill](https://img.shields.io/badge/license-MIT-green)](INSTALL.md)
 
-65 portable task procedures for AI agents, covering engineering, design,
+75 portable task procedures for AI agents, covering engineering, design,
 repository maintenance, decisions and delivery. Each skill lives directly at the
 repository root in `<name>/SKILL.md`, alongside its MIT license and any local
 references, helpers, assets or checks.
@@ -32,6 +32,12 @@ AI Skills provides procedures. The procedures do not supply model access, tools 
 permissions. A skill's frontmatter and instructions define its actual trigger,
 scope and completion conditions. Helpers are run only when the task calls for them.
 
+The [2026-12-01 implementation evidence](test-engineering/tests/domain-skills-review/2026-12-01/README.md)
+records 150 passing new helper tests, ten fresh explicit-skill review trials and
+three independent code reviews with corrected findings. Browser/device/live-provider
+coverage and complex-script PDF limits remain explicit; those results do not
+extend the historical native-host loading observation to all 75 skills.
+
 ## Skill catalog
 
 ### Agent setup and context
@@ -45,14 +51,14 @@ scope and completion conditions. Helpers are run only when the task calls for th
 | [migration](migration/SKILL.md) | Migrate legacy Harness layouts. |
 | [structured-reflection](structured-reflection/SKILL.md) | Turn observed failures into bounded corrections and rechecks. |
 | [project-memory](project-memory/SKILL.md) | Retrieve and curate scoped, current project lessons with explicit promotion. |
-| [model-fit](model-fit/SKILL.md) | Compare evidence-backed model profiles for a task. |
+| [model-fit](model-fit/SKILL.md) | Compare coding-agent model profiles for a repository/task; application-model evaluation is separate. |
 
 ### Implementation and repository work
 
 | Skill | Purpose |
 | --- | --- |
 | [systematic-debugging](systematic-debugging/SKILL.md) | Reproduce defects, establish causes and verify fixes. |
-| [native-app-delivery](native-app-delivery/SKILL.md) | Implement and verify scoped iOS/Android lifecycle, offline and device delivery. |
+| [native-app-delivery](native-app-delivery/SKILL.md) | Implement and verify scoped iOS/Android/macOS lifecycle, offline and device delivery. |
 | [test-engineering](test-engineering/SKILL.md) | Design meaningful tests and diagnose unreliable coverage. |
 | [change-review](change-review/SKILL.md) | Review a scoped change for defects and regressions. |
 | [ci-triage](ci-triage/SKILL.md) | Investigate failing or stuck CI with exact run evidence. |
@@ -110,7 +116,7 @@ scope and completion conditions. Helpers are run only when the task calls for th
 | [content-brief](content-brief/SKILL.md) | Define an evidence-backed editorial assignment. |
 | [copy-editing](copy-editing/SKILL.md) | Edit drafts while preserving intent and substantiating claims. |
 | [content-repurposing](content-repurposing/SKILL.md) | Adapt approved source content for distinct channels. |
-| [geo-measurement](geo-measurement/SKILL.md) | Measure observed AI-answer mentions, citations and representation. |
+| [geo-measurement](geo-measurement/SKILL.md) | Measure AI-answer visibility (Generative Engine Optimization), mentions and citations; not GIS. |
 
 ### Product measurement
 
@@ -119,6 +125,36 @@ scope and completion conditions. Helpers are run only when the task calls for th
 | [product-instrumentation](product-instrumentation/SKILL.md) | Define event contracts, identity/retry semantics and payload QA. |
 | [product-analytics](product-analytics/SKILL.md) | Reproduce product funnels, cohorts and retention with honest denominators. |
 | [product-experimentation](product-experimentation/SKILL.md) | Plan and assess controlled product experiments and validity gates. |
+
+### Source data, spatial computing and models
+
+| Skill | Purpose |
+| --- | --- |
+| [source-ingestion](source-ingestion/SKILL.md) | Acquire, normalize, update and replay attributable source data. |
+| [geospatial-processing](geospatial-processing/SKILL.md) | Process coordinates, terrain and geometries with explicit coverage and accuracy. |
+| [model-evaluation](model-evaluation/SKILL.md) | Qualify product models with task-quality, failure and resource evidence. |
+
+### Language and document workflows
+
+| Skill | Purpose |
+| --- | --- |
+| [localization-engineering](localization-engineering/SKILL.md) | Implement multilingual interfaces, message identity and locale behavior. |
+| [document-translation](document-translation/SKILL.md) | Produce source-aligned document translations with versioned review history. |
+
+### Graphics, audio and simulation
+
+| Skill | Purpose |
+| --- | --- |
+| [procedural-graphics](procedural-graphics/SKILL.md) | Build reproducible renderers with faithful preview and export behavior. |
+| [3d-asset-pipeline](3d-asset-pipeline/SKILL.md) | Prepare and verify 3D geometry, materials, transforms and asset exchange. |
+| [realtime-audio](realtime-audio/SKILL.md) | Implement bounded audio timing, buffering, capture and playback workflows. |
+| [game-simulation](game-simulation/SKILL.md) | Implement deterministic gameplay timing, input, collisions and checkpoint behavior. |
+
+### Domain operations
+
+| Skill | Purpose |
+| --- | --- |
+| [domain-operations](domain-operations/SKILL.md) | Diagnose and verify DNS, delegation, TLS and mail-domain changes. |
 
 ### Financial research and validation
 

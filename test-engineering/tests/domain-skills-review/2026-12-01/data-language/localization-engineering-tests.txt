@@ -1,0 +1,17 @@
+test_boolean_version_is_invalid (test_catalogue.CatalogueChecks.test_boolean_version_is_invalid) ... ok
+test_changed_context_invalidates_translation (test_catalogue.CatalogueChecks.test_changed_context_invalidates_translation) ... ok
+test_cli_statuses_and_duplicate_json_key (test_catalogue.CatalogueChecks.test_cli_statuses_and_duplicate_json_key) ... ok
+test_complete_records_keep_drafts_distinct (test_catalogue.CatalogueChecks.test_complete_records_keep_drafts_distinct) ... ok
+test_duplicate_locale_is_not_coverage (test_catalogue.CatalogueChecks.test_duplicate_locale_is_not_coverage) ... ok
+test_duplicate_message_id_is_not_overwritten (test_catalogue.CatalogueChecks.test_duplicate_message_id_is_not_overwritten) ... ok
+test_missing_parameter_is_rejected (test_catalogue.CatalogueChecks.test_missing_parameter_is_rejected) ... ok
+test_missing_target_is_explicit (test_catalogue.CatalogueChecks.test_missing_target_is_explicit) ... ok
+test_protected_identifier_is_not_translated (test_catalogue.CatalogueChecks.test_protected_identifier_is_not_translated) ... ok
+test_rebound_source_does_not_refresh_old_review (test_catalogue.CatalogueChecks.test_rebound_source_does_not_refresh_old_review) ... ok
+test_target_change_invalidates_review (test_catalogue.CatalogueChecks.test_target_change_invalidates_review) ... ok
+test_unsupported_icu_syntax_is_unavailable (test_catalogue.CatalogueChecks.test_unsupported_icu_syntax_is_unavailable) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.107s
+
+OK

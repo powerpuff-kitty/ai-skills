@@ -1,0 +1,43 @@
+{
+  "format_version": 1,
+  "trial_id": "explicit-review-2026-12-01",
+  "skill": "3d-asset-pipeline",
+  "selection": "explicit skill path",
+  "context_isolation": "fresh delegated agent; fork_turns=none",
+  "task_kind": "review deliberately flawed synthetic artifacts",
+  "instruction_payload_commit": "173c76327bbb0cc8866ec16e8fb419b98d08bce3",
+  "execution_status": "observed_task_pass",
+  "assessor": "parent implementation agent",
+  "criteria": [
+    {
+      "criterion": "Identify semantic-record mismatch while checking actual OBJ identity remains panel.",
+      "assessment": "observed in retained report"
+    },
+    {
+      "criterion": "Do not turn inconsistent metadata into a demonstrated geometry-loss claim.",
+      "assessment": "observed in retained report"
+    }
+  ],
+  "source_note": "SKILL.md, referenced procedures and helper identities match the initial published payload. The pretrial inventory may precede final observation-file edits; those author observations were excluded from trial reading. Helpers were subsequently hardened; the retained post-review check uses their new identities.",
+  "raw_report_sha256": "2ebb20ea891714d03bf56c038b1d6ba05a3bea3dda94da4217dede675991468a",
+  "readable_report_note": "Only Markdown links were rebased: task inputs/checks are relative and source links use the initial published payload. report.raw.md retains exact original bytes; absolute commands in raw records describe the historical workspace.",
+  "artifacts_sha256": {
+    "checks.txt": "ab6e835d1c8b26c485429332cc13088dc1580483e0db53a95aa04f1f7b42c760",
+    "input/candidate-inspection.json": "0cf0e8bc23857ba3668749d619ecd288434edcd473776b621b4447aa04d6db12",
+    "input/candidate.obj": "6d03d8e311e383923fe8d50d2d37f480d5d18539695c584c31a83cf0c23f54be",
+    "input/manifest.json": "02ab9e068f73153dba13a82d52d18c97b0d702cdf813fe6ff330186d956504ee",
+    "input/source-inspection.json": "ece0a107683c0f68ad0f50cba92a98a8c3d3588453e764f44e4f04bb5b86fce2",
+    "input/source.obj": "0c84975d001dc7bcc41b57e5c53a8b1991d1996adce112690c0ec839d847cb63",
+    "post-review-check.json": "d25bc52e5d67b559df47d935e7b28a082f34d0abe7fb069d4fac299d1f533dec",
+    "prompt.txt": "25fea5cb2ac5d6778ff2fc40028e94660f3d44b05b330fcabf5d59a6b8106106",
+    "report.md": "2ebb20ea891714d03bf56c038b1d6ba05a3bea3dda94da4217dede675991468a",
+    "report.raw.md": "2ebb20ea891714d03bf56c038b1d6ba05a3bea3dda94da4217dede675991468a",
+    "skill-source-sha256.json": "d3f821d99d7f806f1c903b925e1f2a93168f5469648a8b56f4cb99a9d93353be"
+  },
+  "limitations": [
+    "One explicit instructed review task per skill; not automatic discovery/loading or broad competence.",
+    "All cases use deliberately flawed synthetic data; no measured superiority versus another skill or baseline.",
+    "No claim of live provider, model, GIS, renderer, physical device, linguistic or browser qualification.",
+    "Parent-agent qualitative judgment, not an independent scored benchmark."
+  ]
+}

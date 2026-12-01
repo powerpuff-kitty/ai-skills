@@ -1,0 +1,84 @@
+CAPTURE EVALUATOR
+Command: /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 /workspace/scratch/272a711f8ecb/ai-skills/model-evaluation/scripts/evaluate_results.py /workspace/scratch/272a711f8ecb/domain-skills-trials/model-evaluation/input/suite.json /workspace/scratch/272a711f8ecb/domain-skills-trials/model-evaluation/input/baseline.json
+Exit code: 2
+STDOUT:
+{
+  "status": "unavailable",
+  "reason": "missing observations; failures must remain in the denominator"
+}
+
+STDERR:
+
+SUPPLEMENTAL READ-ONLY AUDIT
+{
+  "scope": "read-only supplemental inventory; incomplete runs are not assigned an overall pass rate",
+  "python_version": "3.12.14",
+  "evaluator_source_sha256": "655d1d197ec1c3bcc7e8c8708975af896609c2af3b6ab76125003c4dd512d777",
+  "suite_sha256": "8dafab11b93c2b53ffa751cc8190062ef6816a3ebd82662637a30675bce01d71",
+  "suite_identity_matches": true,
+  "configuration_sha256": "ef6399d9228412a3383884c1561a10d63c4d3de4ea7f86dda201c5b95e728a2c",
+  "configuration_identity_matches": true,
+  "suite_cases": 4,
+  "observations_supplied": 2,
+  "observed_passes": 1,
+  "observed_failures": 1,
+  "missing_observations": 2,
+  "known_latency_count": 0,
+  "known_cost_count": 0,
+  "cases": [
+    {
+      "case_id": "facts-known",
+      "expected_status": "success",
+      "observed_status": "success",
+      "input_identity_matches": true,
+      "expected_output": {
+        "name": "Ari Vale",
+        "years": 5,
+        "skills": [
+          "Vue",
+          "SQL"
+        ]
+      },
+      "observed_output": {
+        "name": "Ari Vale",
+        "years": true,
+        "skills": [
+          "Vue",
+          "SQL"
+        ]
+      },
+      "result": "fail",
+      "latency_ms": null,
+      "cost_usd": null
+    },
+    {
+      "case_id": "facts-unknown",
+      "expected_status": "success",
+      "observed_status": "success",
+      "input_identity_matches": true,
+      "expected_output": {
+        "name": "Nora Reed",
+        "years": null,
+        "skills": []
+      },
+      "observed_output": {
+        "name": "Nora Reed",
+        "years": null,
+        "skills": []
+      },
+      "result": "pass",
+      "latency_ms": null,
+      "cost_usd": null
+    },
+    {
+      "case_id": "label",
+      "expected_status": "success",
+      "result": "missing observation; outcome unknown"
+    },
+    {
+      "case_id": "unsupported-input",
+      "expected_status": "refusal",
+      "result": "missing observation; outcome unknown"
+    }
+  ]
+}

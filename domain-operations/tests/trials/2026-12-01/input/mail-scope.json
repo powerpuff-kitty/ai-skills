@@ -1,0 +1,15 @@
+{
+  "format_version": 1,
+  "zone": "example.test.",
+  "before_sha256": "183e7c17da288338531a010a404861b0e7b4c7476318af9f432dcaf79e97ed06",
+  "changes": [
+    {
+      "action": "add_values",
+      "name": "accounts.example.test.",
+      "type": "TXT",
+      "values": [
+        "NewMailVerification=Def456"
+      ]
+    }
+  ]
+}

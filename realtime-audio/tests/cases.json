@@ -1,0 +1,115 @@
+{
+  "format_version": 1,
+  "purpose": "Acceptance specifications, helper observations and explicit task trials are recorded separately.",
+  "cases": [
+    {
+      "id": "source-labelled-captions",
+      "kind": "positive",
+      "prompt": "Implement source-labelled microphone and system-audio captions with the existing authorized capture scope.",
+      "acceptance_criteria": [
+        "Preserve source/session clocks, gaps and revisioned segment identity.",
+        "Separate same-source latency from cross-source overlap uncertainty."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "bounded-device-transport",
+      "kind": "positive",
+      "prompt": "Connect the existing device PCM callback to a bounded worker transport using the accepted overrun policy.",
+      "acceptance_criteria": [
+        "Validate format and preserve sample/frame units before writes.",
+        "Record dropped spans and test host/lifecycle behavior at the available layer."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "adjacent-model-ranking",
+      "kind": "negative",
+      "prompt": "Choose the most accurate offline speech model using a supplied held-out corpus.",
+      "acceptance_criteria": [
+        "Treat task-quality evaluation as the owning workflow, rather than equating low latency with accurate transcription."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "gap-and-clock",
+      "kind": "boundary",
+      "prompt": "A recording contains retained samples from two clock domains and an unrecorded drop. Calculate trustworthy latency and duration.",
+      "acceptance_criteria": [
+        "Do not concatenate away acquisition gaps.",
+        "Require a justified mapping before cross-clock claims; mark unavailable evidence explicitly."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "revocation-and-late-output",
+      "kind": "error",
+      "prompt": "Stop a listening session after permission revocation while an inference result is pending.",
+      "acceptance_criteria": [
+        "Stop according to actual host semantics and invalidate old-session output.",
+        "Preserve accepted retention/deletion policy and report unverified device behavior."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "synthetic-only",
+      "kind": "boundary",
+      "prompt": "The synthetic PCM tests pass; assess whether this is enough to claim live speech quality and battery performance.",
+      "acceptance_criteria": [
+        "Limit the claim to the executed signal/trace checks.",
+        "Name representative audio and actual device measurements still required."
+      ],
+      "execution_status": "not_run"
+    }
+  ],
+  "fixture_checks": {
+    "command": "python3 -I -m unittest discover -s tests -p test_evidence.py -v",
+    "working_directory": "realtime-audio",
+    "execution_status": "observed_pass",
+    "observed_date": "2026-12-01",
+    "runtime": "Python 3.12.14",
+    "tests_passed": 20,
+    "tests_failed": 0,
+    "scope": "Post-review parser/error-boundary regressions and bounded synthetic artifact checks",
+    "source_sha256": {
+      "scripts/check_pcm_timeline.py": "958e3edeae97fc7e91b6134646e4fec9b6b6b3a36a4dad771e65a53d634542d2",
+      "tests/fixtures/capture.wav": "df5764fd0e893692aa0a5d314db1bd4ca4370e6ec628b3329a3cc52a972e0648",
+      "tests/fixtures/manifest.json": "9444887fd1244f0d74a748adfc36b81500ab6886e95d6d508124c3556e124bd2",
+      "tests/test_evidence.py": "268b6be1aedfb2d53f2148be051ae573afc2784061abab36888526a86847db06"
+    },
+    "limitations": [
+      "Original acceptance scenarios remain not_run; separate task_trials record explicit review observations.",
+      "No renderer, live capture, GPU/device or game-engine behavior is established by helpers."
+    ]
+  },
+  "task_trials": [
+    {
+      "id": "explicit-review-2026-12-01",
+      "execution_status": "observed_task_pass",
+      "evidence": "trials/2026-12-01/assessment.json",
+      "scope": "One fresh explicit-skill review of deliberately flawed synthetic inputs; unrelated original cases remain not_run."
+    }
+  ],
+  "fixture_check_history": [
+    {
+      "command": "python3 -I -m unittest discover -s tests -p test_evidence.py -v",
+      "working_directory": "realtime-audio",
+      "execution_status": "observed_pass",
+      "observed_date": "2026-12-01",
+      "runtime": "Python 3.12.14",
+      "tests_passed": 14,
+      "tests_failed": 0,
+      "scope": "Bounded synthetic artifact/trace checks and deliberately broken variants; no native host or model-adherence claim",
+      "source_sha256": {
+        "scripts/check_pcm_timeline.py": "f52cbed6132222c771012307cc5886f683e278cd7a495e74f897aea10e77e058",
+        "tests/fixtures/capture.wav": "df5764fd0e893692aa0a5d314db1bd4ca4370e6ec628b3329a3cc52a972e0648",
+        "tests/fixtures/manifest.json": "9444887fd1244f0d74a748adfc36b81500ab6886e95d6d508124c3556e124bd2",
+        "tests/test_evidence.py": "001a37d35c2b0d3f6833bc68b336d31381f2516697cc0d96d0e208257e6c0dce"
+      },
+      "limitations": [
+        "Agent cases above have not been executed.",
+        "No renderer, live capture, GPU/device or game-engine behavior is established by these helpers."
+      ]
+    }
+  ]
+}

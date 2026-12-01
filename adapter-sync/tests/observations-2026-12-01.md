@@ -1,12 +1,13 @@
 # Adapter consistency observations — 2026-12-01
 
-## Scope and identity
+## Initial package checks and identity
 
 These are local package and synthetic snapshot checks with Python 3.12.14.
 The baseline repository commit was `804330f03ef9bc09c5e0908b53d91e467df10c03`;
 the changed inputs are identified below because that commit does not contain
-these changes. No native coding host was installed or run. Agent acceptance
-cases remain `not_run`; these checks are not a model benchmark.
+these changes. No native coding host was installed or run. The initial agent acceptance
+cases remained `not_run`; these checks are not a model benchmark. The table
+identifies this initial snapshot, before the follow-up below.
 
 | Input | SHA-256 |
 | --- | --- |
@@ -73,3 +74,24 @@ model adherence or compatibility with current host releases. The snapshot
 checker inventories only selected adapter paths, its documented preservation
 paths and explicit `--preserve` paths. Other files are unverified. Unsupported
 custom wrappers require review and are never overwritten by the checker.
+
+## Follow-up: incomplete payload failure
+
+A later fresh delegated trial copied the executable checker but omitted its
+required local `tests/validate_adapter_assets.py` module. That trial failed at
+startup with `ModuleNotFoundError` and exit 1. This was an incomplete evaluation
+payload, not a result from the byte checker. The original report is retained
+separately rather than counting the checker as having passed.
+
+The checker now reports JSON `status: unavailable` and exit 2 when its local
+validator cannot import, with a specific complete-folder instruction. A new
+subprocess regression copies only the script and verifies this outcome without
+a traceback. The same suite command now passes **43 tests**.
+
+| Follow-up input | SHA-256 |
+| --- | --- |
+| `scripts/check_adapter_sync.py` | `9ac97ef699de7231b897af0e74e81270432692a67f6978be1f87bdeab4f653b3` |
+| `tests/test_adapter_sync.py` | `639b25f5bdf0e1439f934d8f9651938b57172facc1ca690bcac2b0655ac643d3` |
+
+The complete skill remains the supported distribution unit. This error handling
+does not make partial installations valid or prove host loading.

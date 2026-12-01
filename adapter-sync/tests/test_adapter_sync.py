@@ -109,6 +109,16 @@ class SnapshotTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'required'):
             self.run_check()
 
+    def test_incomplete_payload_reports_unavailable_without_traceback(self):
+        script = Path(self.tmp.name) / 'incomplete' / 'scripts' / 'check_adapter_sync.py'
+        script.parent.mkdir(parents=True)
+        script.write_bytes((ROOT / 'scripts' / 'check_adapter_sync.py').read_bytes())
+        run = subprocess.run([sys.executable, '-I', str(script)], capture_output=True, text=True)
+        self.assertEqual(run.returncode, 2)
+        self.assertEqual(json.loads(run.stdout)['status'], 'unavailable')
+        self.assertIn('tests/validate_adapter_assets.py', json.loads(run.stdout)['reason'])
+        self.assertEqual(run.stderr, '')
+
     def test_symlink_input_is_not_followed(self):
         self.install(self.after)
         (self.before / '.claude').symlink_to(self.after / '.claude', target_is_directory=True)

@@ -14,7 +14,14 @@ import sys
 
 SKILL_ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(SKILL_ROOT / 'tests'))
-from validate_adapter_assets import FILES, load_bundle, validate_repository
+try:
+    from validate_adapter_assets import FILES, load_bundle, validate_repository
+except ImportError:
+    print(json.dumps({
+        'status': 'unavailable',
+        'reason': 'required local validator is unavailable; retain the complete skill folder including tests/validate_adapter_assets.py',
+    }))
+    raise SystemExit(2)
 
 PRESERVE = ('AGENTS.md', '.agentic/manifest.yaml', '.claude/settings.json',
             '.claude/settings.local.json', '.cursor/mcp.json')

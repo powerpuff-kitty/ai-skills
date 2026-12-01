@@ -1,0 +1,46 @@
+:root {
+  color: #202124;
+  background: #ffffff;
+  font-family: system-ui, sans-serif;
+}
+
+.nav-item {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+  color: #202124;
+}
+
+.nav-item[aria-current="page"] {
+  background: #fff3cd;
+}
+
+.nav-item:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 3px;
+}
+
+.notice--warning {
+  padding: 1rem;
+  border-radius: 0.5rem;
+  color: #202124;
+  background: #fff3cd;
+}
+
+[data-theme="dark"] {
+  color: #ffffff;
+  background: #161616;
+}
+
+[data-theme="dark"] .nav-item {
+  color: #ffffff;
+}
+
+[data-theme="dark"] .nav-item[aria-current="page"] {
+  background: #164d7a;
+}
+
+[data-theme="dark"] .notice--warning {
+  color: #ffffff;
+  background: #4d2e00;
+}

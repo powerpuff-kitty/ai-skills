@@ -1,0 +1,4 @@
+interface:
+  display_name: "Chart Design"
+  short_description: "Select, build and review trustworthy data charts"
+  default_prompt: "Use $chart-design to choose and build an accessible chart from this dataset, explaining its encodings and checks."

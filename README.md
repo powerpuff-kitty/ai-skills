@@ -2,10 +2,10 @@
 
 [![Format: SKILL.md](https://img.shields.io/badge/format-SKILL.md-blue)](INSTALL.md)
 [![Version: 0.6.2-beta.1](https://img.shields.io/badge/version-0.6.2--beta.1-blue)](https://github.com/powerpuff-kitty/ai-skills/releases/tag/v0.6.2-beta.1)
-[![AI Skills: 62](https://img.shields.io/badge/AI%20Skills-62-blue)](#skill-catalog)
+[![AI Skills: 63](https://img.shields.io/badge/AI%20Skills-63-blue)](#skill-catalog)
 [![License: MIT per skill](https://img.shields.io/badge/license-MIT-green)](INSTALL.md)
 
-62 portable task procedures for AI agents, covering engineering, design,
+63 portable task procedures for AI agents, covering engineering, design,
 repository maintenance, decisions and delivery. Each skill lives directly at the
 repository root in `<name>/SKILL.md`, alongside its MIT license and any local
 references, helpers, assets or checks.
@@ -19,8 +19,9 @@ No CLI, AI Agents checkout or Harness project is required. The
 [optional CLI](INSTALL.md#optional-managed-installation-domains-and-updates) supports
 domain presets, managed updates, previews and rollback for its bundled snapshot.
 OpenCode supports the native `SKILL.md` format; no skill adapter is required.
-An isolated persistent OpenCode v2.0.27 check registered all 62 skills with matching
-paths and instruction bodies; allow its configuration plugins time to initialize.
+An isolated persistent OpenCode v2.0.27 check registered the 62 skills present in
+the reviewed 2026-10-14 snapshot with matching paths and instruction bodies; that
+observation does not cover later additions. Allow its configuration plugins time to initialize.
 See [installation and verification details](INSTALL.md#opencode-placement-and-verification).
 Use an [independent release](INSTALL.md#versions-and-release-history) to pin a reviewed
 snapshot; updating the CLI or AI Agents is a separate choice.
@@ -75,6 +76,7 @@ scope and completion conditions. Helpers are run only when the task calls for th
 | [identity-design](identity-design/SKILL.md) | Develop brand identity and visual direction. |
 | [design-system](design-system/SKILL.md) | Create or evolve shared tokens, components and patterns. |
 | [design-system-compliance](design-system-compliance/SKILL.md) | Audit implementation against an existing design system. |
+| [chart-design](chart-design/SKILL.md) | Select, build and review quantitative charts with data, encoding and accessibility checks. |
 | [accessibility-audit](accessibility-audit/SKILL.md) | Audit accessibility with manual and automated evidence. |
 
 ### Decisions, delivery and communication

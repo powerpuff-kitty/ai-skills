@@ -45,6 +45,10 @@ def digest(value: bytes | None) -> str | None:
 
 def compare(before: Path, after: Path, hosts: list[str], typed_ui: bool = False,
             preserve: list[str] | None = None) -> dict:
+    for root in (before, after):
+        absolute = root.absolute()
+        if any(part.is_symlink() for part in (absolute, *absolute.parents)):
+            raise ValueError('linked snapshot roots or ancestors are not supported')
     if not before.is_dir() or not after.is_dir():
         raise ValueError('both snapshots must be existing directories')
     if not hosts or any(host not in FILES for host in hosts):

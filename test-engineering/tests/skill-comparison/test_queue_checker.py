@@ -28,6 +28,24 @@ class CheckerTests(unittest.TestCase):
     def test_original_contract_passes(self):
         self.assertEqual(checker.assess(self.target)['status'], 'pass')
 
+    def test_extracted_local_helper_is_supported_by_cli(self):
+        shutil.copy2(self.target / 'row_formatters.py', self.target / 'row_helpers.py')
+        (self.target / 'row_formatters.py').write_text('from row_helpers import active_rows, archived_rows\n')
+        run = subprocess.run([sys.executable, str(ROOT / 'check_queue_contract.py'), str(self.target)], capture_output=True, text=True)
+        self.assertEqual(run.returncode, 0, run.stdout + run.stderr)
+
+    def test_local_helpers_are_not_reused_between_trials(self):
+        for root, wrong in [(self.target, False), (self.target / 'second', True)]:
+            root.mkdir(exist_ok=True)
+            shutil.copytree(ROOT / 'fixtures' / 'queue-export', root, dirs_exist_ok=True)
+            source = (root / 'row_formatters.py').read_text()
+            if wrong:
+                source = source.replace("else 'Former member'", "else 'Incorrect fallback'")
+            (root / 'row_helpers.py').write_text(source)
+            (root / 'row_formatters.py').write_text('from row_helpers import active_rows, archived_rows\n')
+            self.assertEqual(checker.assess(root)['status'], 'fail' if wrong else 'pass')
+        self.assertNotIn('row_helpers', sys.modules)
+
     def test_tie_regression_escapes_legacy_test_but_fails_contract(self):
         self.change("key=lambda row: -row['priority']", "key=lambda row: (-row['priority'], row['id'])")
         old = subprocess.run([sys.executable, '-m', 'unittest', 'test_existing.py'], cwd=self.target, capture_output=True, text=True)

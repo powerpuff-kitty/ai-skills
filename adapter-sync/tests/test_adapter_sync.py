@@ -109,6 +109,18 @@ class SnapshotTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'required'):
             self.run_check()
 
+    def test_symlinked_snapshot_root_is_unavailable(self):
+        link = Path(self.tmp.name) / 'linked-before'
+        link.symlink_to(self.before, target_is_directory=True)
+        with self.assertRaisesRegex(ValueError, 'linked snapshot'):
+            compare(link, self.after, ['claude'])
+
+    def test_symlinked_snapshot_ancestor_is_unavailable(self):
+        link = Path(self.tmp.name) / 'linked-parent'
+        link.symlink_to(Path(self.tmp.name), target_is_directory=True)
+        with self.assertRaisesRegex(ValueError, 'linked snapshot'):
+            compare(link / 'before', self.after, ['claude'])
+
     def test_incomplete_payload_reports_unavailable_without_traceback(self):
         script = Path(self.tmp.name) / 'incomplete' / 'scripts' / 'check_adapter_sync.py'
         script.parent.mkdir(parents=True)

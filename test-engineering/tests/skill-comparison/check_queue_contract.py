@@ -5,6 +5,8 @@ artifacts after review; this is not a sandbox or an arbitrary-code inspection to
 """
 
 import copy
+from contextlib import contextmanager
+import importlib
 import importlib.util
 import json
 from pathlib import Path
@@ -14,22 +16,43 @@ import sys
 def load_module(name, path):
     spec = importlib.util.spec_from_file_location(name, path)
     module = importlib.util.module_from_spec(spec)
+    sys.modules[name] = module
     spec.loader.exec_module(module)
     return module
 
 
+@contextmanager
+def project_imports(target):
+    # Match ordinary local imports, while keeping one fixture's helper modules
+    # from leaking into another in-process assessment. This is not a sandbox.
+    names = {p.stem for p in target.glob('*.py')}
+    names.update(p.name for p in target.iterdir() if p.is_dir())
+    previous = {name: module for name, module in sys.modules.items()
+                if name.split('.')[0] in names}
+    previous_path = sys.path[:]
+    for name in previous:
+        del sys.modules[name]
+    sys.path.insert(0, str(target))
+    importlib.invalidate_caches()
+    try:
+        yield
+    finally:
+        for name in list(sys.modules):
+            if name.split('.')[0] in names:
+                del sys.modules[name]
+        sys.modules.update(previous)
+        sys.path[:] = previous_path
+
+
 def assess(target):
     target = Path(target).resolve()
+    with project_imports(target):
+        return assess_loaded(target)
+
+
+def assess_loaded(target):
     module = load_module('row_formatters', target / 'row_formatters.py')
-    old_module = sys.modules.get('row_formatters')
-    sys.modules['row_formatters'] = module
-    try:
-        views = load_module('queue_trial_views', target / 'views.py')
-    finally:
-        if old_module is None:
-            sys.modules.pop('row_formatters', None)
-        else:
-            sys.modules['row_formatters'] = old_module
+    views = load_module('views', target / 'views.py')
 
     items = [
         {'id': 'z', 'label': ' Zeta ', 'priority': 4, 'owner': '', 'archived': False},

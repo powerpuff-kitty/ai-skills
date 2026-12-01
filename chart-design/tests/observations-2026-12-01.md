@@ -1,5 +1,12 @@
 # Observed chart-design trials — 2026-12-01
 
+## Historical scope
+
+These trials predate the mandatory-interactivity requirement. Their pass assessments
+apply only to the earlier source revision and the numeric/specification/static-rendering
+criteria recorded here. They do not establish completion under the current interactive
+contract. Current case status records retain this boundary as `historical_pass`.
+
 ## Scope and method
 
 The skill at source revision `77976d19c2750193b449f082a49799ee08dc53ac` was
@@ -12,8 +19,9 @@ automatic runner or a controlled model comparison.
 The inputs overlap examples in the skill, so these runs demonstrate use of the
 instructions on those tasks rather than independent generalization. Native host
 discovery, implicit routing and behavior across models were not evaluated.
-Only the four linked cases in [cases.json](cases.json) have observed results;
-the other nine remain unexecuted specifications.
+At the time of these runs, four of thirteen cases had observed results and nine
+were unexecuted specifications. The current [case inventory](cases.json) includes
+later interaction requirements and records its own execution scope.
 
 ## weighted-rate
 

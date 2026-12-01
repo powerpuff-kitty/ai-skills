@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Interactive monthly net revenue — synthetic example</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="model.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">Interactive reference · synthetic data</p>
+    <h1>Monthly net revenue</h1>
+    <p class="intro">Explore supplied monthly amounts in EUR. February is missing; June is an observed zero. The same filtered rows drive the chart, summary, table and CSV.</p>
+
+    <fieldset class="controls">
+      <legend>Explore the data</legend>
+      <label class="period-label" for="period">Period
+        <select id="period">
+          <option value="all">All supplied months</option>
+          <option value="q1">Q1 2026</option>
+          <option value="q2">Q2 2026</option>
+          <option value="q3">Q3 2026</option>
+        </select>
+      </label>
+      <label class="check-label"><input id="losses" type="checkbox"> Negative months only</label>
+      <button id="reset" type="button">Reset view</button>
+      <button id="download" type="button">Download filtered CSV</button>
+    </fieldset>
+
+    <p id="summary" class="summary" role="status" aria-live="polite" aria-atomic="true"></p>
+    <figure>
+      <p id="chart-help" class="help">Click or tap a month to inspect it. Hover also inspects while focus is outside the chart. Keyboard: Tab into the chart, then use Left/Right or Home/End. A focused month keeps its details until you select another month or move focus. All amounts are also in the table.</p>
+      <div id="chart-shell">
+        <svg id="chart" role="group" aria-labelledby="chart-title" aria-describedby="chart-help chart-description"></svg>
+        <p id="empty" class="empty" hidden>No rows match this view. Change the filters or choose Reset view. An empty view is not a zero-valued result.</p>
+      </div>
+      <figcaption id="chart-description">Column lengths represent EUR from a fixed zero baseline. The scale stays fixed while filters change. Missing values have no bar.</figcaption>
+    </figure>
+
+    <section class="details" aria-labelledby="details-heading">
+      <h2 id="details-heading">Month details</h2>
+      <p id="details" aria-live="polite" aria-atomic="true"></p>
+    </section>
+
+    <section class="table-section" aria-labelledby="table-heading">
+      <h2 id="table-heading">Exact values in this view</h2>
+      <table>
+        <caption id="table-caption"></caption>
+        <thead><tr><th scope="col">Month</th><th scope="col">Net revenue (EUR)</th><th scope="col">Status</th></tr></thead>
+        <tbody id="table-rows"></tbody>
+      </table>
+    </section>
+
+    <p class="source">Source: synthetic working dataset, one supplied value per calendar month, January–June 2026. No currency conversion, interpolation or imputation. Filters exclude rows; they do not redefine net revenue. Q3 has no supplied rows. Adapt this example to the target project and verify its actual runtime and accessibility behavior.</p>
+    <noscript><p>This chart needs JavaScript for filtering, selection and CSV export. Enable JavaScript to use the interactive example.</p></noscript>
+  </main>
+</body>
+</html>

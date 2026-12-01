@@ -26,9 +26,20 @@ Synthetic/observed status and authorization scope for shared outputs:
 Colour meaning and non-colour cues:
 Missing/zero/undefined treatment:
 Title, summary, units, source note and limitations:
-Interaction/filter rules and table/download synchronization:
-Accessible description/data equivalent and keyboard/touch access:
-Narrow-layout and export behavior:
+Accessible description/data equivalent:
+Narrow-layout and supplementary static-export behavior:
+
+## Required interactivity
+
+Value-inspection mechanism and task-relevant exploration action:
+
+| Reader task | Control/action | State changed | Effect on data, scales and denominators | Keyboard/touch equivalent | Reset/empty behavior |
+| --- | --- | --- | --- | --- | --- |
+
+Shared source/state and derivation of chart, details, table, summary and export:
+Current-view versus full-data export scope:
+Stable record IDs, selection removal, focus retention and resize behavior:
+Loading/error handling and stale-response prevention where applicable:
 
 ## Implementation and evidence
 
@@ -41,7 +52,11 @@ Renderer/version, editable source/spec and output locations:
 | Target-size rendering/export | | |
 | Narrow layout and relevant states | | |
 | Labels, colour cues and contrast | | |
-| Keyboard, filters and essential values | | |
+| Actual exploration control and value-inspection paths | | |
+| Chart/details/table/summary/current-view export agreement | | |
+| Keyboard and touch operation; visible focus | | |
+| Empty/missing states, selection removal and reset | | |
+| Resize with active filters/selection | | |
 | Actual assistive-technology use, if performed | | |
 
 Use performed / failed / not checked / not applicable accurately.

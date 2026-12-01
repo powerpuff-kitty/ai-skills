@@ -14,6 +14,8 @@ Prefer position on a shared scale for precise comparisons. Use additional visual
 dimensions only when the question needs them. These are selection heuristics, not
 hard limits on category or series counts; inspect readability at the actual size.
 Small multiples are a composition technique that can work with many chart types.
+Pair every chart choice with the required [interaction plan](interactivity.md):
+value inspection plus a useful way to explore, compare or select the data.
 
 | Question | Starting choice | Required meaning |
 | --- | --- | --- |

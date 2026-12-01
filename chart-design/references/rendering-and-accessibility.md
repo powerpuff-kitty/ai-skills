@@ -4,17 +4,18 @@
 
 Inspect the installed stack, actual versions and project conventions first. Reuse
 an adequate existing chart component. Do not install a new package or require a
-host-specific widget merely because it appears in this guide. A compatible local
-tool, a self-contained SVG, or an executable specification can be sufficient.
+host-specific widget merely because it appears in this guide. Use a compatible
+application component or interactive HTML/SVG/JavaScript artifact. A specification
+is sufficient for `select`; a `build` result requires runnable interactivity.
 
 | Destination | Candidate approach | Verification boundary |
 | --- | --- | --- |
 | Existing web application | Existing library/components and design tokens | Verify real interactions, resizing, loading and error states |
 | Declarative, reusable charts | Vega-Lite/Vega when available | Check explicit types, transforms and version-supported marks |
 | Rich application charts | Apache ECharts or another supported renderer | Accessibility options require configuration and runtime checks |
-| Static report/publication | Matplotlib or an existing scientific plotting tool | Inspect exported SVG/PDF/PNG at delivery size |
-| A small dependency-free graphic | Deterministic SVG with semantic HTML around it | Verify coordinates, labels, accessible name and equivalent data |
-| Missing renderer/runtime | Complete spec/source plus data and instructions | Mark rendering and visual review unexecuted |
+| Report/publication | Interactive companion plus supplementary static export | Inspect both interactive behavior and exported SVG/PDF/PNG |
+| A small dependency-free chart | Deterministic SVG, JavaScript state and semantic HTML controls | Verify actual controls, consistent values and accessible equivalents |
+| Missing renderer/runtime | Runnable interactive source plus data and instructions | Mark runtime interaction verification incomplete |
 
 Use source-controlled or explicitly pinned dependencies already permitted by the
 project; avoid undisclosed runtime CDN requirements. Confirm current APIs in the
@@ -62,6 +63,12 @@ categories when reducing the layout.
 
 ## Inspect actual output
 
+Exercise the required actions against the [interaction contract](interactivity.md).
+A static export or source inspection cannot establish interactive completion.
+Use an actual browser/application runtime to check the controls, state transitions,
+keyboard/touch equivalents and reset behavior. Keep unit-level state checks and
+DOM wiring checks separate from rendered interaction evidence.
+
 Check at the requested desktop/mobile sizes, themes and export formats that exist
 in scope. Test a narrow layout rather than assuming a responsive container solves
 label collisions. Inspect the finished artifact for clipped ticks, ambiguous
@@ -71,8 +78,10 @@ unreadable legends and misleading interpolation. Verify aspect ratio and margins
 Trace representative marks, extrema, totals and missing values back to the data.
 Ensure chart, tooltip, accessible view and download agree after every implemented
 filter. Preserve explicit no-data/loading/error states; an empty selection is not
-a zero-valued result. Check focus/keyboard behavior for actual controls and record
-the browser, viewport and interactions exercised.
+a zero-valued result. Remove a selected record through filtering and verify that
+its details clear or reconcile; check focus retention and resize with active state.
+Record the browser, viewport, input actions and results. Where runtime checks cannot
+run, mark interactive behavior unverified and preserve runnable source for follow-up.
 
 For exports, inspect the exported file, not just its on-screen predecessor.
 Verify text/font availability, page boundaries, contrast and sufficient resolution.

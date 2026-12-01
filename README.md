@@ -76,7 +76,7 @@ scope and completion conditions. Helpers are run only when the task calls for th
 | [identity-design](identity-design/SKILL.md) | Develop brand identity and visual direction. |
 | [design-system](design-system/SKILL.md) | Create or evolve shared tokens, components and patterns. |
 | [design-system-compliance](design-system-compliance/SKILL.md) | Audit implementation against an existing design system. |
-| [chart-design](chart-design/SKILL.md) | Select, build and review quantitative charts with data, encoding and accessibility checks. |
+| [chart-design](chart-design/SKILL.md) | Select, build and review interactive quantitative charts with data, state and accessibility checks. |
 | [accessibility-audit](accessibility-audit/SKILL.md) | Audit accessibility with manual and automated evidence. |
 
 ### Decisions, delivery and communication

@@ -38,6 +38,10 @@ are not runtime dependencies or permission to copy third-party assets.
   [non-text contrast](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html)
   and [keyboard](https://www.w3.org/WAI/WCAG22/Understanding/keyboard.html)
   support chart-specific access checks. Consult the project's actual target level.
+- [W3C: Content on hover or focus](https://www.w3.org/WAI/WCAG22/Understanding/content-on-hover-or-focus.html)
+  supports persistent, hoverable and dismissible additional content where applicable.
+- [W3C: Dragging movements](https://www.w3.org/WAI/WCAG22/Understanding/dragging-movements.html)
+  supports non-drag pointer alternatives alongside keyboard equivalents.
 - [Apache ECharts: ARIA options](https://github.com/apache/echarts-doc/blob/master/en/option/component/aria.md)
   and [accessibility guidance](https://echarts.apache.org/handbook/en/best-practices/aria/)
   describe descriptions and decal patterns; verify supported options in the installed

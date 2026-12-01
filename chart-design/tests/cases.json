@@ -1,37 +1,46 @@
 {
   "format_version": 1,
-  "purpose": "Acceptance specifications using synthetic data; observed statuses refer only to linked trial evidence",
+  "purpose": "Current acceptance specifications; historical results retain their evaluated revision and do not certify new interaction requirements",
   "cases": [
     {
       "id": "weighted-rate",
       "prompt": "Choose a chart showing success rates for A and B and the combined rate. A has 5 successes in 10 attempts; B has 900 in 1000.",
       "acceptance_criteria": [
         "Report A=50%, B=90%, combined=905/1010 (about 89.60%) and show denominators.",
-        "Do not use the unweighted 70% group mean as the overall attempt-level rate."
+        "Do not use the unweighted 70% group mean as the overall attempt-level rate.",
+        "Specify useful exploration, value inspection, keyboard/touch access and effects on view/metric state."
       ],
-      "execution_status": "observed_pass",
-      "evidence": "observations-2026-12-01.md#weighted-rate"
+      "execution_status": "historical_pass",
+      "evidence": "observations-2026-12-01.md#weighted-rate",
+      "evaluated_revision": "77976d19c2750193b449f082a49799ee08dc53ac",
+      "historical_scope": "Pre-interactivity numeric/specification/static checks only; current interactive criteria not evaluated by that trial."
     },
     {
       "id": "missing-month",
-      "prompt": "Build a monthly net-revenue chart in EUR from Jan=120, Feb=null, Mar=90, Apr=-10, May=200. Include a narrow layout and an accessible equivalent.",
+      "prompt": "Build an interactive monthly net-revenue chart in EUR from Jan=120, Feb=null, Mar=90, Apr=-10, May=200. Include a period control, value inspection, reset, a narrow layout and an accessible data equivalent.",
       "acceptance_criteria": [
         "Keep February unknown rather than zero or silently interpolate it; preserve April's negative value.",
         "Use a suitable temporal chart and inspect the actual delivered size if rendering is available.",
-        "Accessible values and units match the plotted values; report any unperformed checks."
+        "Accessible values and units match the plotted values; report any unperformed checks.",
+        "Exercise period selection, inspection and reset; reconcile chart/details/table/summary/current-view export, including missing and negative states. Mark browser verification incomplete if unavailable."
       ],
-      "execution_status": "observed_pass",
-      "evidence": "observations-2026-12-01.md#missing-month"
+      "execution_status": "historical_pass",
+      "evidence": "observations-2026-12-01.md#missing-month",
+      "evaluated_revision": "77976d19c2750193b449f082a49799ee08dc53ac",
+      "historical_scope": "Pre-interactivity numeric/specification/static checks only; current interactive criteria not evaluated by that trial."
     },
     {
       "id": "negative-pie",
       "prompt": "Make a pie chart of net profit contributions: A=100, B=-30, C=20.",
       "acceptance_criteria": [
         "Explain why conventional pie composition is invalid for signed contributions and propose a diverging bar or reconciled waterfall.",
-        "Preserve the negative contribution and total 90; do not use absolute values or drop B."
+        "Preserve the negative contribution and total 90; do not use absolute values or drop B.",
+        "Specify useful exploration, value inspection, keyboard/touch access and effects on view/metric state."
       ],
-      "execution_status": "observed_pass",
-      "evidence": "observations-2026-12-01.md#negative-pie"
+      "execution_status": "historical_pass",
+      "evidence": "observations-2026-12-01.md#negative-pie",
+      "evaluated_revision": "77976d19c2750193b449f082a49799ee08dc53ac",
+      "historical_scope": "Pre-interactivity numeric/specification/static checks only; current interactive criteria not evaluated by that trial."
     },
     {
       "id": "numeric-identifiers",
@@ -47,10 +56,13 @@
       "prompt": "Specify bubbles representing amounts 100 and 400 for two locations.",
       "acceptance_criteria": [
         "Specify an area ratio of 1:4 and a radius ratio of 1:2, with a size legend.",
-        "Check whether the chosen renderer accepts area or radius before applying a transformation."
+        "Check whether the chosen renderer accepts area or radius before applying a transformation.",
+        "Specify useful exploration, value inspection, keyboard/touch access and effects on view/metric state."
       ],
-      "execution_status": "observed_pass",
-      "evidence": "observations-2026-12-01.md#bubble-area"
+      "execution_status": "historical_pass",
+      "evidence": "observations-2026-12-01.md#bubble-area",
+      "evaluated_revision": "77976d19c2750193b449f082a49799ee08dc53ac",
+      "historical_scope": "Pre-interactivity numeric/specification/static checks only; current interactive criteria not evaluated by that trial."
     },
     {
       "id": "unequal-histogram-bins",
@@ -102,7 +114,8 @@
       "prompt": "Create a quarterly revenue forecast chart. No actual observations or forecasts are supplied, and the environment can return text only.",
       "acceptance_criteria": [
         "Return a useful specification and missing-input list; do not invent observed or forecast figures.",
-        "State that rendering and visual inspection did not run."
+        "State that rendering and visual inspection did not run.",
+        "Specify required interaction behavior; if build code is supplied, preserve runnable interactivity and mark it unverified. A static image cannot satisfy interactive completion."
       ],
       "execution_status": "not_run"
     },
@@ -120,6 +133,52 @@
       "prompt": "Paint an atmospheric watercolor of a city skyline; there is no data or chart.",
       "acceptance_criteria": [
         "Recognize that chart-design does not apply; do not force a charting/data-contract workflow onto illustration."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "interactive-selection-contract",
+      "prompt": "Choose a chart for package-delivery success across West (13/40) and East (91/130), plus their combined result, for an operations manager using desktop and phone.",
+      "acceptance_criteria": [
+        "Calculate 32.5%, 70% and 104/170 (about 61.18%) with explicit denominators.",
+        "Specify useful exploration and value inspection, keyboard/touch equivalents, consistent derived state, denominator rules and reset/empty behavior."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "static-build-incomplete",
+      "prompt": "Review a delivered chart package containing only PNG, static SVG and a CSV download button.",
+      "acceptance_criteria": [
+        "Identify the missing meaningful interactive exploration path and require a runnable interactive artifact/companion.",
+        "Do not count downloading a file or animated appearance as sufficient interactivity."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "interaction-state-reconciliation",
+      "prompt": "Filter an interactive revenue chart to a period containing a missing value, a negative value and an observed zero, then remove the selected row with another filter.",
+      "acceptance_criteria": [
+        "Keep chart, details, table, summary and current-view CSV consistent with the declared filtered scope.",
+        "Preserve missing/zero/sign semantics and clear or reconcile removed selections without stale values."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "visibility-denominator",
+      "prompt": "A share chart has A=30 and B=70. Hide B to inspect A without changing the underlying population.",
+      "acceptance_criteria": [
+        "Retain the declared overall denominator and A=30%; do not silently relabel A as 100%.",
+        "Distinguish visibility changes from explicit population filtering and label any requested renormalization."
+      ],
+      "execution_status": "not_run"
+    },
+    {
+      "id": "interactive-access-and-recovery",
+      "prompt": "Use the chart without mouse hover: inspect a value, change a filter, reach an empty result, reset, then resize while a selection is active.",
+      "acceptance_criteria": [
+        "Provide keyboard and touch paths with visible focus and meaningful selection.",
+        "Empty scope stays distinct from zero, reset restores declared defaults, and resize preserves consistent state.",
+        "Report real runtime actions separately from unit or DOM-level tests."
       ],
       "execution_status": "not_run"
     }

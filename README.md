@@ -15,6 +15,8 @@ references, helpers, assets or checks.
 Use the [copyable installation prompt](INSTALL.md). Install selected skills or the
 whole collection, preserve local customizations and record the source revision.
 Install directly from a reviewed Git checkout by copying complete skill folders.
+For existing imports, use the [copyable update prompt](INSTALL.md#copyable-update-prompt)
+to preserve local changes and the installation's existing manager and scope.
 No CLI, AI Agents checkout or Harness project is required. The
 [optional CLI](INSTALL.md#optional-managed-installation-domains-and-updates) supports
 domain presets, managed updates, previews and rollback for its bundled snapshot.
